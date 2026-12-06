@@ -1106,6 +1106,439 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Simulation_SPICE:VDC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.0254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "V"
+				(at 2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "1"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Voltage source, DC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=+ 2=-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Type" "DC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "ki_keywords" "simulation"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VDC_0_0"
+				(polyline
+					(pts
+						(xy -1.27 0.254) (xy 1.27 0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -0.254) (xy -1.27 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 -0.254) (xy -0.254 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -0.254) (xy 0.762 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "+"
+					(at 0 1.905 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(symbol "VDC_0_1"
+				(circle
+					(center 0 0)
+					(radius 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "VDC_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Simulation_SPICE:VSIN"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.0254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "V"
+				(at 2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "VSIN"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Voltage source, sinusoidal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=+ 2=-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Params" "dc=0 ampl=1 f=1k ac=1"
+				(at 2.54 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Sim.Type" "SIN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "ki_keywords" "simulation ac vac"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VSIN_0_0"
+				(arc
+					(start -1.27 0)
+					(mid -0.635 0.6323)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.27 0)
+					(mid 0.635 -0.6323)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "+"
+					(at 0 1.905 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(symbol "VSIN_0_1"
+				(circle
+					(center 0 0)
+					(radius 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "VSIN_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -1298,7 +1731,7 @@
 	)
 	(text "Level"
 		(exclude_from_sim no)
-		(at 164.592 132.588 0)
+		(at 164.846 133.096 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1338,7 +1771,7 @@
 	)
 	(text "Input polarizing to 4.5V and buffer"
 		(exclude_from_sim no)
-		(at 50.8 124.206 0)
+		(at 51.816 124.206 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1453,6 +1886,12 @@
 		(uuid "a560a357-4ff3-49c3-a6c5-40482da7c968")
 	)
 	(junction
+		(at 25.4 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c64cb848-6363-44c7-95bb-53a3d0299333")
+	)
+	(junction
 		(at 50.8 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1475,12 +1914,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e3d788ad-3c41-4e52-a1ff-9219ce24d371")
-	)
-	(junction
-		(at 59.69 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e88f70e3-2331-430b-b9d1-8271fab15808")
 	)
 	(junction
 		(at 50.8 39.37)
@@ -1570,16 +2003,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 99.06) (xy 34.29 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19e044d0-4a22-488d-a241-2e906382b120")
-	)
-	(wire
-		(pts
 			(xy 38.1 43.18) (xy 38.1 49.53)
 		)
 		(stroke
@@ -1637,16 +2060,6 @@
 			(type default)
 		)
 		(uuid "238cc3ad-f11c-4bdd-b9a0-30e539634994")
-	)
-	(wire
-		(pts
-			(xy 59.69 49.53) (xy 63.5 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "275cb3d0-7b9b-4da9-931c-f3ba7106280f")
 	)
 	(wire
 		(pts
@@ -1720,6 +2133,26 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 29.21) (xy 38.1 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3df1e168-be34-4eee-9ea9-9566d1783564")
+	)
+	(wire
+		(pts
+			(xy 25.4 49.53) (xy 38.1 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42d171cc-16ca-4d6b-8b23-cfdd30972ea5")
+	)
+	(wire
+		(pts
 			(xy 50.8 38.1) (xy 50.8 39.37)
 		)
 		(stroke
@@ -1750,7 +2183,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 104.14) (xy 144.78 109.22)
+			(xy 144.78 104.14) (xy 144.78 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1880,16 +2313,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 29.21) (xy 38.1 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f929465-8146-47d9-8975-ea7e2d2aa686")
-	)
-	(wire
-		(pts
 			(xy 167.64 104.14) (xy 167.64 105.41)
 		)
 		(stroke
@@ -1927,6 +2350,16 @@
 			(type default)
 		)
 		(uuid "92aa6f32-67a0-47c3-b22c-19a356a14dc8")
+	)
+	(wire
+		(pts
+			(xy 21.59 109.22) (xy 21.59 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94133e4d-7e8d-4024-8bb8-5c293746e439")
 	)
 	(wire
 		(pts
@@ -2000,6 +2433,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 29.21) (xy 25.4 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2ac3d92-b541-4300-b2eb-a62cb9e6b1b5")
+	)
+	(wire
+		(pts
 			(xy 38.1 29.21) (xy 50.8 29.21)
 		)
 		(stroke
@@ -2017,6 +2460,16 @@
 			(type default)
 		)
 		(uuid "b7dbc852-bfb1-4b63-80ac-fb5e5774eb06")
+	)
+	(wire
+		(pts
+			(xy 21.59 99.06) (xy 34.29 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9296f89-531d-4f0a-8198-445a185f8eaf")
 	)
 	(wire
 		(pts
@@ -2060,16 +2513,6 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 49.53) (xy 38.1 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd41cf4a-e9cb-4372-acf6-80dfeb30419f")
-	)
-	(wire
-		(pts
 			(xy 96.52 140.97) (xy 96.52 142.24)
 		)
 		(stroke
@@ -2110,7 +2553,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 113.03) (xy 167.64 120.65)
+			(xy 167.64 113.03) (xy 167.64 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2230,6 +2673,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 44.45) (xy 25.4 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd021457-f35e-4043-9c6c-c132927dc26f")
+	)
+	(wire
+		(pts
 			(xy 120.65 104.14) (xy 133.35 104.14)
 		)
 		(stroke
@@ -2257,54 +2710,6 @@
 			(type default)
 		)
 		(uuid "ffa761ba-e9fc-444d-b1a2-dc7f2c3a6ece")
-	)
-	(global_label "VIN"
-		(shape input)
-		(at 27.94 99.06 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "06efb3d6-010c-4a70-ba17-49b788aaba02")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 21.9309 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "V-"
-		(shape input)
-		(at 63.5 49.53 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "27595be9-9865-47ad-8bbc-9a67ff26fdad")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 69.1462 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 	)
 	(global_label "V+"
 		(shape input)
@@ -2351,30 +2756,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "V-"
-		(shape input)
-		(at 74.93 109.22 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6346d05d-f21c-43c2-89fa-c60c58a22ddf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.93 114.8662 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -2498,33 +2879,9 @@
 			)
 		)
 	)
-	(global_label "V-"
-		(shape input)
-		(at 106.68 111.76 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c471961d-0825-41c5-ad81-b2cdd1f5b956")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.68 117.4062 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "VREF"
 		(shape input)
-		(at 167.64 120.65 270)
+		(at 167.64 118.11 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2533,7 +2890,7 @@
 		)
 		(uuid "ccda4938-71cf-41ab-8268-8db87974486c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.64 120.65 0)
+			(at 167.64 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2541,30 +2898,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-	)
-	(global_label "9V"
-		(shape input)
-		(at 25.4 29.21 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ce801665-e445-43e8-8a0d-956f0370f65b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.1167 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -2581,30 +2914,6 @@
 		(uuid "e0097972-ac04-427a-bd13-2656ae3bdfaa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 55.88 121.8814 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "V-"
-		(shape input)
-		(at 193.04 114.3 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ec332334-ccef-410c-8fcf-1cba2e2bf6ef")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.04 119.9462 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2862,7 +3171,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d213c5c-f42f-41b5-91bc-58cce2cc367c")
-		(property "Reference" "Rf"
+		(property "Reference" "Rf1"
 			(at 101.6 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2924,7 +3233,7 @@
 		(instances
 			(project "buzz_dasp"
 				(path "/b43d30c6-6b59-4901-be46-ce3112f0bf3b"
-					(reference "Rf")
+					(reference "Rf1")
 					(unit 1)
 				)
 			)
@@ -3090,6 +3399,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 74.93 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "34e49642-d2cd-4994-ab19-81324a7041cb")
+		(property "Reference" "#PWR08"
+			(at 74.93 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14e2cb2a-31f7-4f5c-80ec-3ac32a62ece4")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/b43d30c6-6b59-4901-be46-ce3112f0bf3b"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 25.4 50.8 0)
 		(unit 1)
 		(body_style 1)
@@ -3188,7 +3575,7 @@
 				)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "100n"
 			(at 49.53 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3446,7 +3833,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 144.78 113.03 0)
+		(at 144.78 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3456,7 +3843,7 @@
 		(dnp no)
 		(uuid "4c3a69da-2548-4e38-8b48-466756815749")
 		(property "Reference" "C7"
-			(at 148.59 111.7599 0)
+			(at 148.59 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3467,7 +3854,7 @@
 			)
 		)
 		(property "Value" "33n"
-			(at 148.844 114.3 0)
+			(at 148.844 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3478,7 +3865,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 145.7452 116.84 0)
+			(at 145.7452 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3489,7 +3876,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 113.03 0)
+			(at 144.78 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3500,7 +3887,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 144.78 113.03 0)
+			(at 144.78 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3621,6 +4008,84 @@
 			(project "buzz_dasp"
 				(path "/b43d30c6-6b59-4901-be46-ce3112f0bf3b"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 21.59 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6daf211d-63ca-4103-b9f9-b70a4ea74a49")
+		(property "Reference" "#PWR02"
+			(at 21.59 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 21.59 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 21.59 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5fb212a-5586-4090-b708-2d2dc58181ed")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/b43d30c6-6b59-4901-be46-ce3112f0bf3b"
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -4000,6 +4465,200 @@
 		)
 	)
 	(symbol
+		(lib_id "Simulation_SPICE:VDC")
+		(at 25.4 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8e21829c-dc95-4e24-a7cc-be54dc8a5b21")
+		(property "Reference" "V1"
+			(at 29.21 37.9701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "9V"
+			(at 29.21 40.5101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
+			(at 25.4 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Voltage source, DC"
+			(at 25.4 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 25.4 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "DC"
+			(at 25.4 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "V"
+			(at 25.4 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "e7b869a1-18f7-4274-9f60-b4847e6bcc7b")
+		)
+		(pin "2"
+			(uuid "f6f363c1-5ba4-41ca-915d-a0b2727508d1")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/b43d30c6-6b59-4901-be46-ce3112f0bf3b"
+					(reference "V1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 193.04 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "90d53764-8168-482c-b20d-6132dd7848a7")
+		(property "Reference" "#PWR010"
+			(at 193.04 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 193.04 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 193.04 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c252d61-771e-4f95-8b41-ce91d600b12f")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/b43d30c6-6b59-4901-be46-ce3112f0bf3b"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 137.16 104.14 90)
 		(unit 1)
@@ -4160,6 +4819,133 @@
 		)
 	)
 	(symbol
+		(lib_id "Simulation_SPICE:VSIN")
+		(at 21.59 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3ba9620-31cb-4688-af2e-6ba798a8ec21")
+		(property "Reference" "V2"
+			(at 25.4 101.4701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VSIN"
+			(at 25.4 104.0101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
+			(at 21.59 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Voltage source, sinusoidal"
+			(at 21.59 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 21.59 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "dc=0 ampl=100m f=1k ac=1"
+			(at 25.4 106.5501 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sim.Type" "SIN"
+			(at 21.59 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "V"
+			(at 21.59 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "cc124205-62ce-45a4-a6e0-b59fd1d02360")
+		)
+		(pin "1"
+			(uuid "146a0ae2-b4fe-4664-b65f-717f28f79ab4")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/b43d30c6-6b59-4901-be46-ce3112f0bf3b"
+					(reference "V2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 102.87 133.35 180)
 		(unit 1)
@@ -4282,7 +5068,7 @@
 				)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "1k"
 			(at 38.1 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4363,7 +5149,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "47n"
 			(at 100.33 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4424,7 +5210,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 144.78 116.84 0)
+		(at 144.78 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4435,7 +5221,7 @@
 		(fields_autoplaced yes)
 		(uuid "b474a6d5-5303-43cf-a52e-5d6d9826a319")
 		(property "Reference" "#PWR05"
-			(at 144.78 123.19 0)
+			(at 144.78 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4446,7 +5232,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 144.78 121.92 0)
+			(at 144.78 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4456,7 +5242,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 116.84 0)
+			(at 144.78 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4467,7 +5253,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 116.84 0)
+			(at 144.78 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4478,7 +5264,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 144.78 116.84 0)
+			(at 144.78 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4512,7 +5298,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0b4a260-aa0a-4863-b32a-6fe670b60504")
-		(property "Reference" "Rin"
+		(property "Reference" "Rin1"
 			(at 99.06 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4576,7 +5362,7 @@
 		(instances
 			(project "buzz_dasp"
 				(path "/b43d30c6-6b59-4901-be46-ce3112f0bf3b"
-					(reference "Rin")
+					(reference "Rin1")
 					(unit 1)
 				)
 			)
@@ -4605,7 +5391,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "1M"
 			(at 58.42 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4824,7 +5610,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 232.41 106.68 270)
+		(at 232.41 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4835,7 +5621,7 @@
 		(fields_autoplaced yes)
 		(uuid "d65a6c58-df6d-4785-8705-fb18ab5d4318")
 		(property "Reference" "C9"
-			(at 232.41 100.33 90)
+			(at 231.521 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4845,7 +5631,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 232.41 102.87 90)
+			(at 231.521 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4855,7 +5641,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.3752 110.49 0)
+			(at 231.4448 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5190,6 +5976,84 @@
 			(project "buzz_dasp"
 				(path "/b43d30c6-6b59-4901-be46-ce3112f0bf3b"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 106.68 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "edb97cc8-fa83-4632-9914-58433370b3a7")
+		(property "Reference" "#PWR09"
+			(at 106.68 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 106.68 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 106.68 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fbc18d44-c4d1-42e5-abc2-cca21115cdf9")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/b43d30c6-6b59-4901-be46-ce3112f0bf3b"
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)

@@ -418,6 +418,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": "buzz_dasp_OP.wbk"
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -426,17 +434,35 @@
     "top_level_sheets": [
       {
         "filename": "buzz_dasp.kicad_sch",
-        "name": "buzz_dasp",
+        "name": "overdrive_circuit",
         "uuid": "b43d30c6-6b59-4901-be46-ce3112f0bf3b"
+      },
+      {
+        "filename": "distorsion_circuit.kicad_sch",
+        "name": "distorsion_circuit",
+        "uuid": "cea403fe-9df1-4883-8f41-397afd57a660"
+      },
+      {
+        "filename": "fuzz_circuit.kicad_sch",
+        "name": "fuzz_circuit",
+        "uuid": "fbb9af17-da2b-4c2f-8792-21af741eea91"
       }
     ],
-    "used_designators": "#PWR1-6,C1-8,D1-3,R1-6,RV1,U1-3",
+    "used_designators": "#PWR1-6,#PWR8-28,C1-8,C10-19,C22-26,D1-6,Q1,R1-6,R8-15,R18-22,RV1,RV3-4,Rf1-2,Rin1-2,U1-8,V1-6",
     "variants": []
   },
   "sheets": [
     [
       "b43d30c6-6b59-4901-be46-ce3112f0bf3b",
-      "buzz_dasp"
+      "overdrive_circuit"
+    ],
+    [
+      "cea403fe-9df1-4883-8f41-397afd57a660",
+      "distorsion_circuit"
+    ],
+    [
+      "fbb9af17-da2b-4c2f-8792-21af741eea91",
+      "fuzz_circuit"
     ]
   ],
   "text_variables": {},
