@@ -1,0 +1,14 @@
+# Agent context files (local only)
+AGENTS.md
+CLAUDE.md
+
+# KiCad backups, autosaves, and lock files
+*-backups/
+buzz_dasp/buzz_dasp-backups/
+_autosave-*
+*~
+~*.lck
+*.lck
+*.bak
+*-cache.lib
+fp-info-cache

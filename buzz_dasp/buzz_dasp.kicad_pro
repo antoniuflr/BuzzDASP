@@ -446,12 +446,26 @@
         "filename": "fuzz_circuit.kicad_sch",
         "name": "fuzz_circuit",
         "uuid": "fbb9af17-da2b-4c2f-8792-21af741eea91"
+      },
+      {
+        "filename": "preamp_circuit.kicad_sch",
+        "name": "preamp_circuit",
+        "uuid": "ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
+      },
+      {
+        "filename": "power_supply.kicad_sch",
+        "name": "power_supply",
+        "uuid": "f9589638-fd0f-418d-a9c6-cdb18ab87fab"
       }
     ],
-    "used_designators": "#PWR1-6,#PWR8-28,C1-8,C10-19,C22-26,D1-6,Q1,R1-6,R8-15,R18-22,RV1,RV3-4,Rf1-2,Rin1-2,U1-8,V1-6",
+    "used_designators": "#PWR1-6,#PWR8-28,#PWR33,C1-8,C10-19,C22-26,C31,D1-6,Q1,R1-6,R8-15,R18-22,RV1,RV3-4,RV7,Rf1-2,Rin1-2,U1-8,U10,V1-6",
     "variants": []
   },
   "sheets": [
+    [
+      "f9589638-fd0f-418d-a9c6-cdb18ab87fab",
+      "power_supply"
+    ],
     [
       "b43d30c6-6b59-4901-be46-ce3112f0bf3b",
       "overdrive_circuit"
@@ -463,6 +477,10 @@
     [
       "fbb9af17-da2b-4c2f-8792-21af741eea91",
       "fuzz_circuit"
+    ],
+    [
+      "ec49c85b-6f45-4cf4-8d01-fc673d53bf31",
+      "preamp_circuit"
     ]
   ],
   "text_variables": {},
