@@ -1260,46 +1260,6 @@
 		)
 		(uuid "9a42cbfe-9398-4417-a933-6159ad398556")
 	)
-	(text "Input polarizing to 4.5V and buffer"
-		(exclude_from_sim no)
-		(at 49.276 129.286 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "44ac3ee1-2c2e-4fca-9b24-d6df0842a845")
-	)
-	(text "Distorsion Circuit"
-		(exclude_from_sim no)
-		(at 39.878 72.136 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "58360dca-7d6a-4f6d-9141-3b286a8ce472")
-	)
-	(text "Clipping stage"
-		(exclude_from_sim no)
-		(at 134.112 137.922 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "7b04dbff-2507-4c63-8cd0-e0b90ae801dd")
-	)
-	(text "Gain stage"
-		(exclude_from_sim no)
-		(at 96.266 160.528 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "9b9fcd05-f83c-43d9-9eb6-ce2e194c350f")
-	)
 	(junction
 		(at 93.98 127)
 		(diameter 0)
@@ -2175,6 +2135,102 @@
 			(type default)
 		)
 		(uuid "fc534d62-366f-4d23-85e6-74e4d0317f76")
+	)
+	(text "Distortion Circuit"
+		(exclude_from_sim no)
+		(at 20.32 16.51 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3a4db69a-27d1-5ea0-ba8c-1d312bed631b")
+	)
+	(text "1. Input polarizing to 4.5V and buffer"
+		(exclude_from_sim no)
+		(at 25.4 130.81 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "db700e6a-b7f1-59ae-b38a-3e1ce6f5fc09")
+	)
+	(text "2. Gain stage"
+		(exclude_from_sim no)
+		(at 86.36 157.48 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ff263496-9b40-5a32-ba53-5c7f418c8c16")
+	)
+	(text "3. Hard clipping stage"
+		(exclude_from_sim no)
+		(at 124.46 137.16 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "2aa3b439-750b-5c4b-8522-b149e7232cdf")
+	)
+	(text "4. Tone stack & buffer"
+		(exclude_from_sim no)
+		(at 177.8 154.94 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "b1350369-d26e-5310-8619-33a6f442bdba")
+	)
+	(text "5. Buffer and output polarizing to 0V"
+		(exclude_from_sim no)
+		(at 215.9 143.51 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "7c9d86da-8790-51a6-ac81-375e2d6928ac")
+	)
+	(text "GAIN"
+		(exclude_from_sim no)
+		(at 111.76 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "894d9d4b-99cf-50c2-9544-fbad8a0511dc")
+	)
+	(text "TONE"
+		(exclude_from_sim no)
+		(at 224.79 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d33838c9-452c-5709-b42f-a7f6e970f20e")
 	)
 	(global_label "DIST_OUT"
 		(shape input)
