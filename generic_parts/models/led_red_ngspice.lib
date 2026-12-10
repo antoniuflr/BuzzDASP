@@ -1,0 +1,8 @@
+* Standard diffused Red LED (625-635 nm) SPICE model for ngspice / KiCad.
+* Nominal Vf ~ 1.60 V @ 0.1 mA, ~ 1.71 V @ 1 mA, ~ 1.75 V @ 2 mA, ~ 1.81 V @ 5 mA.
+* Used as symmetric soft-clamp & visual CLIP indicator protecting Daisy Seed AUDIO_IN (max +/-1.8 V).
+*
+.subckt LED_RED  K A
+D1 A K DLED_RED
+.model DLED_RED D(Is=1e-19 N=1.8 Rs=5 Cjo=20p Bv=5 Ibv=10u)
+.ends

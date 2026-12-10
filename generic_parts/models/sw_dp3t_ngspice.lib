@@ -1,0 +1,16 @@
+* Parameterized 2P3T (DP3T) switch model for ngspice / KiCad SPICE simulation.
+* Used for the 3-way Mid frequency selector in preamp_circuit.kicad_sch.
+*
+* Set Sim.Params on SW1 to:
+*   pos=1  -> Lo-Mids (375 Hz: A0-A1, B0-B1)
+*   pos=2  -> Mids    (802 Hz: A0-A2, B0-B2)
+*   pos=3  -> Hi-Mids (1.69 kHz: A0-A3, B0-B3)
+*
+.subckt SW_DP3T  A0 A1 A2 A3  B0 B1 B2 B3  params: pos=2
+Ra1 A0 A1 { (pos == 1) ? 0.01 : 1G }
+Ra2 A0 A2 { (pos == 2) ? 0.01 : 1G }
+Ra3 A0 A3 { (pos == 3) ? 0.01 : 1G }
+Rb1 B0 B1 { (pos == 1) ? 0.01 : 1G }
+Rb2 B0 B2 { (pos == 2) ? 0.01 : 1G }
+Rb3 B0 B3 { (pos == 3) ? 0.01 : 1G }
+.ends

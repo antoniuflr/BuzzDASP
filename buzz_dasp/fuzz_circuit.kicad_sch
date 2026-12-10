@@ -1527,6 +1527,90 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Fuzz Circuit"
+		(exclude_from_sim no)
+		(at 20.32 16.51 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "10957299-11da-54f7-82a6-9197f21cb885")
+	)
+	(text "3. Level"
+		(exclude_from_sim no)
+		(at 178.816 133.858 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "112b1f50-c7cd-5a3e-90f1-9ca8928fa9b5")
+	)
+	(text "2. BJT fuzz stage (BC549C)"
+		(exclude_from_sim no)
+		(at 109.728 144.526 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "37e2899a-23d3-5c59-9776-80dbf0687e5b")
+	)
+	(text "4. Buffer and output polarizing to 0V"
+		(exclude_from_sim no)
+		(at 213.868 137.414 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3971e045-1030-509c-a224-59a15dd9ddcf")
+	)
+	(text "FUZZ"
+		(exclude_from_sim no)
+		(at 124.46 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5ad587f8-3065-55c5-aa5c-12905ee7836c")
+	)
+	(text "LEVEL"
+		(exclude_from_sim no)
+		(at 179.324 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a68e322e-c627-5d72-84c7-32c961fd152c")
+	)
+	(text "1. Input polarizing to 4.5V and buffer"
+		(exclude_from_sim no)
+		(at 25.4 130.81 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "db700e6a-b7f1-59ae-b38a-3e1ce6f5fc09")
+	)
 	(junction
 		(at 53.34 104.14)
 		(diameter 0)
@@ -2034,90 +2118,6 @@
 			(type default)
 		)
 		(uuid "fbdc3eb9-710f-4c88-99be-9c9089d5ba7f")
-	)
-	(text "Fuzz Circuit"
-		(exclude_from_sim no)
-		(at 20.32 16.51 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "10957299-11da-54f7-82a6-9197f21cb885")
-	)
-	(text "1. Input polarizing to 4.5V and buffer"
-		(exclude_from_sim no)
-		(at 25.4 130.81 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "db700e6a-b7f1-59ae-b38a-3e1ce6f5fc09")
-	)
-	(text "2. BJT fuzz stage (BC549C)"
-		(exclude_from_sim no)
-		(at 101.6 146.05 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "37e2899a-23d3-5c59-9776-80dbf0687e5b")
-	)
-	(text "3. Level"
-		(exclude_from_sim no)
-		(at 177.8 130.81 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "112b1f50-c7cd-5a3e-90f1-9ca8928fa9b5")
-	)
-	(text "4. Buffer and output polarizing to 0V"
-		(exclude_from_sim no)
-		(at 205.74 138.43 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "3971e045-1030-509c-a224-59a15dd9ddcf")
-	)
-	(text "FUZZ"
-		(exclude_from_sim no)
-		(at 124.46 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "5ad587f8-3065-55c5-aa5c-12905ee7836c")
-	)
-	(text "LEVEL"
-		(exclude_from_sim no)
-		(at 175.26 114.3 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "a68e322e-c627-5d72-84c7-32c961fd152c")
 	)
 	(global_label "V+"
 		(shape input)

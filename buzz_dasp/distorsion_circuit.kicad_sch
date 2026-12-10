@@ -1222,43 +1222,101 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 88.9 83.82)
-		(end 121.92 162.56)
-		(stroke
-			(width 0)
-			(type default)
-			(color 255 86 17 1)
+	(text "3. Hard clipping stage"
+		(exclude_from_sim no)
+		(at 128.524 140.208 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
 		)
-		(fill
-			(type none)
-		)
-		(uuid "11fe864c-74d6-40ff-b6a7-b9fe5e0b9958")
+		(uuid "2aa3b439-750b-5c4b-8522-b149e7232cdf")
 	)
-	(rectangle
-		(start 30.48 78.74)
-		(end 86.36 130.81)
-		(stroke
-			(width 0)
-			(type default)
+	(text "Distortion Circuit"
+		(exclude_from_sim no)
+		(at 20.32 16.51 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+				(bold yes)
+			)
+			(justify left)
 		)
-		(fill
-			(type none)
-		)
-		(uuid "178bc5a7-b96c-49e0-8fe9-9a464c763dc1")
+		(uuid "3a4db69a-27d1-5ea0-ba8c-1d312bed631b")
 	)
-	(rectangle
-		(start 127 96.52)
-		(end 156.21 139.7)
-		(stroke
-			(width 0)
-			(type solid)
-			(color 24 255 1 1)
+	(text "5. Buffer and output polarizing to 0V"
+		(exclude_from_sim no)
+		(at 232.41 146.05 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
 		)
-		(fill
-			(type none)
+		(uuid "7c9d86da-8790-51a6-ac81-375e2d6928ac")
+	)
+	(text "GAIN"
+		(exclude_from_sim no)
+		(at 111.76 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
 		)
-		(uuid "9a42cbfe-9398-4417-a933-6159ad398556")
+		(uuid "894d9d4b-99cf-50c2-9544-fbad8a0511dc")
+	)
+	(text "4. Tone stack & buffer"
+		(exclude_from_sim no)
+		(at 188.976 155.956 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "b1350369-d26e-5310-8619-33a6f442bdba")
+	)
+	(text "TONE"
+		(exclude_from_sim no)
+		(at 224.79 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d33838c9-452c-5709-b42f-a7f6e970f20e")
+	)
+	(text "1. Input polarizing to 4.5V and buffer"
+		(exclude_from_sim no)
+		(at 25.4 130.81 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "db700e6a-b7f1-59ae-b38a-3e1ce6f5fc09")
+	)
+	(text "2. Gain stage"
+		(exclude_from_sim no)
+		(at 95.504 160.02 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ff263496-9b40-5a32-ba53-5c7f418c8c16")
 	)
 	(junction
 		(at 93.98 127)
@@ -2135,102 +2193,6 @@
 			(type default)
 		)
 		(uuid "fc534d62-366f-4d23-85e6-74e4d0317f76")
-	)
-	(text "Distortion Circuit"
-		(exclude_from_sim no)
-		(at 20.32 16.51 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "3a4db69a-27d1-5ea0-ba8c-1d312bed631b")
-	)
-	(text "1. Input polarizing to 4.5V and buffer"
-		(exclude_from_sim no)
-		(at 25.4 130.81 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "db700e6a-b7f1-59ae-b38a-3e1ce6f5fc09")
-	)
-	(text "2. Gain stage"
-		(exclude_from_sim no)
-		(at 86.36 157.48 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "ff263496-9b40-5a32-ba53-5c7f418c8c16")
-	)
-	(text "3. Hard clipping stage"
-		(exclude_from_sim no)
-		(at 124.46 137.16 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "2aa3b439-750b-5c4b-8522-b149e7232cdf")
-	)
-	(text "4. Tone stack & buffer"
-		(exclude_from_sim no)
-		(at 177.8 154.94 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "b1350369-d26e-5310-8619-33a6f442bdba")
-	)
-	(text "5. Buffer and output polarizing to 0V"
-		(exclude_from_sim no)
-		(at 215.9 143.51 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "7c9d86da-8790-51a6-ac81-375e2d6928ac")
-	)
-	(text "GAIN"
-		(exclude_from_sim no)
-		(at 111.76 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "894d9d4b-99cf-50c2-9544-fbad8a0511dc")
-	)
-	(text "TONE"
-		(exclude_from_sim no)
-		(at 224.79 106.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "d33838c9-452c-5709-b42f-a7f6e970f20e")
 	)
 	(global_label "DIST_OUT"
 		(shape input)

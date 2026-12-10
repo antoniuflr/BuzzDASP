@@ -1,0 +1,43 @@
+* Adapted for ngspice from Diotec BC549C model, 2017-12-04.
+* Source: https://diotec.com/request/spice/bc549c.zip
+* Changes: numeric pi; omit LTspice-only breakdown/rating metadata.
+* Intended for normal 9 V operation, not breakdown characterization.
+* SPICE model NPN bipolar transistor ***BC549C***
+* Use the symbol file ***bc549c.asy***
+*
+* (c) Diotec Semiconductor AG
+* www.diotec.com
+* 2017-12-04
+*
+*********************************************************
+* This model is for simulation purposes only. It does   *
+* not replace reviewing of the data sheet nor real life *
+* testing of the part inside the application.           *
+*********************************************************
+*
+.subckt BC549C  C  B  E  params: Vceo=30 Vcbo=30 Vebo=5 Ic=100m hfe=800 Ices=.2n Vbe=580m ft=300Meg Ccbo=3.5p Cebo=9p Rc=1 Rb=.1 Re=.1 Eg=1.11 Xti=3
+
+* Above values are an example for the ***BC549C***. Using the
+* above symbol file allows for direct insertion of other values
+* according to these data sheet parameters:
+*
+* Vceo    	Collector Emitter voltage, Base open
+* Vcbo		Collector Base voltage, Emitter open
+* Vebo    	Emitter Base voltage, Collector open
+* Ic		DC Collector current
+* hfe		Max DC current gain
+* Ices		Collector Emitter cut-off current
+* Vbe		Min Base Emitter voltage
+* ft		Gain bandwidth product
+* Ccbo		Typ. Collector Base capacitance
+* Cebo		Typ. Emitter Base capacitance
+* Rc/Rb/Re	Fixed values
+*
+* Activation energy: Eg=1.11 for Si (npn) transistor
+* Sat.-current temp. exp: Xti=3 for Si (npn) transistor
+
+Q  C B E  Transistor
+
+.model Transistor NPN(Is={Ices/2} Bf={hfe} Vje={Vbe} Tf={1/(2*3.141592653589793*ft)} Eg={Eg} Xti={Xti} Cjc={Ccbo*2} Cje={Cebo*2} Rc={Rc} Rb={Rb} Re={Re})
+
+.ends

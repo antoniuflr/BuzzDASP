@@ -661,6 +661,42 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "1. 9V DC Input & Decoupling"
+		(exclude_from_sim no)
+		(at 25.4 31.75 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "28b7aaa5-35ff-574a-a284-51a28cefcada")
+	)
+	(text "2. Virtual Ground Divider (VREF = 4.5V)"
+		(exclude_from_sim no)
+		(at 53.34 68.58 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3cf56633-6ff0-5cc6-a377-943e5b342ad8")
+	)
+	(text "Power Supply (9V DC & Virtual Ground VREF = 4.5V)"
+		(exclude_from_sim no)
+		(at 20.32 16.51 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6dab4fde-2956-5d28-bf74-887345500f75")
+	)
 	(junction
 		(at 49.53 38.1)
 		(diameter 0)
@@ -892,42 +928,6 @@
 			(type default)
 		)
 		(uuid "f3c3d239-2bbb-46da-acb9-38923ace010a")
-	)
-	(text "Power Supply (9V DC & Virtual Ground VREF = 4.5V)"
-		(exclude_from_sim no)
-		(at 20.32 16.51 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "6dab4fde-2956-5d28-bf74-887345500f75")
-	)
-	(text "1. 9V DC Input & Decoupling"
-		(exclude_from_sim no)
-		(at 25.4 31.75 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "28b7aaa5-35ff-574a-a284-51a28cefcada")
-	)
-	(text "2. Virtual Ground Divider (VREF = 4.5V)"
-		(exclude_from_sim no)
-		(at 53.34 68.58 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "3cf56633-6ff0-5cc6-a377-943e5b342ad8")
 	)
 	(global_label "V+"
 		(shape input)
