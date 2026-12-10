@@ -1,0 +1,52 @@
+.title KiCad schematic
+.include "../../../models/1n4148w.lib"
+.include "../../../models/bc849c_ngspice.lib"
+.include "../../../models/led_red_ngspice.lib"
+.include "../../../models/opa167x_packages.lib"
+.include "../../../models/sw_dp3t_ngspice.lib"
+.model __RV2 potentiometer( r=100k position=0.5 )
+.model __RV1 potentiometer( r=250k position=0.1 )
+.model __RV4 potentiometer( r=20k position=0.5 )
+.model __RV3 potentiometer( r=500k position=0.1 )
+.model __RV6 potentiometer( r=100k position=0.25 )
+.model __RV5 potentiometer( r=2.2k position=0.5 )
+.model __RV9 potentiometer( r=10k position=0.5 )
+.model __RV8 potentiometer( r=10k position=0.5 )
+.model __RV10 potentiometer( r=10k position=0.5 )
+.model __RV7 potentiometer( r=10k position=0.5 )
+V1 V+ GND DC 9 
+C1 V+ GND 100u
+R1 V+ VREF 10k
+C2 VREF GND 100u
+R2 VREF GND 10k
+R11 Net-_U2A-+_ VREF 1Meg
+R10 OD_OUT Net-_C12-Pad1_ 1k
+C12 Net-_C12-Pad1_ Net-_U2A-+_ 100n
+VMON_U2A monitor_U2A Net-_U2A--_ 0
+VMON_U2B monitor_U2B Net-_R12-Pad1_ 0
+VMON_U2C monitor_U2C Net-_U2C--_ 0
+VMON_U2D monitor_U2D Net-_U2D--_ 0
+VSUP_U2 V+ supply_U2 0
+XU2 monitor_U2A Net-_U2A--_ Net-_U2A-+_ supply_U2 Net-_U2A--_ Net-_U2B--_ monitor_U2B monitor_U2C Net-_U2C--_ Net-_D4-A_ GND Net-_U2D-+_ Net-_U2D--_ monitor_U2D OPA1679
+R17 Net-_C21-Pad2_ VREF 6.8k
+C16 Net-_D4-A_ GND 4.7n
+C21 Net-_U2C--_ Net-_C21-Pad2_ 22n
+R16 Net-_U2C--_ Net-_C20-Pad1_ 6.8k
+C20 Net-_C20-Pad1_ VREF 100n
+ARV4 Net-_C20-Pad1_ Net-_U2D-+_ Net-_C21-Pad2_ __RV4
+Rin2 Net-_C14-Pad2_ VREF 4.7k
+R12 Net-_R12-Pad1_ Net-_D4-A_ 10k
+ARV3 Net-_R12-Pad1_ Net-_RV3-Pad2_ Net-_RV3-Pad2_ __RV3
+D4 Net-_D4-A_ VREF 1N4148W
+D5 VREF Net-_D4-A_ 1N4148W
+Rf2 Net-_U2B--_ Net-_RV3-Pad2_ 10k
+C14 Net-_U2B--_ Net-_C14-Pad2_ 22n
+R14 DIST_OUT GND 100k
+C18 Net-_U2D--_ DIST_OUT 2.2u
+C5 V+ GND 100n
+V2 OD_OUT 0 DC 0 SIN(0 0.1 1000) AC 1
+
+.option method=gear
+.save all
+.ac dec 80 20 20k
+.end

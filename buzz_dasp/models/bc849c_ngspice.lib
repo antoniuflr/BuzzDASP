@@ -1,0 +1,9 @@
+* Representative BC849C nominal model, originally marked Siemens.
+* Source https://github.com/kicad-spice-library/KiCad-Spice-Library/blob/master/Models/Transistor/BJT/BJT.lib
+* Hardware selection Nexperia BC849C,215 / JLCPCB C334244.
+* This family model supports bias/gain checks. Production noise and matching
+* require measurement on the selected manufacturer's part.
+.subckt BC849C C B E params: beta=462.4
+Q1 C B E BC849C_CORE
+.model BC849C_CORE NPN(Is=7.049f Xti=3 Eg=1.11 Vaf=29.03 Bf={beta} Ise=57.19f Ne=2.002 Ikf=.1609 Nk=.6124 Xtb=1.5 Br=3.988 Isc=10.68f Nc=2.417 Ikr=2.721 Rc=1.374 Cjc=7.287p Mjc=.3333 Vjc=.5 Fc=.5 Cje=9.485p Mje=.3333 Vje=.5 Tr=10n Tf=663.1p Itf=1.423 Xtf=14.94 Vtf=10)
+.ends BC849C

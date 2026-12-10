@@ -1,0 +1,15 @@
+{
+  "workbook_op": {
+    "passed": true
+  },
+  "workbook_ac": {
+    "passed": true
+  },
+  "workbook_tran": {
+    "passed": true
+  },
+  "workbook_fft": {
+    "passed": true,
+    "frequency_resolution_hz": 50
+  }
+}

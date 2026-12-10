@@ -1,0 +1,48 @@
+.title KiCad schematic
+.include "../../../models/1n4148w.lib"
+.include "../../../models/bc849c_ngspice.lib"
+.include "../../../models/led_red_ngspice.lib"
+.include "../../../models/opa167x_packages.lib"
+.include "../../../models/sw_dp3t_ngspice.lib"
+.model __RV2 potentiometer( r=100k position=0.5 )
+.model __RV1 potentiometer( r=250k position=0.1 )
+.model __RV4 potentiometer( r=20k position=0.5 )
+.model __RV3 potentiometer( r=500k position=0.1 )
+.model __RV6 potentiometer( r=100k position=1 )
+.model __RV5 potentiometer( r=2.2k position=0.5 )
+.model __RV9 potentiometer( r=10k position=0.5 )
+.model __RV8 potentiometer( r=10k position=0.5 )
+.model __RV10 potentiometer( r=10k position=0.5 )
+.model __RV7 potentiometer( r=10k position=0.5 )
+V1 V+ GND DC 9 
+C1 V+ GND 100u
+R1 V+ VREF 10k
+C2 VREF GND 100u
+R2 VREF GND 10k
+R18 DIST_OUT Net-_C24-Pad1_ 1k
+R19 Net-_U3A-+_ VREF 1Meg
+C24 Net-_C24-Pad1_ Net-_U3A-+_ 100n
+VMON_U3A monitor_U3A Net-_U3A--_ 0
+VMON_U3B monitor_U3B Net-_U3B--_ 0
+VSUP_U3 V+ supply_U3 0
+XU3 monitor_U3A Net-_U3A--_ Net-_U3A-+_ GND Net-_U3B-+_ Net-_U3B--_ monitor_U3B supply_U3 OPA1678
+ARV6 VREF Net-_U3B-+_ Net-_R25-Pad2_ __RV6
+C30 Net-_C30-Pad1_ FUZZ_OUT 10u
+R26 Net-_U3B--_ Net-_C30-Pad1_ 100
+C25 V+ GND 100n
+R22 FUZZ_OUT GND 100k
+C27 Net-_U3A--_ Net-_Q1-B_ 1u
+R23 V+ Net-_Q1-B_ 100k
+R24 Net-_Q1-B_ GND 18k
+R25 Net-_C26-Pad2_ Net-_R25-Pad2_ 100k
+C26 Net-_Q1-C_ Net-_C26-Pad2_ 1u
+XQ1 Net-_Q1-C_ Net-_Q1-B_ Net-_Q1-E_ BC849C
+R20 V+ Net-_Q1-C_ 10k
+C28 Net-_C28-Pad1_ GND 22u
+ARV5 GND Net-_C28-Pad1_ Net-_Q1-E_ __RV5
+V2 DIST_OUT 0 DC 0 SIN(0 0.1 1000) AC 1
+
+.option method=gear
+.save all
+.ac dec 20 100 10k
+.end

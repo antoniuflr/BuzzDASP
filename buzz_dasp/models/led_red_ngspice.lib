@@ -1,5 +1,5 @@
-* Standard diffused Red LED (625-635 nm) SPICE model for ngspice / KiCad.
-* Nominal Vf ~ 1.60 V @ 0.1 mA, ~ 1.71 V @ 1 mA, ~ 1.75 V @ 2 mA, ~ 1.81 V @ 5 mA.
+* SMD 0603 Red LED (Hubei KENTO KT-0603R, LCSC C2286, 615-630 nm) SPICE model for ngspice / KiCad.
+* Nominal Vf ~ 1.61 V @ 0.1 mA, ~ 1.72 V @ 1 mA, ~ 1.77 V @ 2.6 mA, ~ 1.95 V @ 20 mA.
 * Used as symmetric soft-clamp & visual CLIP indicator protecting Daisy Seed AUDIO_IN (max +/-1.8 V).
 *
 .subckt LED_RED  K A

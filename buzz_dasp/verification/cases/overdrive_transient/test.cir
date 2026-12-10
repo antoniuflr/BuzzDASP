@@ -1,0 +1,50 @@
+.title KiCad schematic
+.include "../../../models/1n4148w.lib"
+.include "../../../models/bc849c_ngspice.lib"
+.include "../../../models/led_red_ngspice.lib"
+.include "../../../models/opa167x_packages.lib"
+.include "../../../models/sw_dp3t_ngspice.lib"
+.model __RV2 potentiometer( r=100k position=0.5 )
+.model __RV1 potentiometer( r=250k position=0.1 )
+.model __RV4 potentiometer( r=20k position=0.5 )
+.model __RV3 potentiometer( r=500k position=0.1 )
+.model __RV6 potentiometer( r=100k position=0.25 )
+.model __RV5 potentiometer( r=2.2k position=0.5 )
+.model __RV9 potentiometer( r=10k position=0.5 )
+.model __RV8 potentiometer( r=10k position=0.5 )
+.model __RV10 potentiometer( r=10k position=0.5 )
+.model __RV7 potentiometer( r=10k position=0.5 )
+V1 V+ GND DC 9 
+C1 V+ GND 100u
+R1 V+ VREF 10k
+C2 VREF GND 100u
+R2 VREF GND 10k
+R4 Net-_U1A-+_ VREF 1Meg
+VMON_U1A monitor_U1A Net-_U1A--_ 0
+VMON_U1B monitor_U1B Net-_D2-K_ 0
+VMON_U1C monitor_U1C Net-_U1C--_ 0
+VMON_U1D monitor_U1D Net-_U1D--_ 0
+VSUP_U1 V+ supply_U1 0
+XU1 monitor_U1A Net-_U1A--_ Net-_U1A-+_ supply_U1 Net-_U1A--_ Net-_D1-A_ monitor_U1B monitor_U1C Net-_U1C--_ Net-_U1C-+_ GND VREF Net-_U1D--_ monitor_U1D OPA1679
+R3 /overdrive_circuit/VIN Net-_C3-Pad1_ 1k
+V2 /overdrive_circuit/VIN 0 DC 0 SIN(0 0.1 1000) AC 1
+C3 Net-_C3-Pad1_ Net-_U1A-+_ 100n
+C7 Net-_C7-Pad1_ GND 33n
+ARV2 VREF Net-_U1C-+_ Net-_C7-Pad1_ __RV2
+R7 OD_OUT GND 100k
+R5 Net-_D2-K_ Net-_C7-Pad1_ 1k
+R6 Net-_U1C--_ Net-_C9-Pad1_ 100
+C9 Net-_C9-Pad1_ OD_OUT 2.2u
+C4 V+ GND 100n
+Rin1 Net-_C6-Pad2_ VREF 4.7k
+ARV1 Net-_D2-K_ Net-_RV1-Pad2_ Net-_RV1-Pad2_ __RV1
+C6 Net-_D1-A_ Net-_C6-Pad2_ 47n
+Rf1 Net-_D1-A_ Net-_RV1-Pad2_ 4.7k
+D1 Net-_D1-A_ Net-_D1-K_ 1N4148W
+D2 Net-_D1-K_ Net-_D2-K_ 1N4148W
+D3 Net-_D2-K_ Net-_D1-A_ 1N4148W
+
+.option method=gear
+.save all
+.tran 5u 30m 0 5u
+.end

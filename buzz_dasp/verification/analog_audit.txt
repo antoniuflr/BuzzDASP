@@ -1,0 +1,130 @@
+Verificare analogică buzz_dasp, 10 decembrie 2026
+
+KiCad 10.0.8 și ngspice 45.2, mod PSpice + LTspice + KiCad.
+ERC final are 0 erori și 0 avertismente. Verificarea modelelor SPICE este activă.
+
+Modificări aplicate
+
+U1D și U5B sunt repetoare la VREF, cu intrarea + la VREF și ieșirea legată la intrarea -.
+Cele cinci capsule folosesc un model de pachet cu 16 nuclee OPA167x în total.
+Pinii de alimentare și toate cele 14 etaje utile au fost verificați din netlist.
+U1 și U2 aparțin Overdrive și Distortion, U3 aparține Fuzz, U4 și U5 aparțin Preamp.
+Modelele TI păstrează ecuațiile originale și adaugă estimări numerice locale .nodeset.
+Acestea ajută convergența DC la alimentarea de 9 V. Potențialele rezultate se pot modifica.
+Au fost atribuite footprinturile și câmpurile MPN/LCSC pentru capsule, decuplări și D1-D5.
+Au fost adăugate două PWR_FLAG pe alimentare și GND.
+SW1 avea un simbol personalizat cu geometrie și numerotare diferite de biblioteca standard.
+Acesta este acum în biblioteca locală buzz_dasp.kicad_sym. Maparea existentă a fost păstrată.
+Cached LED a fost sincronizat cu biblioteca standard. Modelul rămâne la instanțele D6/D7.
+Q1 este acum BC849C,215 Nexperia, SOT-23, C334244, cu 1=B, 2=E, 3=C.
+BC549C era indisponibil pe JLCPCB. Noul model BC849C este reprezentativ pentru familie.
+Modelul original simplificat avea VBE de aproximativ 0,40 V în punctul de repaus.
+Noul model de familie produce aproximativ 0,63 V și un punct de repaus coerent cu calculul polarizării.
+Modelul este marcat Siemens în sursa publică. Zgomotul și variațiile de lot Nexperia cer măsurători.
+
+Poziții inițiale pentru simulare
+
+RV1=0.1, RV2=0.5, RV3=0.1, RV4=0.5, RV5=0.5, RV6=0.25.
+RV7=0.5, RV8=0.5, RV9=0.5, RV10=0.5, SW1=2.
+RV2 are ordinea pinilor modelului inversată, astfel încât pos=0 înseamnă nivel minim.
+Simularea completă nominală folosește un sinus de 100 mV vârf la 1 kHz.
+Workbookul are tranzitoriu de 100 ms, cu afișarea ultimelor 20 ms și pas maxim 5 us.
+OP, AC, TRAN și comenzile FFT din workbook au fost verificate cu schema finală.
+FFT are rezoluție de 50 Hz pentru fereastra de 20 ms.
+Semnalul de intrare și comenzile FFT indică acum /overdrive_circuit/VIN.
+Salvarea tranzitorie include nodurile externe utile și curentul sursei.
+
+Rezultate DC
+
+Curent total la 9 V, 27 C, fără semnal, aproximativ 32.858 mA.
+VREF este 4.501301 V, iar VOUT este practic 0 V DC.
+Cele trei OPA1679 consumă nominal câte 8 mA. Cele două OPA1678 consumă câte 4 mA.
+Consumul modelelor include cele două canale nefolosite, care sunt alimentate.
+Q1 are VB=1.363 V, VE=0.731 V, VC=5.683 V.
+IC calculat din R20 este 0.332 mA.
+Au convergent și punctele DC la 8,55 V și 9,45 V, respectiv la 0 C și 70 C.
+Au fost variate valorile BF ale modelului Q1 între 420 și 800.
+Acestea sunt verificări nominale și sensibilități ale modelului, cu componente pasive la valorile nominale.
+
+Curent, putere și decuplare
+
+În lanțul complet nominal, curentul sursei variază între 32.812 și 33.507 mA.
+Cea mai mare putere pe un rezistor din tranzitoriile terminate este 2.610 mW, pe R20.
+Testul de anvelopă al limitatorului generic produce aproximativ 2,8 mA și 7,7 mW pe R39.
+Limita din fișa TI este 2,8 mA pe canal pe intervalul de temperatură specificat.
+Pentru 16 canale rezultă 44,8 mA înaintea celorlalte sarcini. Un buget analogic de 60 mA include marjă.
+La 9,45 V, puterea de repaus conservatoare a unei capsule quad este aproximativ 106 mW.
+Cu RthetaJA de 127 C/W pentru TSSOP, creșterea termică estimată este aproximativ 13,4 C.
+Pentru SOIC-8 dual rezultă aproximativ 7,6 C, înaintea contribuției sarcinii de ieșire.
+Aceste estimări folosesc condițiile termice de referință din datasheet și depind de PCB.
+Fiecare capsulă are deja un condensator de 100 nF între alimentare și GND.
+Poziționarea lui lângă pinii capsulei rămâne de verificat pe PCB.
+Toți cei șapte condensatori polarizați au polaritate DC pozitivă în schema curentă.
+Valoarea minimă nominală pentru tensiunea condensatoarelor de alimentare trebuie să acopere 9,45 V și toleranța sursei.
+
+AC, niveluri și headroom
+
+Cu EQ la centru, abaterea EQ_OUT pe 20 Hz-20 kHz este de aproximativ -0,05 până la -0,01 dB.
+Lows are aproximativ -5,98/+5,89 dB la 20 Hz. Highs au aproximativ -6,26/+6,24 dB la 20 kHz.
+Centrele simulărilor Mid sunt aproximativ 376 Hz, 800 Hz și 1,70 kHz, cu aproximativ +/-5,9 dB.
+Levelurile RV2, RV6 și RV7 au fost verificate la 0, 0.5 și 1.
+Master are câștig maxim nominal de aproximativ 3,13x înainte de rezistența de protecție și sarcină.
+În testul nominal complet, VOUT este între -0.340 și 0.330 V.
+Testul Preamp cu 0,5 V vârf la intrare, EQ la centru, Master maxim și sarcină de test 10 kohm a convergent.
+VOUT a fost aproximativ +/-1,42 V în acest test.
+Sarcina de 10 kohm este o sarcină de test. Impedanța reală și biasul interfeței Daisy trebuie verificate la integrarea codec-ului.
+Domeniul de mod comun OPA167x la 9 V este 0,5-7 V. Pentru un buffer centrat la 4,5 V rezultă +/-2,5 V.
+La intrări mai mari sau boost EQ, anumite etaje pot depăși acest domeniu sau headroomul de ieșire.
+Afirmația că boostul de +/-6 dB exclude saturația internă necesită condiții explicite asupra nivelului de intrare.
+Analiza de zgomot a Preamp-ului produce aproximativ 8,19 uV RMS la VOUT, pe 20 Hz-20 kHz, cu Master la 0.5.
+Acesta este un rezultat al modelelor, cu sursă ideală de impedanță nulă și rezistențe nominale.
+Zgomotul de comutație Daisy/display/relee, layoutul și zgomotul real al tranzistorului se verifică pe hardware.
+
+Limite rămase pentru validarea finală
+
+48 din 53 de cazuri ale suitei au terminat numeric. Cinci cazuri de suprasarcină au eșuat cu Timestep too small.
+Acestea sunt Preamp la 1,5 V vârf cu Master maxim, cele trei temperaturi ale aceluiași test și lanțul complet la gain/boost mare.
+Fișierele de test și logurile acestor cazuri sunt incluse pentru reproducere.
+Prin urmare, toate combinațiile de reglaje și toate nivelurile de intrare încă necesită validare.
+D6/D7 folosesc un model generic, fără MPN, toleranțe și curbe validate pentru o piesă fizică.
+Pragul de 1,65 V depinde de curent. Modelul actual prezice aproximativ 1,77 V la curenții de câțiva mA la 27 C.
+Parametrii termici ai acestui model sunt ilustrativi. Testul lui la 70 C ajunge la aproximativ 1,85 V.
+Acest rezultat arată limita modelului și lipsa unei marje certificate față de +/-1,8 V pentru Daisy.
+Alegerea unui LED exclusiv din culoare sau Vf tipic este insuficientă pentru validarea protecției.
+Protecția cu prag controlat și indicația vizuală CLIP cer finalizarea circuitului și selectarea pieselor pentru temperatură/toleranță.
+Consumul Daisy, displayului, releelor și interfeței utilizator lipsește din schemele curente și din bugetul analogic.
+Pornirea/oprirea, impulsurile releelor și paraziții de PCB încă cer verificări în proiectul integrat.
+BOM-ul complet al rezistoarelor, condensatoarelor din calea audio, potențiometrelor și SW1 rămâne de completat după alegerile mecanice și integrare.
+
+Piese selectate și stoc JLCPCB verificat live la 10 decembrie 2026
+
+U1/U2/U4 — OPA1679IPWR, C2057264, TSSOP-14, Extended, 23.929 bucăți raportate, aproximativ 23.702 comandabile la verificare.
+U3/U5 — OPA1678IDR, C192421, SOIC-8, Extended, 4.787 bucăți raportate, aproximativ 3.791 comandabile.
+C4/C5/C25/C31/C46 — CC0603KRX7R9BB104, C14663, 100 nF/50 V/X7R/0603, Basic, peste 18 milioane comandabile.
+D1-D5 — ST(Semtech) 1N4148W, C81598, SOD-123, Basic, peste 2,9 milioane comandabile.
+Q1 — Nexperia BC849C,215, C334244, SOT-23, Extended, 127.678 bucăți raportate, aproximativ 127.565 comandabile.
+Stocurile se modifică. Ele trebuie reverificate la plasarea comenzii.
+
+Surse
+
+https://www.ti.com/lit/ds/symlink/opa1678.pdf
+https://www.ti.com/lit/zip/sbomac3
+https://www.diodes.com/spice/download/1589/1N4148W.spice.txt
+https://assets.nexperia.com/documents/data-sheet/BC849C.pdf
+https://github.com/kicad-spice-library/KiCad-Spice-Library/blob/master/Models/Transistor/BJT/BJT.lib
+https://daisy.nyc3.cdn.digitaloceanspaces.com/products/seed3/Daisy_Seed3_datasheet.pdf
+https://jlcpcb.com/partdetail/C2057264
+https://jlcpcb.com/partdetail/C192421
+https://jlcpcb.com/partdetail/C14663
+https://jlcpcb.com/partdetail/C81598
+https://jlcpcb.com/partdetail/C334244
+
+Reproducerea unui caz
+
+Din directorul proiectului, rulează
+python3 verification/run_case.py full_dc
+python3 verification/run_case.py full_transient
+Scriptul încarcă biblioteca ngspice a instalării KiCad active și scrie logul și undele într-un director temporar.
+NGSPICE_LIBRARY poate indica explicit o altă bibliotecă partajată ngspice.
+Fișierele .cir din cases sunt exporturi instrumentate cu surse ideale de 0 V pentru măsurarea curenților.
+Graficele din analog_results.png folosesc exclusiv cazurile terminate numeric.

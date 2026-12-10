@@ -1,0 +1,45 @@
+{
+  "checked_utc": "2026-12-10T17:54:48.052703+00:00",
+  "parts": {
+    "C2057264": {
+      "mpn": "OPA1679IPWR",
+      "description": "-40℃~+85℃ 0.0001% 2.25V~18V、4.5V~36V 2.5mA 4-Channel ESD protection TSSOP-14 Audio Amplifiers ROHS",
+      "library_type": "expand",
+      "reported_stock": 23929,
+      "available_order_quantity": 23702,
+      "source": "https://jlcpcb.com/partdetail/C2057264"
+    },
+    "C192421": {
+      "mpn": "OPA1678IDR",
+      "description": "-18V~-2.25V、2.25V~18V -40℃~+85℃ 10pA 10pA 110dB 16MHz 2 2mA 2uV/℃ 4.5V~36V 4.5nV/√Hz@1kHz 500uV 50mA 9V/us Built-in compensation、ESD protection Rail-to-rail output SOIC-8-150mil Operational Amplifier ROHS",
+      "library_type": "expand",
+      "reported_stock": 4787,
+      "available_order_quantity": 3791,
+      "source": "https://jlcpcb.com/partdetail/C192421"
+    },
+    "C14663": {
+      "mpn": "CC0603KRX7R9BB104",
+      "description": "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "library_type": "base",
+      "reported_stock": 36256652,
+      "available_order_quantity": 18259199,
+      "source": "https://jlcpcb.com/partdetail/C14663"
+    },
+    "C81598": {
+      "mpn": "1N4148W",
+      "description": "150mA 1A 1V@50mA 1uA@75V 400mW 4ns 75V Independent SOD-123 Switching Diodes ROHS",
+      "library_type": "base",
+      "reported_stock": 3303785,
+      "available_order_quantity": 2933033,
+      "source": "https://jlcpcb.com/partdetail/C81598"
+    },
+    "C334244": {
+      "mpn": "BC849C,215",
+      "description": "-65℃~+150℃ 1 NPN 100MHz 100mA 15nA 250mW 30V 450 5V 600mV NPN SOT-23 Bipolar (BJT) ROHS",
+      "library_type": "expand",
+      "reported_stock": 127678,
+      "available_order_quantity": 127565,
+      "source": "https://jlcpcb.com/partdetail/C334244"
+    }
+  }
+}

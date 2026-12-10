@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "buzz_dasp")(type "KiCad")(uri "${KIPRJMOD}/buzz_dasp.kicad_sym")(options "")(descr "Project-specific 8-pin DP3T symbol"))
+)

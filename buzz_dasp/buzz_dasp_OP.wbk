@@ -9,7 +9,8 @@
         ".kicad adjustpaths",
         ".save all",
         ".probe alli",
-        ".probe allp"
+        ".probe allp",
+        ".options method=gear"
       ]
     },
     {
@@ -19,7 +20,8 @@
         ".kicad adjustpaths",
         ".save all",
         ".probe alli",
-        ".probe allp"
+        ".probe allp",
+        ".options method=gear"
       ],
       "dottedSecondary": true,
       "margins": {
@@ -51,11 +53,10 @@
     {
       "analysis": "TRAN",
       "commands": [
-        ".tran 2u 1 900m 2u",
+        ".tran 5u 100m 80m 5u",
         ".kicad adjustpaths",
-        ".save all",
-        ".probe alli",
-        ".probe allp"
+        ".save V(/overdrive_circuit/VIN) V(V+) V(VREF) V(OD_OUT) V(DIST_OUT) V(FUZZ_OUT) V(VOUT) I(V1)",
+        ".options method=gear"
       ],
       "dottedSecondary": true,
       "margins": {
@@ -69,7 +70,7 @@
       "traces": [
         {
           "color": "rgb(152, 78, 163)",
-          "signal": "V(Net-_R3-Pad1_)",
+          "signal": "V(/overdrive_circuit/VIN)",
           "trace_type": 257
         },
         {
@@ -82,11 +83,9 @@
     {
       "analysis": "FFT",
       "commands": [
-        "linearize V(Net-_R3-Pad1_) V(VOUT)\nfft V(Net-_R3-Pad1_) V(VOUT)",
+        "linearize V(/overdrive_circuit/VIN) V(VOUT)\nfft V(/overdrive_circuit/VIN) V(VOUT)",
         ".kicad adjustpaths",
-        ".save all",
-        ".probe alli",
-        ".probe allp"
+        ".save V(/overdrive_circuit/VIN) V(V+) V(VREF) V(OD_OUT) V(DIST_OUT) V(FUZZ_OUT) V(VOUT) I(V1)"
       ],
       "dottedSecondary": true,
       "margins": {
@@ -100,7 +99,7 @@
       "traces": [
         {
           "color": "rgb(228, 26, 28)",
-          "signal": "V(Net-_R3-Pad1_)",
+          "signal": "V(/overdrive_circuit/VIN)",
           "trace_type": 513
         },
         {

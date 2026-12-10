@@ -1,0 +1,145 @@
+.title KiCad schematic
+.include "../../../models/1n4148w.lib"
+.include "../../../models/bc849c_ngspice.lib"
+.include "../../../models/led_red_ngspice.lib"
+.include "../../../models/opa167x_packages.lib"
+.include "../../../models/sw_dp3t_ngspice.lib"
+.model __RV2 potentiometer( r=100k position=0.5 )
+.model __RV1 potentiometer( r=250k position=0.1 )
+.model __RV4 potentiometer( r=20k position=0.5 )
+.model __RV3 potentiometer( r=500k position=0.1 )
+.model __RV6 potentiometer( r=100k position=0.25 )
+.model __RV5 potentiometer( r=2.2k position=0.5 )
+.model __RV9 potentiometer( r=10k position=0.5 )
+.model __RV8 potentiometer( r=10k position=0.5 )
+.model __RV10 potentiometer( r=10k position=0.5 )
+.model __RV7 potentiometer( r=10k position=0.5 )
+V1 V+ GND DC 9 
+C1 V+ GND 100u
+R1 V+ VREF 10k
+C2 VREF GND 100u
+R2 VREF GND 10k
+R4 Net-_U1A-+_ VREF 1Meg
+VMON_U1A monitor_U1A Net-_U1A--_ 0
+VMON_U1B monitor_U1B Net-_D2-K_ 0
+VMON_U1C monitor_U1C Net-_U1C--_ 0
+VMON_U1D monitor_U1D Net-_U1D--_ 0
+VSUP_U1 V+ supply_U1 0
+XU1 monitor_U1A Net-_U1A--_ Net-_U1A-+_ supply_U1 Net-_U1A--_ Net-_D1-A_ monitor_U1B monitor_U1C Net-_U1C--_ Net-_U1C-+_ GND VREF Net-_U1D--_ monitor_U1D OPA1679
+R3 /overdrive_circuit/VIN Net-_C3-Pad1_ 1k
+V2 /overdrive_circuit/VIN 0 DC 0 SIN(0 0.1 1000) AC 1
+C3 Net-_C3-Pad1_ Net-_U1A-+_ 100n
+C7 Net-_C7-Pad1_ GND 33n
+ARV2 VREF Net-_U1C-+_ Net-_C7-Pad1_ __RV2
+R7 OD_OUT GND 100k
+R5 Net-_D2-K_ Net-_C7-Pad1_ 1k
+R6 Net-_U1C--_ Net-_C9-Pad1_ 100
+C9 Net-_C9-Pad1_ OD_OUT 2.2u
+C4 V+ GND 100n
+Rin1 Net-_C6-Pad2_ VREF 4.7k
+ARV1 Net-_D2-K_ Net-_RV1-Pad2_ Net-_RV1-Pad2_ __RV1
+C6 Net-_D1-A_ Net-_C6-Pad2_ 47n
+Rf1 Net-_D1-A_ Net-_RV1-Pad2_ 4.7k
+D1 Net-_D1-A_ Net-_D1-K_ 1N4148W
+D2 Net-_D1-K_ Net-_D2-K_ 1N4148W
+D3 Net-_D2-K_ Net-_D1-A_ 1N4148W
+R11 Net-_U2A-+_ VREF 1Meg
+R10 OD_OUT Net-_C12-Pad1_ 1k
+C12 Net-_C12-Pad1_ Net-_U2A-+_ 100n
+VMON_U2A monitor_U2A Net-_U2A--_ 0
+VMON_U2B monitor_U2B Net-_R12-Pad1_ 0
+VMON_U2C monitor_U2C Net-_U2C--_ 0
+VMON_U2D monitor_U2D Net-_U2D--_ 0
+VSUP_U2 V+ supply_U2 0
+XU2 monitor_U2A Net-_U2A--_ Net-_U2A-+_ supply_U2 Net-_U2A--_ Net-_U2B--_ monitor_U2B monitor_U2C Net-_U2C--_ Net-_D4-A_ GND Net-_U2D-+_ Net-_U2D--_ monitor_U2D OPA1679
+R17 Net-_C21-Pad2_ VREF 6.8k
+C16 Net-_D4-A_ GND 4.7n
+C21 Net-_U2C--_ Net-_C21-Pad2_ 22n
+R16 Net-_U2C--_ Net-_C20-Pad1_ 6.8k
+C20 Net-_C20-Pad1_ VREF 100n
+ARV4 Net-_C20-Pad1_ Net-_U2D-+_ Net-_C21-Pad2_ __RV4
+Rin2 Net-_C14-Pad2_ VREF 4.7k
+R12 Net-_R12-Pad1_ Net-_D4-A_ 10k
+ARV3 Net-_R12-Pad1_ Net-_RV3-Pad2_ Net-_RV3-Pad2_ __RV3
+D4 Net-_D4-A_ VREF 1N4148W
+D5 VREF Net-_D4-A_ 1N4148W
+Rf2 Net-_U2B--_ Net-_RV3-Pad2_ 10k
+C14 Net-_U2B--_ Net-_C14-Pad2_ 22n
+R14 DIST_OUT GND 100k
+C18 Net-_U2D--_ DIST_OUT 2.2u
+C5 V+ GND 100n
+R18 DIST_OUT Net-_C24-Pad1_ 1k
+R19 Net-_U3A-+_ VREF 1Meg
+C24 Net-_C24-Pad1_ Net-_U3A-+_ 100n
+VMON_U3A monitor_U3A Net-_U3A--_ 0
+VMON_U3B monitor_U3B Net-_U3B--_ 0
+VSUP_U3 V+ supply_U3 0
+XU3 monitor_U3A Net-_U3A--_ Net-_U3A-+_ GND Net-_U3B-+_ Net-_U3B--_ monitor_U3B supply_U3 OPA1678
+ARV6 VREF Net-_U3B-+_ Net-_R25-Pad2_ __RV6
+C30 Net-_C30-Pad1_ FUZZ_OUT 10u
+R26 Net-_U3B--_ Net-_C30-Pad1_ 100
+C25 V+ GND 100n
+R22 FUZZ_OUT GND 100k
+C27 Net-_U3A--_ Net-_Q1-B_ 1u
+R23 V+ Net-_Q1-B_ 100k
+R24 Net-_Q1-B_ GND 18k
+R25 Net-_C26-Pad2_ Net-_R25-Pad2_ 100k
+C26 Net-_Q1-C_ Net-_C26-Pad2_ 1u
+XQ1 Net-_Q1-C_ Net-_Q1-B_ Net-_Q1-E_ BC849C
+R20 V+ Net-_Q1-C_ 10k
+C28 Net-_C28-Pad1_ GND 22u
+ARV5 GND Net-_C28-Pad1_ Net-_Q1-E_ __RV5
+C47 Net-_C47-Pad1_ Net-_C47-Pad2_ 4.7u
+VMON_U5A monitor_U5A Net-_C47-Pad1_ 0
+VMON_U5B monitor_U5B Net-_U5B--_ 0
+VSUP_U5 V+ supply_U5 0
+XU5 monitor_U5A Net-_U5A--_ Net-_U5A-+_ GND VREF Net-_U5B--_ monitor_U5B supply_U5 OPA1678
+R39 Net-_C47-Pad2_ VOUT 1k
+VMON_U4A monitor_U4A Net-_U4A--_ 0
+VMON_U4B monitor_U4B /preamp_circuit/EQ_MID_IN 0
+VMON_U4C monitor_U4C /preamp_circuit/EQ_OUT 0
+VMON_U4D monitor_U4D Net-_U4D--_ 0
+VSUP_U4 V+ supply_U4 0
+XU4 monitor_U4A Net-_U4A--_ Net-_U4A-+_ supply_U4 VREF Net-_U4B--_ monitor_U4B monitor_U4C Net-_U4C--_ VREF GND Net-_SW1-B0_ Net-_U4D--_ monitor_U4D OPA1679
+C36 Net-_U4B--_ /preamp_circuit/EQ_MID_IN 15p
+C46 V+ GND 100n
+C33 Net-_U4B--_ Net-_C33-Pad2_ 100n
+C35 Net-_C35-Pad1_ /preamp_circuit/EQ_MID_IN 15n
+R30 Net-_R30-Pad1_ Net-_C35-Pad1_ 3.9k
+ARV9 Net-_R30-Pad1_ Net-_U4B--_ Net-_R29-Pad2_ __RV9
+ARV8 Net-_C33-Pad2_ Net-_U4B--_ Net-_C32-Pad1_ __RV8
+C32 Net-_C32-Pad1_ Net-_U4B--_ 100n
+R28 Net-_C33-Pad2_ /preamp_circuit/EQ_MID_IN 10k
+R33 Net-_U4C--_ Net-_R33-Pad2_ 4.7k
+XSW1 Net-_SW1-A0_ Net-_SW1-A1_ Net-_SW1-A2_ Net-_SW1-A3_ Net-_SW1-B0_ Net-_SW1-B1_ Net-_SW1-B2_ Net-_SW1-B3_ SW_DP3T pos=2
+ARV10 Net-_R31-Pad2_ Net-_SW1-A0_ Net-_R33-Pad2_ __RV10
+R34 Net-_R33-Pad2_ /preamp_circuit/EQ_OUT 4.7k
+C38 Net-_SW1-A1_ Net-_C38-Pad2_ 120n
+C39 Net-_SW1-A2_ Net-_C38-Pad2_ 56n
+C41 Net-_SW1-B1_ Net-_C38-Pad2_ 10n
+C40 Net-_SW1-A3_ Net-_C38-Pad2_ 27n
+C42 Net-_SW1-B2_ Net-_C38-Pad2_ 4.7n
+C43 Net-_SW1-B3_ Net-_C38-Pad2_ 2.2n
+R27 Net-_U4A--_ Net-_C32-Pad1_ 10k
+ARV7 VREF Net-_U5A-+_ /preamp_circuit/EQ_OUT __RV7
+R29 Net-_C34-Pad2_ Net-_R29-Pad2_ 3.9k
+C34 Net-_U4A--_ Net-_C34-Pad2_ 15n
+R36 Net-_SW1-B0_ VREF 100k
+R35 Net-_C38-Pad2_ Net-_U4D--_ 1.5k
+XD7 VOUT GND LED_RED
+C48 VOUT GND 1n
+R37 Net-_U5A--_ Net-_C47-Pad1_ 10k
+R21 Net-_U5A--_ VREF 4.7k
+XD6 GND VOUT LED_RED
+R38 Net-_C47-Pad2_ GND 100k
+R8 FUZZ_OUT Net-_C10-Pad1_ 1k
+R32 Net-_R31-Pad2_ Net-_U4C--_ 4.7k
+R31 /preamp_circuit/EQ_MID_IN Net-_R31-Pad2_ 4.7k
+C10 Net-_C10-Pad1_ Net-_U4A-+_ 100n
+R9 Net-_U4A-+_ VREF 1Meg
+C31 V+ GND 100n
+.temp 0
+.option method=gear
+.save all
+.op
+.end
