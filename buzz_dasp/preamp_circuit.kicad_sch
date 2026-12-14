@@ -685,6 +685,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 0.762)
+					(radius 0.762)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -2046,7 +2169,7 @@
 		)
 		(uuid "0e9b1601-c603-5c3a-b9b3-8ba6da90a315")
 	)
-	(text "1 = Lo-Mid (375 Hz)"
+	(text "1 = Lo-Mid (412 Hz)"
 		(exclude_from_sim no)
 		(at 19.05 168.91 0)
 		(effects
@@ -2081,7 +2204,7 @@
 		)
 		(uuid "4d79fdf9-6cee-5494-ae0d-4eff370257be")
 	)
-	(text "2. Active Baxandall — Lows & Highs (±6 dB)"
+	(text "2. Active Baxandall — Lows & Highs (+-6 dB)"
 		(exclude_from_sim no)
 		(at 112.522 26.162 0)
 		(effects
@@ -2092,17 +2215,6 @@
 			(justify left)
 		)
 		(uuid "7046dfa3-43ac-55d7-a4b8-63a649ebd0e5")
-	)
-	(text "Red LEDs (±1.65V CLIP)"
-		(exclude_from_sim no)
-		(at 240.03 151.13 0)
-		(effects
-			(font
-				(size 1.143 1.143)
-			)
-			(justify left)
-		)
-		(uuid "71c17786-b74a-5908-bdfa-1767ad4917be")
 	)
 	(text "SW1 pos:"
 		(exclude_from_sim no)
@@ -2116,7 +2228,7 @@
 		)
 		(uuid "82b97da2-eff9-56af-bd9f-6a03928f0eff")
 	)
-	(text "3 = Hi-Mid (1.69 kHz)"
+	(text "3 = Hi-Mid (1.87 kHz)"
 		(exclude_from_sim no)
 		(at 19.05 176.53 0)
 		(effects
@@ -2139,7 +2251,7 @@
 		)
 		(uuid "9801ef9a-3153-5e27-ac13-ee564b810b88")
 	)
-	(text "Preamp & Active 3-Band EQ (±6 dB, 0 dB @ noon) + Daisy Protection"
+	(text "Preamp & Active 3-Band EQ (+-6 dB, 0 dB at noon)"
 		(exclude_from_sim no)
 		(at 20.32 16.51 0)
 		(effects
@@ -2151,7 +2263,7 @@
 		)
 		(uuid "b5c37a70-cc83-533c-a2af-ffbcecdab14c")
 	)
-	(text "3. Active Gyrator Mid (±6 dB) & 3-Way Switch (Lo/Mid/Hi)"
+	(text "3. Active Gyrator Mid (+-6 dB) & 3-Way Switch (Lo-Mids/Mid/Hi-Mids)"
 		(exclude_from_sim no)
 		(at 16.764 115.824 0)
 		(effects
@@ -2175,7 +2287,7 @@
 		)
 		(uuid "e3abd37b-f231-58a4-84a3-4eb961835419")
 	)
-	(text "1. Input Buffer (1x)"
+	(text "1. Input Buffer"
 		(exclude_from_sim no)
 		(at 15.748 43.688 0)
 		(effects
@@ -2187,7 +2299,7 @@
 		)
 		(uuid "fad609a6-1aef-5c34-a87d-06e156e2e870")
 	)
-	(text "2 = Mid (802 Hz)"
+	(text "2 = Mid (876 Hz)"
 		(exclude_from_sim no)
 		(at 19.05 172.72 0)
 		(effects
@@ -2205,10 +2317,22 @@
 		(uuid "00fd39ce-965a-5c8a-9c47-4f12d812ef9a")
 	)
 	(junction
+		(at 262.89 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09b2e8d2-1e23-4112-aaef-ecf794bf60e7")
+	)
+	(junction
 		(at 59.69 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0cd6db37-aeac-5e1a-956f-a31fe2aa7a8e")
+	)
+	(junction
+		(at 97.79 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0de4c282-b97c-4575-97dc-0a7e302b162f")
 	)
 	(junction
 		(at 134.62 124.46)
@@ -2319,12 +2443,6 @@
 		(uuid "b4cb421d-7807-4fbd-8562-7e7990e890bf")
 	)
 	(junction
-		(at 255.27 123.19)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b4e4802d-f9de-5f10-a479-d5508a2f895f")
-	)
-	(junction
 		(at 259.08 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2337,28 +2455,16 @@
 		(uuid "c72400eb-ee87-58bc-9835-852436cf18d4")
 	)
 	(junction
-		(at 255.27 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cbbddd30-223d-565e-a13d-36da31617f65")
-	)
-	(junction
-		(at 265.43 123.19)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d121cefa-04aa-4b8a-90b2-8b58d0d36334")
-	)
-	(junction
-		(at 247.65 123.19)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d12299d5-e09f-5084-aad2-eb626f9f02ed")
-	)
-	(junction
 		(at 147.32 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d40d048c-2d5a-589c-96db-49c3262487cc")
+	)
+	(junction
+		(at 139.7 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d62510f3-529d-41e9-9b5f-4671d61a3369")
 	)
 	(junction
 		(at 86.36 55.88)
@@ -2520,16 +2626,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 123.19) (xy 265.43 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "193e3ca6-ad65-5bad-a944-054c6d4db832")
-	)
-	(wire
-		(pts
 			(xy 73.66 160.02) (xy 78.74 160.02)
 		)
 		(stroke
@@ -2557,16 +2653,6 @@
 			(type default)
 		)
 		(uuid "1c169845-bff7-5cca-93a4-44832eba4ad0")
-	)
-	(wire
-		(pts
-			(xy 247.65 123.19) (xy 247.65 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d3f8805-f33e-568f-b1d9-0d396c0ff6af")
 	)
 	(wire
 		(pts
@@ -2640,16 +2726,6 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 123.19) (xy 236.22 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30a467c0-e631-5e5d-927a-014607b4a683")
-	)
-	(wire
-		(pts
 			(xy 171.45 78.74) (xy 186.69 78.74)
 		)
 		(stroke
@@ -2690,6 +2766,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 123.19) (xy 232.41 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c0729d9-e970-4ef3-9bcf-b553de02fdae")
+	)
+	(wire
+		(pts
 			(xy 191.77 143.51) (xy 191.77 144.78)
 		)
 		(stroke
@@ -2720,26 +2806,6 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 123.19) (xy 265.43 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "416c6481-2c1f-5a78-86d2-43c27026e687")
-	)
-	(wire
-		(pts
-			(xy 255.27 123.19) (xy 255.27 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41f493d4-38b5-5a09-802a-2de2b20b0105")
-	)
-	(wire
-		(pts
 			(xy 43.18 53.34) (xy 46.99 53.34)
 		)
 		(stroke
@@ -2750,16 +2816,6 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 139.7) (xy 247.65 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45004049-69e8-5ad8-baa5-f71821601999")
-	)
-	(wire
-		(pts
 			(xy 83.82 142.24) (xy 92.71 142.24)
 		)
 		(stroke
@@ -2767,16 +2823,6 @@
 			(type default)
 		)
 		(uuid "455ba999-0903-5535-a121-9d2c276bd935")
-	)
-	(wire
-		(pts
-			(xy 243.84 123.19) (xy 247.65 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45972dee-3266-560f-a925-f72466682cd1")
 	)
 	(wire
 		(pts
@@ -2900,16 +2946,6 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 123.19) (xy 255.27 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "542800f0-884d-54e4-b0c0-0908591ddf63")
-	)
-	(wire
-		(pts
 			(xy 134.62 124.46) (xy 129.54 124.46)
 		)
 		(stroke
@@ -2947,6 +2983,16 @@
 			(type default)
 		)
 		(uuid "5f1d58b9-9139-5d4d-889f-c085d1299a55")
+	)
+	(wire
+		(pts
+			(xy 97.79 55.88) (xy 97.79 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65a35bcc-3cfa-4bcc-96e8-a7225963708b")
 	)
 	(wire
 		(pts
@@ -3090,6 +3136,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 124.46) (xy 139.7 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dd4b499-d48b-4408-8ec4-9b90963b6ce1")
+	)
+	(wire
+		(pts
 			(xy 99.06 177.8) (xy 109.22 177.8)
 		)
 		(stroke
@@ -3117,16 +3173,6 @@
 			(type default)
 		)
 		(uuid "8a669840-e6b5-5cce-86f1-37a11583da05")
-	)
-	(wire
-		(pts
-			(xy 255.27 139.7) (xy 255.27 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b83fbac-bbf8-52ee-a1e1-f5896c116d6e")
 	)
 	(wire
 		(pts
@@ -3177,16 +3223,6 @@
 			(type default)
 		)
 		(uuid "92931c1c-2db8-571e-a225-c5a7247e95b4")
-	)
-	(wire
-		(pts
-			(xy 265.43 139.7) (xy 265.43 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95e9978e-68c9-51e6-bf7b-d09ea3d39b22")
 	)
 	(wire
 		(pts
@@ -3327,16 +3363,6 @@
 			(type default)
 		)
 		(uuid "ad2626b6-9984-5296-bab2-1eb5895211aa")
-	)
-	(wire
-		(pts
-			(xy 247.65 143.51) (xy 265.43 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae7fe205-ddd8-552c-bdf3-0b0bbde5e7c0")
 	)
 	(wire
 		(pts
@@ -3580,6 +3606,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 123.19) (xy 241.3 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3f44f20-b3a4-4229-9ed9-fde087bfb978")
+	)
+	(wire
+		(pts
 			(xy 121.92 195.58) (xy 121.92 170.18)
 		)
 		(stroke
@@ -3660,16 +3696,6 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 123.19) (xy 270.51 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3572d3b-f456-4e5c-ae8d-39682a5ac67d")
-	)
-	(wire
-		(pts
 			(xy 191.77 125.73) (xy 191.77 143.51)
 		)
 		(stroke
@@ -3687,6 +3713,16 @@
 			(type default)
 		)
 		(uuid "f5969b52-afd1-5c17-9dcf-a51958ba5a3d")
+	)
+	(wire
+		(pts
+			(xy 262.89 55.88) (xy 262.89 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f680c78d-e6ec-4fa0-a0ec-a3ad506c3ae5")
 	)
 	(wire
 		(pts
@@ -3791,7 +3827,7 @@
 			)
 		)
 	)
-	(global_label "V+"
+	(global_label "+9V"
 		(shape input)
 		(at 26.67 73.66 90)
 		(fields_autoplaced yes)
@@ -3804,6 +3840,29 @@
 		(uuid "3912dbd5-7871-44d8-b7c0-6663f6e12222")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 26.67 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PREAMP_OUT"
+		(shape output)
+		(at 241.3 123.19 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4dd2a0da-58b0-4807-9e94-95b6316fffdc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 241.3 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3837,7 +3896,7 @@
 			)
 		)
 	)
-	(global_label "FUZZ_OUT"
+	(global_label "PREAMP_IN"
 		(shape input)
 		(at 27.94 53.34 180)
 		(fields_autoplaced yes)
@@ -3883,30 +3942,6 @@
 			)
 		)
 	)
-	(global_label "VOUT"
-		(shape input)
-		(at 270.51 123.19 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "aa993eb6-b76c-4e10-aea5-efd2dc9007c9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 278.2124 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "VREF"
 		(shape input)
 		(at 109.22 121.92 180)
@@ -3930,7 +3965,7 @@
 			)
 		)
 	)
-	(global_label "V+"
+	(global_label "+9V"
 		(shape input)
 		(at 255.27 88.9 90)
 		(fields_autoplaced yes)
@@ -4030,7 +4065,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 59.69 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4041,7 +4076,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1004T5E_C22935.pdf"
 			(at 59.69 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4053,6 +4088,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 59.69 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1004T5E"
+			(at 59.69 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22935"
 			(at 59.69 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4291,7 +4348,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 53.34 127 0)
 			(hide yes)
 			(show_name no)
@@ -4302,7 +4359,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf"
 			(at 53.34 127 0)
 			(hide yes)
 			(show_name no)
@@ -4314,6 +4371,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 53.34 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4701T5E"
+			(at 53.34 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
 			(at 53.34 127 0)
 			(hide yes)
 			(show_name no)
@@ -4592,83 +4671,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 255.27 143.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "13eaaa38-c58e-51af-b24a-d8d1571a2bd0")
-		(property "Reference" "#PWR043"
-			(at 255.27 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 255.27 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 255.27 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 255.27 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 255.27 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7989c02a-a7ba-56fd-b8e6-877cc9ea1d5b")
-		)
-		(instances
-			(project "buzz_dasp"
-				(path "/ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
-					(reference "#PWR043")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 167.64 38.1 270)
 		(unit 1)
@@ -4815,7 +4817,7 @@
 				)
 			)
 		)
-		(property "Value" "15p"
+		(property "Value" "15pF"
 			(at 236.22 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4825,7 +4827,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 236.22 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4836,7 +4838,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10C150JB8NNNC_C1644.pdf"
 			(at 236.22 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4848,6 +4850,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 236.22 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10C150JB8NNNC"
+			(at 236.22 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1644"
 			(at 236.22 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4904,7 +4928,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 144.78 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4915,7 +4939,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3901T5E_C23018.pdf"
 			(at 144.78 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4927,6 +4951,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 144.78 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF3901T5E"
+			(at 144.78 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23018"
 			(at 144.78 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4973,7 +5019,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 30.48 80.645 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4994,7 +5040,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
 			(at 30.48 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5084,7 +5130,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 203.2 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5095,7 +5141,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
 			(at 203.2 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5107,6 +5153,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 203.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 203.2 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 203.2 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5153,7 +5221,7 @@
 				)
 			)
 		)
-		(property "Value" "56n"
+		(property "Value" "47nF"
 			(at 99.06 159.766 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5163,7 +5231,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 95.25 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -5174,7 +5242,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2402021506_IHHEC-HOLY-STONE-ENTERPRISE-CO---LTD-C1206N473J101T_C20617849.pdf"
 			(at 95.25 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -5186,6 +5254,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 95.25 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1206N473J101T"
+			(at 95.25 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617849"
 			(at 95.25 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -5264,7 +5354,7 @@
 				)
 			)
 		)
-		(property "Description" "2P3T Mid Band Switch (pos=1:375Hz, pos=2:802Hz, pos=3:1.69kHz)"
+		(property "Description" "2P3T Mid Band Switch (pos=1:412Hz, pos=2:876Hz, pos=3:1.87kHz)"
 			(at 68.58 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -5394,7 +5484,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5405,7 +5495,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3901T5E_C23018.pdf"
 			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5417,6 +5507,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 190.5 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF3901T5E"
+			(at 190.5 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23018"
 			(at 190.5 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5463,7 +5575,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 259.08 95.885 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5484,7 +5596,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
 			(at 259.08 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5544,85 +5656,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 240.03 123.19 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "282bb536-506a-500a-856e-d4ab7676b804")
-		(property "Reference" "R39"
-			(at 240.03 120.015 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 240.03 126.365 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 240.03 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor (Daisy protection)"
-			(at 240.03 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ed2d4976-0cfa-5523-8105-3b86d9544086")
-		)
-		(pin "2"
-			(uuid "8acfe2f3-b5e9-5021-a9c7-3ee46b32063a")
-		)
-		(instances
-			(project "buzz_dasp"
-				(path "/ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
-					(reference "R39")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 95.25 154.94 90)
 		(unit 1)
@@ -5643,7 +5676,7 @@
 				)
 			)
 		)
-		(property "Value" "120n"
+		(property "Value" "100nF"
 			(at 99.06 152.146 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5653,7 +5686,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 95.25 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -5664,7 +5697,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Walsin-Tech-Corp-1206N104J500CT_C170182.pdf"
 			(at 95.25 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -5676,6 +5709,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 95.25 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206N104J500CT"
+			(at 95.25 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C170182"
 			(at 95.25 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -6048,6 +6103,104 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 262.89 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3a4db82e-bb91-4c42-8f0c-1cc2e4144b3f")
+		(property "Reference" "TP17"
+			(at 262.89 40.894 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Value" "EQ_MID_IN"
+			(at 262.89 42.672 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+			(at 262.89 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf"
+			(at 262.89 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Baxandall Lows/Highs output (U4B pin 7)"
+			(at 262.89 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5015"
+			(at 262.89 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2906768"
+			(at 262.89 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a2d147d-7277-4f5a-8e9e-6af8157c94e0")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 224.79 123.19 90)
 		(unit 1)
@@ -6078,7 +6231,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_4x5.4"
 			(at 224.79 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -6089,7 +6242,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V4R7M0405_C72511.pdf"
 			(at 224.79 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -6101,6 +6254,28 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 224.79 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RVT1V4R7M0405"
+			(at 224.79 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C72511"
 			(at 224.79 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -6147,7 +6322,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2n"
+		(property "Value" "2.2nF"
 			(at 99.06 187.706 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6157,7 +6332,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 95.25 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -6168,7 +6343,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0603JRNPO9BN222_C107043.pdf"
 			(at 95.25 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -6180,6 +6355,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 95.25 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPO9BN222"
+			(at 95.25 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C107043"
 			(at 95.25 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -6226,7 +6423,7 @@
 				)
 			)
 		)
-		(property "Value" "15n"
+		(property "Value" "10nF"
 			(at 208.28 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6236,7 +6433,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 208.28 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6247,7 +6444,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_YAGEO-CC0603JRNPO9BN103_C389113.pdf"
 			(at 208.28 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6259,6 +6456,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 208.28 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPO9BN103"
+			(at 208.28 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C389113"
 			(at 208.28 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6305,7 +6524,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7n"
+		(property "Value" "4.7nF"
 			(at 99.06 181.356 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6315,7 +6534,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 95.25 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -6326,7 +6545,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_YAGEO-CC0603JRNPO9BN472_C576818.pdf"
 			(at 95.25 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -6338,6 +6557,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 95.25 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPO9BN472"
+			(at 95.25 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C576818"
 			(at 95.25 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -6394,7 +6635,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 39.37 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6405,7 +6646,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf"
 			(at 39.37 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6417,6 +6658,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 39.37 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 39.37 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
 			(at 39.37 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6473,7 +6736,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 127 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6484,7 +6747,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1003T5E_C25803.pdf"
 			(at 127 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6496,6 +6759,28 @@
 			)
 		)
 		(property "Description" "Resistor (Gyrator Rg2)"
+			(at 127 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 127 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 127 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6599,6 +6884,202 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 97.79 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6e3631cf-987a-4b14-a30d-ab2f40fa9cfb")
+		(property "Reference" "TP16"
+			(at 97.79 40.894 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Value" "EQ_IN"
+			(at 97.79 42.672 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+			(at 97.79 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf"
+			(at 97.79 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Preamp U4A input buffer output before EQ"
+			(at 97.79 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5015"
+			(at 97.79 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2906768"
+			(at 97.79 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb7d0d29-81b5-4f48-a8c4-0f6b259684a3")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
+					(reference "TP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 232.41 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "715bfa85-0584-4629-9086-6413d914206b")
+		(property "Reference" "TP19"
+			(at 232.41 108.204 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Value" "PREAMP_OUT"
+			(at 232.41 109.982 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+			(at 232.41 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf"
+			(at 232.41 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Master Level AC output before Daisy LED clamp (R39/D6/D7)"
+			(at 232.41 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5015"
+			(at 232.41 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2906768"
+			(at 232.41 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36fe41d2-f2b4-42cb-8413-2eec954438c2")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
+					(reference "TP19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 132.08 38.1 90)
 		(unit 1)
@@ -6629,7 +7110,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 132.08 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -6640,7 +7121,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
 			(at 132.08 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -6652,6 +7133,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 132.08 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 132.08 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 132.08 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -6698,7 +7201,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 50.8 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6708,7 +7211,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 50.8 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6719,7 +7222,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Walsin-Tech-Corp-1206N104J500CT_C170182.pdf"
 			(at 50.8 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6731,6 +7234,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 50.8 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206N104J500CT"
+			(at 50.8 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C170182"
 			(at 50.8 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6913,7 +7438,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 204.47 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -6924,7 +7449,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
 			(at 204.47 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -6936,6 +7461,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 204.47 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 204.47 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 204.47 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -6992,7 +7539,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 31.75 127 0)
 			(hide yes)
 			(show_name no)
@@ -7003,7 +7550,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf"
 			(at 31.75 127 0)
 			(hide yes)
 			(show_name no)
@@ -7015,6 +7562,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 31.75 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4701T5E"
+			(at 31.75 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
 			(at 31.75 127 0)
 			(hide yes)
 			(show_name no)
@@ -7223,298 +7792,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 255.27 135.89 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "92e5b03f-8a91-56f1-9317-1745f6d7151e")
-		(property "Reference" "D7"
-			(at 257.81 133.35 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "KT-0603R"
-			(at 258.445 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Red LED 0603 clamp (-1.7V, JLCPCB Basic C2286)"
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "KT-0603R"
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2286"
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "${KIPRJMOD}/models/led_red_ngspice.lib"
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "LED_RED"
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 255.27 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3f2a689b-47a9-5d1a-959a-6247767cbd70")
-		)
-		(pin "2"
-			(uuid "ffa82bdd-5a89-501e-9dd4-4aa2b7733850")
-		)
-		(instances
-			(project "buzz_dasp"
-				(path "/ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
-					(reference "D7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 247.65 135.89 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "95763cdb-3341-5b00-bb0c-c813c219349f")
-		(property "Reference" "D6"
-			(at 244.475 134.62 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "KT-0603R"
-			(at 244.475 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 247.65 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
-			(at 247.65 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Red LED 0603 clamp (+1.7V, JLCPCB Basic C2286)"
-			(at 247.65 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "KT-0603R"
-			(at 247.65 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2286"
-			(at 247.65 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "SUBCKT"
-			(at 247.65 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Library" "${KIPRJMOD}/models/led_red_ngspice.lib"
-			(at 247.65 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "LED_RED"
-			(at 247.65 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 247.65 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7a28f003-4d23-5035-9aba-7e416c93062c")
-		)
-		(pin "2"
-			(uuid "e8b91695-867a-5ef0-8361-77dfcf3aa5c7")
-		)
-		(instances
-			(project "buzz_dasp"
-				(path "/ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
-					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 73.66 142.24 90)
 		(unit 1)
@@ -7545,7 +7822,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 73.66 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7556,7 +7833,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf"
 			(at 73.66 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7568,6 +7845,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 73.66 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4701T5E"
+			(at 73.66 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
 			(at 73.66 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7972,7 +8271,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 124.46 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7983,7 +8282,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1501T5E_C22843.pdf"
 			(at 124.46 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7995,6 +8294,28 @@
 			)
 		)
 		(property "Description" "Resistor (Gyrator Rg1)"
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1501T5E"
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22843"
 			(at 124.46 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8312,7 +8633,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 191.77 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -8323,7 +8644,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf"
 			(at 191.77 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -8345,6 +8666,28 @@
 				)
 			)
 		)
+		(property "MPN" "0603WAF4701T5E"
+			(at 191.77 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 191.77 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e817bd40-af89-5737-aed6-86994286db56")
 		)
@@ -8355,6 +8698,104 @@
 			(project "buzz_dasp"
 				(path "/ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
 					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 139.7 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6af7a5d-4e0a-4eb9-978a-4b8a77bf954f")
+		(property "Reference" "TP18"
+			(at 139.7 109.474 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Value" "EQ_OUT"
+			(at 139.7 111.252 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+			(at 139.7 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf"
+			(at 139.7 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Active 3-Band EQ output (U4C pin 8) before Master Level"
+			(at 139.7 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5015"
+			(at 139.7 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2906768"
+			(at 139.7 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eefdf642-4893-4cf0-806b-ba62d9e9fb73")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
+					(reference "TP18")
 					(unit 1)
 				)
 			)
@@ -8468,7 +8909,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 232.41 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8479,7 +8920,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1003T5E_C25803.pdf"
 			(at 232.41 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8491,6 +8932,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 232.41 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 232.41 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 232.41 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8547,7 +9010,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 96.52 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -8558,7 +9021,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf"
 			(at 96.52 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -8570,6 +9033,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 96.52 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4701T5E"
+			(at 96.52 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
 			(at 96.52 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -8597,85 +9082,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 265.43 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ccb0d0b6-785e-5409-a9fc-502dd43a63b9")
-		(property "Reference" "C48"
-			(at 269.24 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1n"
-			(at 269.24 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 265.43 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor (RF filter)"
-			(at 265.43 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d7574b06-82f4-5e4e-9acc-26c78dcf69e9")
-		)
-		(pin "2"
-			(uuid "bb5d0325-77ee-5653-92b0-2d395b0f7032")
-		)
-		(instances
-			(project "buzz_dasp"
-				(path "/ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
-					(reference "C48")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 154.94 48.26 90)
 		(unit 1)
 		(body_style 1)
@@ -8695,7 +9101,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 154.94 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8705,7 +9111,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 154.94 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8716,7 +9122,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Walsin-Tech-Corp-1206N104J500CT_C170182.pdf"
 			(at 154.94 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8728,6 +9134,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 154.94 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206N104J500CT"
+			(at 154.94 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C170182"
 			(at 154.94 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8774,7 +9202,7 @@
 				)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "10nF"
 			(at 99.06 175.006 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8784,7 +9212,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 95.25 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -8795,7 +9223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_YAGEO-CC0603JRNPO9BN103_C389113.pdf"
 			(at 95.25 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -8807,6 +9235,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 95.25 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPO9BN103"
+			(at 95.25 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C389113"
 			(at 95.25 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -8853,7 +9303,7 @@
 				)
 			)
 		)
-		(property "Value" "15n"
+		(property "Value" "10nF"
 			(at 127 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8863,7 +9313,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 127 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8874,7 +9324,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_YAGEO-CC0603JRNPO9BN103_C389113.pdf"
 			(at 127 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8886,6 +9336,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 127 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603JRNPO9BN103"
+			(at 127 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C389113"
 			(at 127 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -9086,7 +9558,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 180.34 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9096,7 +9568,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 180.34 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9107,7 +9579,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Walsin-Tech-Corp-1206N104J500CT_C170182.pdf"
 			(at 180.34 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9119,6 +9591,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 180.34 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206N104J500CT"
+			(at 180.34 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C170182"
 			(at 180.34 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9165,7 +9659,7 @@
 				)
 			)
 		)
-		(property "Value" "27n"
+		(property "Value" "22nF"
 			(at 99.06 167.386 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9175,7 +9669,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 95.25 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -9186,7 +9680,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2311211121_YAGEO-CC1206JRNPO9BN223_C7500389.pdf"
 			(at 95.25 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -9198,6 +9692,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 95.25 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC1206JRNPO9BN223"
+			(at 95.25 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7500389"
 			(at 95.25 170.18 0)
 			(hide yes)
 			(show_name no)

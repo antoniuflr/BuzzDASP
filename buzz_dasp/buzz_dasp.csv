@@ -1,0 +1,77 @@
+﻿Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Exclude from Simulation,Exclude from Position Files,Footprint,Datasheet
+"C1,C2,C50,C52,C53,C54",6,100uF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:CP_Elec_6.3x7.7,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V101M0607_C72478.pdf
+"C3,C10,C12,C20,C24,C32,C33,C38",8,100nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:C_1206_3216Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Walsin-Tech-Corp-1206N104J500CT_C170182.pdf
+"C4,C5,C25,C31,C46,C49,C51,C55",8,100nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:C_0603_1608Metric,"https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf,https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
+"C6,C39",2,47nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:C_1206_3216Metric,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2402021506_IHHEC-HOLY-STONE-ENTERPRISE-CO---LTD-C1206N473J101T_C20617849.pdf
+C7,1,33nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:C_1206_3216Metric,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401181240_Walsin-Tech-Corp-1206N333J500CT_C2443230.pdf
+"C9,C18",2,2.2uF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:CP_Elec_4x5.4,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1C2R2M0405_C72492.pdf
+"C14,C21,C40",3,22nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:C_1206_3216Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2311211121_YAGEO-CC1206JRNPO9BN223_C7500389.pdf
+"C16,C42",2,4.7nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:C_0603_1608Metric,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_YAGEO-CC0603JRNPO9BN472_C576818.pdf
+"C26,C27",2,1uF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:C_0805_2012Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21B105KBFNNNE_C28323.pdf
+C28,1,22uF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:CP_Elec_5x5.4,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V220M0505_C72504.pdf
+C30,1,10uF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:CP_Elec_5x5.4,https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_ROQANG-RVT1H100M0505_C72487.pdf
+"C34,C35,C41",3,10nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:C_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_YAGEO-CC0603JRNPO9BN103_C389113.pdf
+C36,1,15pF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:C_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10C150JB8NNNC_C1644.pdf
+C43,1,2.2nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:C_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0603JRNPO9BN222_C107043.pdf
+C47,1,4.7uF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:CP_Elec_4x5.4,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V4R7M0405_C72511.pdf
+C48,1,1nF,,,,,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:C_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_1811021411_YAGEO-CC0603JRNPO9BN102_C106246.pdf
+C56,1,22uF,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:CP_Elec_5x5.4,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V220M0505_C72504.pdf
+"C57,C58,C59,C60",4,100nF,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:C_0603_1608Metric,"https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0603KRX7R9BB104_C14663.pdf,~"
+C61,1,10uF,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},Capacitor_SMD:CP_Elec_5x5.4,~
+"D1,D2,D3,D4,D5",5,1N4148W,,,,,${EXCLUDE_FROM_POS_FILES},Diode_SMD:D_SOD-123,
+"D6,D7",2,KT-0603R,,,,,${EXCLUDE_FROM_POS_FILES},LED_SMD:LED_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf
+D8,1,SS34,,,,,${EXCLUDE_FROM_POS_FILES},Diode_SMD:D_SMA,https://www.lcsc.com/datasheet/lcsc_datasheet_2407101107_MDD-Microdiode-Semiconductor-SS34_C8678.pdf
+FB1,1,BLM18PG121,,,,,${EXCLUDE_FROM_POS_FILES},Inductor_SMD:L_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Murata-Electronics-BLM18PG121SN1D_C14709.pdf
+J1,1,PJ-102A,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal,https://www.sameskydevices.com/product/resource/pj-102a.pdf
+J2,1,B2B-XH-A,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-B2B-XH-A-LF-SN_C158012.pdf
+J4,1,JST_XH_B7B-XH-A_1x07_P2.50mm_Vertical,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},Connector_JST:JST_XH_B7B-XH-A_1x07_P2.50mm_Vertical,~
+Q1,1,BC849C,,,,,${EXCLUDE_FROM_POS_FILES},Package_TO_SOT_SMD:SOT-23,https://assets.nexperia.com/documents/data-sheet/BC849C.pdf
+"R1,R2,R12,R20,R27,R28,R37,Rf2",8,10k,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,"https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010145_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+"R3,R5,R8,R10,R18,R39",6,1k,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf
+"R4,R9,R11,R19",4,1M,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1004T5E_C22935.pdf
+"R6,R26,R41",3,100,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF1000T5E_C22775.pdf
+"R7,R14,R22,R23,R25,R36,R38",7,100k,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1003T5E_C25803.pdf
+"R16,R17",2,6.8k,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF6801T5E_C23212.pdf
+"R21,R31,R32,R33,R34,R40,Rf1,Rin1,Rin2",9,4.7k,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf
+R24,1,18k,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1802T5E_C25810.pdf
+"R29,R30",2,3.9k,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3901T5E_C23018.pdf
+R35,1,1.5k,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1501T5E_C22843.pdf
+"R42,R43,R44,R45",4,3.3,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_1206_3216Metric,https://www.lcsc.com/datasheet/lcsc_datasheet_2206010145_UNI-ROYAL-Uniroyal-Elec-1206W4F330KT5E_C17945.pdf
+"R46,R47",2,4.7k,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,~
+R48,1,10k,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,~
+RV1,1,250k,,,,,${EXCLUDE_FROM_POS_FILES},,
+"RV2,RV6",2,100k,,,,,${EXCLUDE_FROM_POS_FILES},,
+RV3,1,500k,,,,,${EXCLUDE_FROM_POS_FILES},,
+RV4,1,20k,,,,,${EXCLUDE_FROM_POS_FILES},,
+RV5,1,2.2k,,,,,${EXCLUDE_FROM_POS_FILES},,
+"RV7,RV8,RV9,RV10",4,10k,,,,,${EXCLUDE_FROM_POS_FILES},,
+SW1,1,MID_BAND,,,,,${EXCLUDE_FROM_POS_FILES},,
+SW2,1,KCD11,,,Excluded from board,,${EXCLUDE_FROM_POS_FILES},,https://www.lcsc.com/datasheet/lcsc_datasheet_2410121316_hanxia-HX-KCD11-2P-R_C6917318.pdf
+TP1,1,V_IN_9V,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP2,1,+9V,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP3,1,VREF,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+"TP4,TP8,TP12,TP15,TP21",5,GND,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP5,1,VIN,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP6,1,OD_CLIP,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP7,1,OD_OUT,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP9,1,DIST_GAIN,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP10,1,DIST_CLIP,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP11,1,DIST_OUT,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP13,1,FUZZ_BJT_C,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP14,1,FUZZ_OUT,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP16,1,EQ_IN,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP17,1,EQ_MID_IN,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP18,1,EQ_OUT,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP19,1,PRE_CLAMP,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP20,1,VOUT,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP22,1,VIN_DAISY,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP23,1,+5V,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf
+TP24,1,+3V3_DIG,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://www.keyelco.com/product-pdf.cfm?p=1305
+TP25,1,+3V3_ANA,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://www.keyelco.com/product-pdf.cfm?p=1305
+TP26,1,DAISY_IN,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://www.keyelco.com/product-pdf.cfm?p=1305
+TP27,1,DAISY_OUT,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},TestPoint:TestPoint_Keystone_5015_Micro_Mini,https://www.keyelco.com/product-pdf.cfm?p=1305
+"U1,U2,U4",3,OPA1679,,,,,${EXCLUDE_FROM_POS_FILES},Package_SO:TSSOP-14_4.4x5mm_P0.65mm,http://www.ti.com/lit/ds/symlink/opa1678.pdf
+"U3,U5",2,OPA1678,,,,,${EXCLUDE_FROM_POS_FILES},Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,"http://www.ti.com/lit/ds/symlink/opa1678.pdf,https://www.ti.com/lit/ds/symlink/opa1678.pdf"
+U6,1,AMS1117-5.0,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},Package_TO_SOT_SMD:SOT-223-3_TabPin2,https://www.lcsc.com/datasheet/lcsc_datasheet_2410121532_Advanced-Monolithic-Systems-AMS1117-5-0_C6187.pdf
+U7,1,Daisy_Seed3,,,,Excluded from simulation,${EXCLUDE_FROM_POS_FILES},Daisy-Boards:DAISY_SEED,https://daisy.audio/
+V2,1,VSIN,,,,,${EXCLUDE_FROM_POS_FILES},,https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for

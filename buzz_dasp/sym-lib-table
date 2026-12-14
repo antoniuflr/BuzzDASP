@@ -1,3 +1,5 @@
 (sym_lib_table
-  (lib (name "buzz_dasp")(type "KiCad")(uri "${KIPRJMOD}/buzz_dasp.kicad_sym")(options "")(descr "Project-specific 8-pin DP3T symbol"))
+  (version 7)
+  (lib (name "buzz_dasp")(type "KiCad")(uri "${KIPRJMOD}/buzz_dasp.kicad_sym")(options "")(descr "Project-specific symbols"))
+  (lib (name "Daisy-Boards")(type "KiCad")(uri "${KIPRJMOD}/libs/Daisy-Boards.kicad_sym")(options "")(descr "Official Electro-Smith Daisy Seed 3 symbol library"))
 )

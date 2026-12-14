@@ -1,0 +1,437 @@
+ERC report (2026-12-14T23:48:48, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /power_supply/
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(1500 mils, 2850 mils): Symbol TP5 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(1800 mils, 3150 mils): Symbol R3 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(2500 mils, 3500 mils): Symbol R4 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(4100 mils, 5400 mils): Symbol Rin1 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(4300 mils, 4050 mils): Symbol Rf1 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(5300 mils, 2950 mils): Symbol TP6 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(5700 mils, 3350 mils): Symbol R5 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(8900 mils, 3450 mils): Symbol R6 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(10000 mils, 3900 mils): Symbol R7 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(10250 mils, 3050 mils): Symbol TP7 [TestPoint]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(10250 mils, 4400 mils): Symbol TP8 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(1300 mils, 3700 mils): Symbol R10 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(2000 mils, 4050 mils): Symbol R11 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(3600 mils, 5200 mils): Symbol Rin2 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(3800 mils, 4600 mils): Symbol Rf2 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(4700 mils, 3400 mils): Symbol TP9 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(5050 mils, 3900 mils): Symbol R12 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(7150 mils, 3000 mils): Symbol TP10 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(7600 mils, 3350 mils): Symbol R16 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(7950 mils, 5050 mils): Symbol R17 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9850 mils, 4150 mils): Symbol R41 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(10600 mils, 3750 mils): Symbol TP11 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(10600 mils, 4600 mils): Symbol R14 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(10900 mils, 5100 mils): Symbol TP12 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(1400 mils, 4100 mils): Symbol R18 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(2100 mils, 4450 mils): Symbol R19 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(4300 mils, 3850 mils): Symbol R23 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(4300 mils, 4550 mils): Symbol R24 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(4750 mils, 4200 mils): Symbol R40 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(5450 mils, 3650 mils): Symbol R20 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(5700 mils, 3400 mils): Symbol TP13 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(6750 mils, 3900 mils): Symbol R25 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9250 mils, 4200 mils): Symbol R26 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(10350 mils, 3800 mils): Symbol TP14 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(10350 mils, 4650 mils): Symbol R22 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(10650 mils, 5200 mils): Symbol TP15 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(1250 mils, 5000 mils): Symbol R31 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(1550 mils, 2100 mils): Symbol R8 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(2100 mils, 5000 mils): Symbol R32 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(2350 mils, 2500 mils): Symbol R9 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(2900 mils, 5600 mils): Symbol R33 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(3800 mils, 5600 mils): Symbol R34 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(3850 mils, 1800 mils): Symbol TP16 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(4900 mils, 5900 mils): Symbol R35 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(5000 mils, 7000 mils): Symbol R36 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(5200 mils, 1500 mils): Symbol R27 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(5500 mils, 4500 mils): Symbol TP18 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(5700 mils, 3100 mils): Symbol R29 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(7500 mils, 3100 mils): Symbol R30 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(7550 mils, 5850 mils): Symbol R21 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(8000 mils, 1500 mils): Symbol R28 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(8050 mils, 5650 mils): Symbol R37 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(9150 mils, 4450 mils): Symbol TP19 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9150 mils, 5350 mils): Symbol R38 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(10350 mils, 1800 mils): Symbol TP17 [TestPoint]
+[lib_symbol_mismatch]: Symbol 'Barrel_Jack_Switch' doesn't match copy in library 'Connector'
+    ; warning
+    @(1300 mils, 2100 mils): Symbol J1 [Barrel_Jack_Switch]
+[lib_symbol_mismatch]: Symbol 'AMS1117-5.0' doesn't match copy in library 'Regulator_Linear'
+    ; warning
+    @(2100 mils, 6100 mils): Symbol U6 [AMS1117-5.0]
+[lib_symbol_mismatch]: Symbol 'SW_SPST' doesn't match copy in library 'Switch'
+    ; warning
+    @(2500 mils, 1700 mils): Symbol SW2 [SW_SPST]
+[lib_symbol_mismatch]: Symbol 'Conn_01x02' doesn't match copy in library 'Connector_Generic'
+    ; warning
+    @(2550 mils, 2100 mils): Symbol J2 [Conn_01x02]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(2900 mils, 1400 mils): Symbol TP1 [TestPoint]
+[lib_symbol_mismatch]: Symbol 'FerriteBead' doesn't match copy in library 'Device'
+    ; warning
+    @(3200 mils, 1700 mils): Symbol FB1 [FerriteBead]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(3750 mils, 5800 mils): Symbol TP23 [TestPoint]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(4200 mils, 2750 mils): Symbol TP4 [TestPoint]
+[lib_symbol_mismatch]: Symbol 'Conn_01x02' doesn't match copy in library 'Connector_Generic'
+    ; warning
+    @(5200 mils, 6800 mils): Symbol J3 [Conn_01x02]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(5350 mils, 1700 mils): Symbol R42 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(5350 mils, 4000 mils): Symbol R44 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(6150 mils, 1700 mils): Symbol R43 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(6150 mils, 4000 mils): Symbol R45 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(6800 mils, 1400 mils): Symbol TP2 [TestPoint]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(7200 mils, 3700 mils): Symbol TP22 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(7500 mils, 1900 mils): Symbol R1 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(7500 mils, 2300 mils): Symbol R2 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(9300 mils, 1900 mils): Symbol TP3 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(1750 mils, 6750 mils): Symbol R46 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(2250 mils, 6750 mils): Symbol R47 [R]
+[lib_symbol_mismatch]: Symbol 'Daisy_Seed3' doesn't match copy in library 'Daisy-Boards'
+    ; warning
+    @(2950 mils, 3800 mils): Symbol U7 [Daisy_Seed3]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(3350 mils, 1000 mils): Symbol TP24 [TestPoint]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(3400 mils, 2300 mils): Symbol TP25 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(4800 mils, 3000 mils): Symbol R48 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(4850 mils, 2400 mils): Symbol TP27 [TestPoint]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(5450 mils, 3100 mils): Symbol TP26 [TestPoint]
+[lib_symbol_mismatch]: Symbol 'Conn_01x07' doesn't match copy in library 'Connector_Generic'
+    ; warning
+    @(9150 mils, 4300 mils): Symbol J4 [Conn_01x07]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(1450 mils, 3100 mils): Symbol TP28 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(1700 mils, 3700 mils): Symbol R49 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(7550 mils, 5450 mils): Symbol R50 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(8050 mils, 5750 mils): Symbol R51 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(8450 mils, 5150 mils): Symbol TP29 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9100 mils, 3400 mils): Symbol R39 [R]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(10000 mils, 3100 mils): Symbol TP20 [TestPoint]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(10500 mils, 4300 mils): Symbol TP21 [TestPoint]
+[lib_symbol_mismatch]: Symbol 'Conn_01x10' doesn't match copy in library 'Connector_Generic'
+    ; warning
+    @(1500 mils, 7400 mils): Symbol J7 [Conn_01x10]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(1700 mils, 2900 mils): Symbol TP31 [TestPoint]
+[lib_symbol_mismatch]: Symbol 'TestPoint' doesn't match copy in library 'Connector'
+    ; warning
+    @(2000 mils, 2200 mils): Symbol TP30 [TestPoint]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(2100 mils, 3400 mils): Symbol R52 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(3350 mils, 6200 mils): Symbol R62 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(3350 mils, 6700 mils): Symbol R63 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(3350 mils, 7200 mils): Symbol R64 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(3350 mils, 7700 mils): Symbol R65 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(3350 mils, 8200 mils): Symbol R66 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(3350 mils, 8700 mils): Symbol R67 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(3350 mils, 9200 mils): Symbol R68 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(3350 mils, 9700 mils): Symbol R69 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(3350 mils, 10200 mils): Symbol R70 [R]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(3800 mils, 10500 mils): Horizontal Wire, length 400 mils
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9300 mils, 2900 mils): Symbol R54 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9300 mils, 3100 mils): Symbol R56 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9300 mils, 3300 mils): Symbol R58 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9300 mils, 3500 mils): Symbol R60 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9800 mils, 2800 mils): Symbol R53 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9800 mils, 3000 mils): Symbol R55 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9800 mils, 3200 mils): Symbol R57 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9800 mils, 3400 mils): Symbol R59 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(9800 mils, 3600 mils): Symbol R61 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(10050 mils, 6500 mils): Symbol R71 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(10050 mils, 7500 mils): Symbol R73 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(10050 mils, 8900 mils): Symbol R75 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(10050 mils, 9900 mils): Symbol R77 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(10350 mils, 6750 mils): Symbol R72 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(10350 mils, 7750 mils): Symbol R74 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(10350 mils, 9150 mils): Symbol R76 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(10350 mils, 10150 mils): Symbol R78 [R]
+[lib_symbol_mismatch]: Symbol 'Conn_01x11' doesn't match copy in library 'Connector_Generic'
+    ; warning
+    @(10500 mils, 2700 mils): Symbol J8 [Conn_01x11]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(14150 mils, 4600 mils): Symbol R79 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(14150 mils, 5600 mils): Symbol R81 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(14150 mils, 7000 mils): Symbol R83 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(14150 mils, 8000 mils): Symbol R85 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(14150 mils, 8900 mils): Symbol R87 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(14450 mils, 4850 mils): Symbol R80 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(14450 mils, 5850 mils): Symbol R82 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(14450 mils, 7250 mils): Symbol R84 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(14450 mils, 8250 mils): Symbol R86 [R]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Resistor_SMD'
+    ; warning
+    @(14450 mils, 9150 mils): Symbol R88 [R]
+
+***** Sheet /overdrive_circuit/
+[multiple_net_names]: Both OD_IN and GTR_IN are attached to the same items; OD_IN will be used in the netlist
+    ; warning
+    @(900 mils, 3150 mils): Global Label 'OD_IN'
+    @(1200 mils, 3150 mils): Label 'GTR_IN'
+
+***** Sheet /distorsion_circuit/
+
+***** Sheet /fuzz_circuit/
+
+***** Sheet /preamp_circuit/
+
+***** Sheet /daisy_core/
+
+***** Sheet /relay_bypass/
+
+***** Sheet /ui_controls/
+[pin_not_connected]: Pin not connected
+    ; error
+    @(3800 mils, 10500 mils): Symbol C75 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Open collector and Power output are connected
+    ; error
+    @(7200 mils, 2800 mils): Symbol U10 Pin 13 [O4, Open collector, Line]
+    @(1500 mils, 2650 mils): Symbol #FLG02 Pin 1 [Power output, Line]
+[multiple_net_names]: Both GND and LED4_DRV are attached to the same items; GND will be used in the netlist
+    ; warning
+    @(1850 mils, 7600 mils): Symbol #PWR98 Pin 1 [Power input, Line]
+    @(8800 mils, 3100 mils): Label 'LED4_DRV'
+
+ ** ERC messages: 136  Errors 2  Warnings 134
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

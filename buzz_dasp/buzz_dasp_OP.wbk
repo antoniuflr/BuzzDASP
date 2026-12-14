@@ -55,7 +55,7 @@
       "commands": [
         ".tran 5u 100m 80m 5u",
         ".kicad adjustpaths",
-        ".save V(/overdrive_circuit/VIN) V(V+) V(VREF) V(OD_OUT) V(DIST_OUT) V(FUZZ_OUT) V(VOUT) I(V1)",
+        ".save V(/overdrive_circuit/VIN) V(+9V) V(VREF) V(OD_OUT) V(DIST_OUT) V(FUZZ_OUT) V(VOUT) I(V1)",
         ".options method=gear"
       ],
       "dottedSecondary": true,
@@ -85,7 +85,7 @@
       "commands": [
         "linearize V(/overdrive_circuit/VIN) V(VOUT)\nfft V(/overdrive_circuit/VIN) V(VOUT)",
         ".kicad adjustpaths",
-        ".save V(/overdrive_circuit/VIN) V(V+) V(VREF) V(OD_OUT) V(DIST_OUT) V(FUZZ_OUT) V(VOUT) I(V1)"
+        ".save V(/overdrive_circuit/VIN) V(+9V) V(VREF) V(OD_OUT) V(DIST_OUT) V(FUZZ_OUT) V(VOUT) I(V1)"
       ],
       "dottedSecondary": true,
       "margins": {

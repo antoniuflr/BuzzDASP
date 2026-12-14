@@ -306,7 +306,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "buzz_dasp.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -380,12 +380,84 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Library",
+          "name": "Sim.Library",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Name",
+          "name": "Sim.Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Params",
+          "name": "Sim.Params",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sockets",
+          "name": "Sockets",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Taper",
+          "name": "Taper",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -456,6 +528,21 @@
         "filename": "power_supply.kicad_sch",
         "name": "power_supply",
         "uuid": "f9589638-fd0f-418d-a9c6-cdb18ab87fab"
+      },
+      {
+        "filename": "daisy_core.kicad_sch",
+        "name": "daisy_core",
+        "uuid": "fe385cec-285f-4c90-8ccf-995e87ce8129"
+      },
+      {
+        "filename": "relay_bypass.kicad_sch",
+        "name": "relay_bypass",
+        "uuid": "03968ef9-7ffc-4c2a-91c5-86b4eb21e4b0"
+      },
+      {
+        "filename": "ui_controls.kicad_sch",
+        "name": "ui_controls",
+        "uuid": "32e55c05-ff7f-4fc2-85a3-9a09efc1f891"
       }
     ],
     "used_designators": "#PWR1-6,#PWR8-28,#PWR31,#PWR33,#PWR40,#PWR44,C1-8,C10-19,C22-26,C31,C46,D1-6,Q1,R1-6,R8-15,R18-22,RV1,RV3-4,RV7,Rf1-2,Rin1-2,U1-8,U10,U15,V1-6",
@@ -481,6 +568,18 @@
     [
       "ec49c85b-6f45-4cf4-8d01-fc673d53bf31",
       "preamp_circuit"
+    ],
+    [
+      "fe385cec-285f-4c90-8ccf-995e87ce8129",
+      "daisy_core"
+    ],
+    [
+      "03968ef9-7ffc-4c2a-91c5-86b4eb21e4b0",
+      "relay_bypass"
+    ],
+    [
+      "32e55c05-ff7f-4fc2-85a3-9a09efc1f891",
+      "ui_controls"
     ]
   ],
   "text_variables": {},
