@@ -3929,7 +3929,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
 			(at 219.71 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3940,7 +3940,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.taiwanalpha.com/downloads?target=products&id=108"
 			(at 219.71 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4022,6 +4022,11 @@
 		)
 		(pin "2"
 			(uuid "97aa146d-e832-4e1e-9414-1223007f6b3d")
+		)
+		(property "MPN" "RD901F-40-15F-B20K"
+			(at 0 0 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "e1762a3f-c0a1-4f1a-a41c-3c664f5f95ef")
@@ -4741,7 +4746,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
 			(at 109.22 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4752,7 +4757,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.taiwanalpha.com/downloads?target=products&id=108"
 			(at 109.22 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4823,6 +4828,11 @@
 		)
 		(pin "2"
 			(uuid "09be6ceb-260f-44fa-a875-89cd1f9255ba")
+		)
+		(property "MPN" "RD901F-40-15F-A500K"
+			(at 0 0 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "2f5acdba-7719-4e6f-a237-7bd0321b2a16")

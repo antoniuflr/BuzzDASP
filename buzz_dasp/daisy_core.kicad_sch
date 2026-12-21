@@ -3895,9 +3895,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5c3d7ae6-406d-46d4-89e0-c882b687e1dd")
 		(property "Reference" "U7"

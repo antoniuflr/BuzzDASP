@@ -2156,6 +2156,265 @@
 			)
 			(embedded_fonts no)
 		)
+	
+	(symbol "Switch:SW_DPDT_x2"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_DPDT_x2"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch, dual pole double throw, separate symbols"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch dual-pole double-throw DPDT spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SW*DPDT*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_DPDT_x2_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_DPDT_x2_0_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 0.254) (xy 1.5748 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_DPDT_x2_1_1"
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SW_DPDT_x2_2_1"
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 	)
 	(text "HIGHS"
 		(exclude_from_sim no)
@@ -2169,7 +2428,7 @@
 		)
 		(uuid "0e9b1601-c603-5c3a-b9b3-8ba6da90a315")
 	)
-	(text "1 = Lo-Mid (412 Hz)"
+	(text "UP  = Hi-Mid (1.87 kHz)"
 		(exclude_from_sim no)
 		(at 19.05 168.91 0)
 		(effects
@@ -2180,7 +2439,7 @@
 		)
 		(uuid "235e2399-cd75-5668-9d27-7fda7eaab144")
 	)
-	(text "4. Master Level & Daisy Red LED Clamp"
+	(text "4. Master Level & Output Stage"
 		(exclude_from_sim no)
 		(at 177.8 101.6 0)
 		(effects
@@ -2216,7 +2475,7 @@
 		)
 		(uuid "7046dfa3-43ac-55d7-a4b8-63a649ebd0e5")
 	)
-	(text "SW1 pos:"
+	(text "SW1 (DPDT ON-ON-ON):"
 		(exclude_from_sim no)
 		(at 19.05 165.1 0)
 		(effects
@@ -2228,7 +2487,7 @@
 		)
 		(uuid "82b97da2-eff9-56af-bd9f-6a03928f0eff")
 	)
-	(text "3 = Hi-Mid (1.87 kHz)"
+	(text "DN  = Lo-Mid (337 Hz)"
 		(exclude_from_sim no)
 		(at 19.05 176.53 0)
 		(effects
@@ -2299,7 +2558,7 @@
 		)
 		(uuid "fad609a6-1aef-5c34-a87d-06e156e2e870")
 	)
-	(text "2 = Mid (876 Hz)"
+	(text "CTR = Mid (795 Hz)"
 		(exclude_from_sim no)
 		(at 19.05 172.72 0)
 		(effects
@@ -2394,12 +2653,7 @@
 		(color 0 0 0 0)
 		(uuid "4ec1c0a7-b067-583f-b12f-be9ff9a2b36c")
 	)
-	(junction
-		(at 109.22 184.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7417c17b-ca65-5265-bb53-348065fc43f0")
-	)
+	
 	(junction
 		(at 167.64 58.42)
 		(diameter 0)
@@ -2412,12 +2666,7 @@
 		(color 0 0 0 0)
 		(uuid "8ceab6ef-e33a-584c-b80c-2efeb7b06fca")
 	)
-	(junction
-		(at 109.22 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8e8d79ba-aa19-5cc1-839c-02dbba2e74d8")
-	)
+	
 	(junction
 		(at 109.22 154.94)
 		(diameter 0)
@@ -2544,16 +2793,7 @@
 		)
 		(uuid "0acb2922-3f18-5f4b-9f13-cb9a93789ec6")
 	)
-	(wire
-		(pts
-			(xy 78.74 180.34) (xy 78.74 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0becd67d-8c05-5112-8d3f-957fe31de19d")
-	)
+	
 	(wire
 		(pts
 			(xy 191.77 143.51) (xy 200.66 143.51)
@@ -2624,26 +2864,8 @@
 		)
 		(uuid "17b0e01e-3aec-4a59-b7f3-b72d70c2a008")
 	)
-	(wire
-		(pts
-			(xy 73.66 160.02) (xy 78.74 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "199cf889-2506-516b-acee-d4376b7c1dbd")
-	)
-	(wire
-		(pts
-			(xy 78.74 160.02) (xy 78.74 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bfee80a-419d-5e3e-a1ff-5277a8969d75")
-	)
+	
+	
 	(wire
 		(pts
 			(xy 99.06 170.18) (xy 109.22 170.18)
@@ -2674,16 +2896,7 @@
 		)
 		(uuid "29709e7e-4a1c-583c-98d3-38da6de8c330")
 	)
-	(wire
-		(pts
-			(xy 78.74 190.5) (xy 91.44 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a0f8779-b3f7-5d00-aade-c6f2d3666906")
-	)
+	
 	(wire
 		(pts
 			(xy 40.64 127) (xy 40.64 152.4)
@@ -2864,16 +3077,7 @@
 		)
 		(uuid "4e42e0cf-16c9-4162-9a69-b94fce752854")
 	)
-	(wire
-		(pts
-			(xy 73.66 162.56) (xy 91.44 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4edc98e2-b1df-53e8-96f0-c3c30b476495")
-	)
+	
 	(wire
 		(pts
 			(xy 54.61 53.34) (xy 59.69 53.34)
@@ -2884,16 +3088,7 @@
 		)
 		(uuid "4f1f1765-6993-5edc-81be-3364696e9695")
 	)
-	(wire
-		(pts
-			(xy 73.66 177.8) (xy 81.28 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f574907-298d-52f2-80c3-b823a14c39b8")
-	)
+	
 	(wire
 		(pts
 			(xy 134.62 142.24) (xy 134.62 124.46)
@@ -2924,16 +3119,7 @@
 		)
 		(uuid "5338b8b8-8691-517d-bdd1-8e1d4284be48")
 	)
-	(wire
-		(pts
-			(xy 83.82 175.26) (xy 83.82 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "533ea837-02b2-512d-86b2-6a51e7242090")
-	)
+	
 	(wire
 		(pts
 			(xy 167.64 48.26) (xy 176.53 48.26)
@@ -2954,16 +3140,7 @@
 		)
 		(uuid "54d3207e-5242-5822-bc7a-6f6b5892f1c5")
 	)
-	(wire
-		(pts
-			(xy 81.28 177.8) (xy 81.28 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55876442-491b-5586-8d68-f7ff64680eed")
-	)
+	
 	(wire
 		(pts
 			(xy 167.64 74.93) (xy 167.64 58.42)
@@ -3204,16 +3381,7 @@
 		)
 		(uuid "9052b9de-2f66-50be-8d93-c91e5de55414")
 	)
-	(wire
-		(pts
-			(xy 81.28 184.15) (xy 91.44 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "918656f8-87a8-582c-9b0f-b5016c49dcf5")
-	)
+	
 	(wire
 		(pts
 			(xy 232.41 139.7) (xy 232.41 143.51)
@@ -3324,16 +3492,7 @@
 		)
 		(uuid "a51bd3b7-793f-5998-88b9-ff3e737aef9d")
 	)
-	(wire
-		(pts
-			(xy 73.66 180.34) (xy 78.74 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a56d1679-e878-5198-b48f-09cb5d62f750")
-	)
+	
 	(wire
 		(pts
 			(xy 69.85 58.42) (xy 68.58 58.42)
@@ -3384,16 +3543,7 @@
 		)
 		(uuid "b021ccba-b705-534c-8e04-bac8dc54fbba")
 	)
-	(wire
-		(pts
-			(xy 78.74 165.1) (xy 78.74 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b04df10d-1782-5418-81b8-1028249a5bb5")
-	)
+	
 	(wire
 		(pts
 			(xy 226.06 53.34) (xy 218.44 53.34)
@@ -3494,16 +3644,7 @@
 		)
 		(uuid "c75b5e1b-8173-5a7b-a4e9-642fa1ac3a8b")
 	)
-	(wire
-		(pts
-			(xy 78.74 170.18) (xy 91.44 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb11e2f0-ba81-52cf-b64c-62ccd60a60e1")
-	)
+	
 	(wire
 		(pts
 			(xy 100.33 142.24) (xy 134.62 142.24)
@@ -3524,36 +3665,9 @@
 		)
 		(uuid "cd3668f4-73a3-531f-b609-5232ef13d74c")
 	)
-	(wire
-		(pts
-			(xy 73.66 175.26) (xy 83.82 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d45d683a-5137-5a78-af18-124a13720707")
-	)
-	(wire
-		(pts
-			(xy 99.06 162.56) (xy 109.22 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db66be27-831c-5152-8549-7cf7572b2926")
-	)
-	(wire
-		(pts
-			(xy 73.66 165.1) (xy 78.74 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db75ca0e-265e-5eac-bf76-89176056937f")
-	)
+	
+	
+	
 	(wire
 		(pts
 			(xy 171.45 115.57) (xy 181.61 115.57)
@@ -3584,16 +3698,7 @@
 		)
 		(uuid "de83fb46-c85c-5da1-8850-04876cf10b5f")
 	)
-	(wire
-		(pts
-			(xy 99.06 184.15) (xy 109.22 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df589365-f14d-59ab-9678-e99062c1980a")
-	)
+	
 	(wire
 		(pts
 			(xy 220.98 71.12) (xy 232.41 71.12)
@@ -3624,16 +3729,7 @@
 		)
 		(uuid "e4a9726b-7113-51a2-b5a7-20cdf88e4b44")
 	)
-	(wire
-		(pts
-			(xy 83.82 177.8) (xy 91.44 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6c053a0-644f-5afc-921d-93e91839ab97")
-	)
+	
 	(wire
 		(pts
 			(xy 130.81 78.74) (xy 140.97 78.74)
@@ -3644,16 +3740,7 @@
 		)
 		(uuid "eb8c3ef3-c61c-5cba-96f1-4ba7b4dbfdd6")
 	)
-	(wire
-		(pts
-			(xy 78.74 154.94) (xy 91.44 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed49c3dc-7b2a-539d-95a9-607780ebd493")
-	)
+	
 	(wire
 		(pts
 			(xy 60.96 162.56) (xy 63.5 162.56)
@@ -4449,7 +4536,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
 			(at 167.64 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4460,7 +4547,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.taiwanalpha.com/downloads?target=products&id=108"
 			(at 167.64 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4526,6 +4613,11 @@
 				)
 			)
 		)
+		(property "MPN" "RD901F-40-15F-B10K"
+			(at 0 0 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "e4e5a90e-c764-5f81-9ed8-220d1105732b")
 		)
@@ -4575,7 +4667,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
 			(at 60.96 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -4586,7 +4678,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.taiwanalpha.com/downloads?target=products&id=108"
 			(at 60.96 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -4652,6 +4744,11 @@
 				)
 			)
 		)
+		(property "MPN" "RD901F-40-15F-B10K"
+			(at 0 0 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(pin "1"
 			(uuid "a78b21af-84ec-5659-ae5b-5fa553e1dbc0")
 		)
@@ -4701,7 +4798,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
 			(at 167.64 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4712,7 +4809,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.taiwanalpha.com/downloads?target=products&id=108"
 			(at 167.64 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4777,6 +4874,11 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "RD901F-40-15F-B10K"
+			(at 0 0 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "88024eda-ff16-5e36-9bbe-9bbf3c84b330")
@@ -5200,19 +5302,20 @@
 			)
 		)
 	)
+	
 	(symbol
-		(lib_id "Device:C")
-		(at 95.25 162.56 90)
-		(unit 1)
+		(lib_id "Switch:SW_DPDT_x2")
+		(at 68.58 162.56 0)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "202da526-f3d1-5769-a284-1d1ccf9d15af")
-		(property "Reference" "C39"
-			(at 91.44 159.766 90)
+		(uuid "783fc22b-34db-5e1e-adb0-5a789819e366")
+		(property "Reference" "SW1"
+			(at 68.58 156.845 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5221,18 +5324,8 @@
 				)
 			)
 		)
-		(property "Value" "47nF"
-			(at 99.06 159.766 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 95.25 162.56 0)
+		(property "Value" "1MD6_ON-ON-ON"
+			(at 68.58 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5242,8 +5335,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2402021506_IHHEC-HOLY-STONE-ENTERPRISE-CO---LTD-C1206N473J101T_C20617849.pdf"
-			(at 95.25 162.56 0)
+		(property "Footprint" "buzz_dasp:SW_Toggle_DPDT_Mini_4.7mm"
+			(at 68.58 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5253,8 +5346,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 95.25 162.56 0)
+		(property "Datasheet" "https://www.ckswitches.com/media/1422/7000.pdf"
+			(at 68.58 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5264,8 +5357,8 @@
 				)
 			)
 		)
-		(property "MPN" "C1206N473J101T"
-			(at 95.25 162.56 0)
+		(property "Description" "Miniature DPDT ON-ON-ON (Type 1) vertical PCB toggle switch, 3-pos Mid Band (UP=Hi-Mid, CTR=Mid, DN=Lo-Mid)"
+			(at 68.58 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5275,8 +5368,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C20617849"
-			(at 95.25 162.56 0)
+		(property "MPN" "Dailywell 1MD6T1B1M2QES / Taiway 100-DP6 / NKK M2025"
+			(at 68.58 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5286,34 +5379,48 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "0c799eab-c196-52b4-9ed4-24574fe7fb14")
+		(property "LCSC" ""
+			(at 68.58 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "2"
-			(uuid "913f8941-02dd-5458-8549-ab524dcf49d3")
+		(pin "4"
+			(uuid "65274b11-4130-56fc-ae5f-a897f71f41d7")
+		)
+		(pin "5"
+			(uuid "5b98086b-a83c-5f7e-b4a9-d661d468a12c")
+		)
+		(pin "6"
+			(uuid "a0dce7a6-e1e7-515a-8174-e2f1a1d99a5b")
 		)
 		(instances
 			(project "buzz_dasp"
 				(path "/ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
-					(reference "C39")
-					(unit 1)
+					(reference "SW1")
+					(unit 2)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "buzz_dasp:SW_DP3T_8pin")
-		(at 68.58 170.18 0)
+		(lib_id "Switch:SW_DPDT_x2")
+		(at 68.58 177.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "21d3ab68-a603-56c9-a147-5bd7f293c233")
+		(uuid "08247e7c-d959-5ffd-818f-a390b4e72b00")
 		(property "Reference" "SW1"
-			(at 59.69 168.91 0)
+			(at 68.58 183.515 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5322,8 +5429,8 @@
 				)
 			)
 		)
-		(property "Value" "MID_BAND"
-			(at 57.15 172.72 0)
+		(property "Value" "1MD6_ON-ON-ON"
+			(at 68.58 186.055 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5332,8 +5439,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 68.58 170.18 0)
+		(property "Footprint" "buzz_dasp:SW_Toggle_DPDT_Mini_4.7mm"
+			(at 68.58 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5343,8 +5450,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 68.58 170.18 0)
+		(property "Datasheet" "https://www.ckswitches.com/media/1422/7000.pdf"
+			(at 68.58 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5354,8 +5461,8 @@
 				)
 			)
 		)
-		(property "Description" "2P3T Mid Band Switch (pos=1:412Hz, pos=2:876Hz, pos=3:1.87kHz)"
-			(at 68.58 170.18 0)
+		(property "Description" "Miniature DPDT ON-ON-ON (Type 1) vertical PCB toggle switch, 3-pos Mid Band (UP=Hi-Mid, CTR=Mid, DN=Lo-Mid)"
+			(at 68.58 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5365,8 +5472,8 @@
 				)
 			)
 		)
-		(property "Sim.Device" "SUBCKT"
-			(at 68.58 170.18 0)
+		(property "MPN" "Dailywell 1MD6T1B1M2QES / Taiway 100-DP6 / NKK M2025"
+			(at 68.58 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5376,41 +5483,8 @@
 				)
 			)
 		)
-		(property "Sim.Library" "${KIPRJMOD}/models/sw_dp3t_ngspice.lib"
-			(at 68.58 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Name" "SW_DP3T"
-			(at 68.58 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=A0 2=A1 3=A2 4=A3 5=B0 6=B1 7=B2 8=B3"
-			(at 68.58 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Params" "pos=2"
-			(at 68.58 170.18 0)
+		(property "LCSC" ""
+			(at 68.58 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5421,28 +5495,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "00f29094-bb23-578e-a66c-ea151c32f435")
+			(uuid "acbc464d-fbf2-50e1-9e95-2351be11de7c")
 		)
 		(pin "2"
-			(uuid "627774db-9b81-5129-9db4-c616d44e82a9")
+			(uuid "8d98506e-435f-5c0c-8c6f-d0857e41d4db")
 		)
 		(pin "3"
-			(uuid "716992b6-fa54-5499-8591-d64eda81af82")
-		)
-		(pin "4"
-			(uuid "b6270b73-838c-51cc-985e-177927005305")
-		)
-		(pin "5"
-			(uuid "7957be5a-87f0-5c5f-8218-76e5a54a912e")
-		)
-		(pin "6"
-			(uuid "90821488-09ed-541d-ac76-4935c11eb866")
-		)
-		(pin "7"
-			(uuid "c7e8cf69-599b-5294-9f54-928180fc299a")
-		)
-		(pin "8"
-			(uuid "a1cc75ca-e549-5e9d-ae80-5f42e00420db")
+			(uuid "abaec3dc-21dd-5b01-bf89-c992de1a3048")
 		)
 		(instances
 			(project "buzz_dasp"
@@ -5452,6 +5511,123 @@
 				)
 			)
 		)
+	)
+	(no_connect
+		(at 73.66 165.1)
+		(uuid "09f813a0-cddf-58ba-b314-23d96fb0a204")
+	)
+	(no_connect
+		(at 73.66 180.34)
+		(uuid "c1832b5f-0f64-5613-8268-68e538738484")
+	)
+	
+	(wire
+		(pts
+			(xy 73.66 160.02) (xy 78.74 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce1fe414-6827-5ad8-ba4f-ebd4c436a35f")
+	)
+	(wire
+		(pts
+			(xy 78.74 160.02) (xy 78.74 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0542fa8-e6d8-5e63-b77d-2bedeb54d1eb")
+	)
+	(wire
+		(pts
+			(xy 78.74 154.94) (xy 91.44 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1950d5db-b40d-5046-bd9f-d25b3900a2bc")
+	)
+	
+	
+	
+	(junction
+		(at 60.96 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c486b1f-7000-5934-b140-aaf641eb00ca")
+	)
+	(wire
+		(pts
+			(xy 60.96 162.56) (xy 60.96 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1587901-7128-512e-81fb-d112cdf85050")
+	)
+	(wire
+		(pts
+			(xy 60.96 170.18) (xy 91.44 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b89ccb0e-16b1-5b4a-8cb4-ef0989d1869c")
+	)
+	(wire
+		(pts
+			(xy 73.66 175.26) (xy 78.74 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66d63da6-d78a-5240-bb1b-8cd19ab8b6d7")
+	)
+	(wire
+		(pts
+			(xy 78.74 175.26) (xy 78.74 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a26de71-216c-58e0-8ae4-8df046881ba2")
+	)
+	(wire
+		(pts
+			(xy 78.74 177.8) (xy 91.44 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d03284a-139a-54d8-b792-687fd0eb914b")
+	)
+	
+	
+	
+	(junction
+		(at 58.42 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "620b4e3f-2f7b-57c7-af06-ef1b6f184b0d")
+	)
+	(wire
+		(pts
+			(xy 58.42 190.5) (xy 91.44 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f86f73b2-84fd-5fe6-9e08-73557bd96de4")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -6503,107 +6679,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 95.25 184.15 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4c4da9fb-2f58-5ce1-a739-75f8212dc64d")
-		(property "Reference" "C42"
-			(at 91.44 181.356 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7nF"
-			(at 99.06 181.356 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 95.25 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_YAGEO-CC0603JRNPO9BN472_C576818.pdf"
-			(at 95.25 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 95.25 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC0603JRNPO9BN472"
-			(at 95.25 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C576818"
-			(at 95.25 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7c1eb039-177a-5831-93cb-48fa2d41e8c0")
-		)
-		(pin "2"
-			(uuid "886ce15c-0185-585b-a7c9-cb280bd723f9")
-		)
-		(instances
-			(project "buzz_dasp"
-				(path "/ec49c85b-6f45-4cf4-8d01-fc673d53bf31"
-					(reference "C42")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "Device:R")
 		(at 39.37 53.34 90)
@@ -7312,7 +7388,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
 			(at 181.61 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -7323,7 +7399,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.taiwanalpha.com/downloads?target=products&id=108"
 			(at 181.61 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -7388,6 +7464,11 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "RD901F-40-15F-A10K"
+			(at 0 0 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "cb0f5614-6beb-5230-84e6-fd09303edd29")
