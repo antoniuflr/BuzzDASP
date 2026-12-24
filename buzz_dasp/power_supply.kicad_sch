@@ -2318,6 +2318,12 @@
 		(uuid "065e24c9-921b-4f66-8c91-dce66ef26208")
 	)
 	(junction
+		(at 104.14 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0670d270-eccf-428c-b230-d31aaa133d2c")
+	)
+	(junction
 		(at 193.04 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2472,6 +2478,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9750b165-be4a-466e-b72c-6cc1db8f5fb0")
+	)
+	(junction
+		(at 104.14 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a49c5097-7801-462d-a426-a7f7b385aba8")
 	)
 	(junction
 		(at 182.88 101.6)
@@ -2710,6 +2722,16 @@
 			(type default)
 		)
 		(uuid "43bf86a3-f75d-4895-b2e7-44bf8d556a40")
+	)
+	(wire
+		(pts
+			(xy 104.14 154.94) (xy 104.14 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "466ef922-a1de-40d8-b04a-d0a4ea9e5e57")
 	)
 	(wire
 		(pts
@@ -3260,6 +3282,16 @@
 			(type default)
 		)
 		(uuid "ef22c02e-f581-4a21-90e2-3815ece8b0b5")
+	)
+	(wire
+		(pts
+			(xy 104.14 168.91) (xy 104.14 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f167400f-d35c-42d5-875d-b980fcfb2d27")
 	)
 	(wire
 		(pts
@@ -7053,6 +7085,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 104.14 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e14bec4b-06b1-4a21-8c35-a097087cfae6")
+		(property "Reference" "C91"
+			(at 106.68 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 106.68 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C7171"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10uF 16V 10% Solid Tantalum Case-A (2x parallel C56||C91 = 20uF for AMS1117-5.0, JLCPCB Basic)"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TAJA106K016RNJ"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7171"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "beccc61b-8f66-489c-9725-f2d13c7ebf1b")
+		)
+		(pin "2"
+			(uuid "c2ba2387-933b-480d-81ea-dff7c0ddd076")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/f9589638-fd0f-418d-a9c6-cdb18ab87fab"
+					(reference "C91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 193.04 97.79 0)
 		(unit 1)
@@ -7335,141 +7470,6 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 104.14 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e14bec4b-06b1-4a21-8c35-a097087cfae6")
-		(property "Reference" "C91"
-			(at 106.68 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.143 1.143)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 106.68 166.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
-			(at 104.14 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C7171"
-			(at 104.14 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10uF 16V 10% Solid Tantalum Case-A (2x parallel C56||C91 = 20uF for AMS1117-5.0, JLCPCB Basic)"
-			(at 104.14 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TAJA106K016RNJ"
-			(at 104.14 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C7171"
-			(at 104.14 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "beccc61b-8f66-489c-9725-f2d13c7ebf1b")
-		)
-		(pin "2"
-			(uuid "c2ba2387-933b-480d-81ea-dff7c0ddd076")
-		)
-		(instances
-			(project "buzz_dasp"
-				(path "/f9589638-fd0f-418d-a9c6-cdb18ab87fab"
-					(reference "C91")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 104.14 154.94) (xy 104.14 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "466ef922-a1de-40d8-b04a-d0a4ea9e5e57")
-	)
-	(wire
-		(pts
-			(xy 104.14 168.91) (xy 104.14 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f167400f-d35c-42d5-875d-b980fcfb2d27")
-	)
-	(junction
-		(at 104.14 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a49c5097-7801-462d-a426-a7f7b385aba8")
-	)
-	(junction
-		(at 104.14 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0670d270-eccf-428c-b230-d31aaa133d2c")
 	)
 	(sheet_instances
 		(path "/"

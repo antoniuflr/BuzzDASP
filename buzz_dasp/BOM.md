@@ -1,8 +1,8 @@
 # BOM Final — `buzz_dasp` (KiCad 10, 8 foi — 100% JLCPCB Economic PCBA SMD)
 
-> Generat din schematicile auditate (`REVIZIE01–04` + optimizare costuri Basic/Preferred fără compromis audio): **`0` erori ERC**, **`0` duplicate**, **`0` piese `Standard Only`**, **`0` piese THT în PCBA** (asamblare 100% SMD pe o singură față `F.Cu`!), **`27` Basic (`$0`) + `1` Preferred (`$0`) + `15` Extended (`$3`/linie = `$45`)**, `31` puncte de test pe pad-uri PCB (`TP1–TP31`), `in_pos_files=no` pe toate cele `23` piese THT manuale pe PCB + `SW2` pe panou.
+> Generat din schematicile auditate (`REVIZIE01–04` + optimizare costuri Basic/Preferred + `RV11` Level pe Distortion): **`0` erori ERC**, **`0` duplicate**, **`0` piese `Standard Only`**, **`0` piese THT în PCBA** (asamblare 100% SMD pe o singură față `F.Cu`!), **`27` Basic (`$0`) + `1` Preferred (`$0`) + `15` Extended (`$3`/linie = `$45`)**, `31` puncte de test pe pad-uri PCB (`TP1–TP31`), `in_pos_files=no` pe toate cele `24` piese THT manuale pe PCB + `SW2` pe panou.
 
-## 1. Componente JLCPCB PCBA — Asamblare automată Economic SMD (206 buc. / 43 coduri unice LCSC)
+## 1. Componente JLCPCB PCBA — Asamblare automată Economic SMD (208 buc. / 43 coduri unice LCSC)
 
 | Cant. | Cod LCSC | Categorie JLCPCB | Valoare / Tip | MPN | Footprint | Referințe |
 | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
@@ -34,8 +34,8 @@
 | 4 | `C22775` | **Basic (`$0`)** | 100 | `0603WAF1000T5E` | `R_0603_1608Metric` | R6, R26, R41, R50 |
 | 9 | `C25803` | **Basic (`$0`)** | 100k | `0603WAF1003T5E` | `R_0603_1608Metric` | R7, R14, R22, R23, R25, R36, R38, R51, R93 |
 | 2 | `C23212` | **Basic (`$0`)** | 6.8k | `0603WAF6801T5E` | `R_0603_1608Metric` | R16, R17 |
-| 11 | `C23162` | **Basic (`$0`)** | 4.7k | `0603WAF4701T5E` | `R_0603_1608Metric` | R21, R31, R32, R33, R34, R40, R46, R47, Rf1, Rin1, Rin2 |
-| 1 | `C25810` | **Basic (`$0`)** | 18k | `0603WAF1802T5E` | `R_0603_1608Metric` | R24 |
+| 12 | `C23162` | **Basic (`$0`)** | 4.7k | `0603WAF4701T5E` | `R_0603_1608Metric` | R21, R31, R32, R33, R34, R40, R46, R47, R101, Rf1, Rin1, Rin2 |
+| 2 | `C25810` | **Basic (`$0`)** | 18k | `0603WAF1802T5E` | `R_0603_1608Metric` | R24, R102 |
 | 2 | `C23018` | **Basic (`$0`)** | 3.9k | `0603WAF3901T5E` | `R_0603_1608Metric` | R29, R30 |
 | 1 | `C22843` | **Basic (`$0`)** | 1.5k | `0603WAF1501T5E` | `R_0603_1608Metric` | R35 |
 | 2 | `C17675` | **Basic (`$0`)** | 4.7 | `0805W8F470KT5E` | `R_0805_2012Metric` | R42, R43 |
@@ -50,7 +50,7 @@
 | 1 | `C398355` | Extended (`$3`) | TLV9062IDR | `TLV9062IDR` | `SOIC-8_3.9x4.9mm_P1.27mm` | U12 |
 | 1 | `C14289` | **Basic (`$0`)** | HT7533-1 | `HT7533-1` | `SOT-89-3` | U13 |
 
-## 2. Componente THT / Montaj Manual pe PCB & Panou (24 buc. în schematică, `in_pos_files=no`)
+## 2. Componente THT / Montaj Manual pe PCB & Panou (25 buc. în schematică, `in_pos_files=no`)
 
 | Cant. | Cod LCSC / Sursă | Valoare / Model | MPN | Pe PCB? | Referințe |
 | :---: | :---: | :--- | :--- | :---: | :--- |
@@ -66,7 +66,7 @@
 | 1 | Musikding / TME | Potențiometru `500k A` | `RD901F-40-15F-A500K` | Da (THT) | RV3 |
 | 1 | Musikding / TME | Potențiometru `20k B` | `RD901F-40-15F-B20K` | Da (THT) | RV4 |
 | 1 | Musikding / TME | Potențiometru `2k B` | `RD901F-40-15F-B2K` | Da (THT) | RV5 |
-| 1 | Musikding / TME | Potențiometru `10k A` | `RD901F-40-15F-A10K` | Da (THT) | RV7 |
+| 2 | Musikding / TME | Potențiometre `10k A` | `RD901F-40-15F-A10K` | Da (THT) | RV7, RV11 |
 | 3 | Musikding / TME | Potențiometre `10k B` | `RD901F-40-15F-B10K` | Da (THT) | RV8, RV9, RV10 |
 | 1 | Musikding / TME | Comutator Mid `ON-ON-ON` | `Dailywell 1MD6T1B1M2QES / Taiway 100-DP6-T1B1M2QE` | Da (THT) | SW1 |
 | 1 | `C6917318` (LCSC) | Întrerupător rocker ON/OFF | `HX KCD11-2P-R` | Nu (Panou) | SW2 |
@@ -83,7 +83,7 @@
 | 1 | Ecran OLED `2.42"` `128×64` 4-wire SPI (`SSD1309`) | DIYmore/generic 7P SPI (`1=GND, 2=VCC, 3=SCL, 4=SDA, 5=RES, 6=DC, 7=CS`) sau Waveshare `2.42inch OLED` (atenție la ordinea firelor pe Waveshare!) | Cablu JST-XH 7P → `J4` |
 | 9 | Footswitch-uri chitară (`FS1–FS9`) | SPST Momentary NO `OFF-(ON)` soft-touch, gaură `Ø12 mm` (Musikding *1PST momentary soft short* / Tayda `Daier PBS-24B-4S`) | Cablu JST-XH 10P → `J7` (`Pin 1=GND`, `Pin 2–10=FS1–FS9`) |
 | 9 | LED-uri indicator panou + 9× suporturi (*bezels*) | LED `5 mm` (sau `3 mm`) difuz (`~2.0–2.2 V` → `~2.8 mA` prin `R53–R61 = 1 kΩ`) + 9× bezel | Cablu JST-XH 11P → `J8` (`Pin 1=+5V`, `Pin 2–10=LED1–LED9`, `Pin 11=NC`) |
-| 14 | Capace (*knobs*) ax plat **D-shaft `6 mm`** | `10×` pt. potențiometre + `4×` pt. encodere (fără indicator pe encodere): dedicate `6 mm D-shaft` sau cu șurub lateral (*set-screw*) `6 mm / 6.35 mm` | NU `T18` push-on canelat! |
+| 15 | Capace (*knobs*) ax plat **D-shaft `6 mm`** | `11×` pt. potențiometre + `4×` pt. encodere (fără indicator pe encodere): dedicate `6 mm D-shaft` sau cu șurub lateral (*set-screw*) `6 mm / 6.35 mm` | NU `T18` push-on canelat! |
 | 1 | Alimentator chitară `9 V DC` Center-Negative | Minim **`1 A`** (ex. **Truetone 1 SPOT `9 V / 1.7 A`** sau sursă izolată `≥ 1 A`) | Consum real `~500–550 mA` |
 | 1 set | Feronerie carcasă 3D | `6×` standoffs `M3` (`18–20 mm`) + șuruburi & inserții alamă `M3`, `4–6×` magneți neodim (`Ø6×2` / `Ø8×2 mm`, la `≥ 2.5–3 cm` de `K1–K4`), `4×` piciorușe cauciuc, cablu `24–26 AWG` + tub termocontractibil | Montaj PCB & trapă magnetică acces USB-C |
 | 1 | Opțional: Conector ventilator (`DNP`) | `JST B2B-XH-A` (`C158012`) + ventilator `5 V` | `J3` (marcat `DNP`, `in_bom=no`) |

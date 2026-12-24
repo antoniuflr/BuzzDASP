@@ -1646,22 +1646,22 @@
 		(uuid "1895964e-953e-4601-bb42-ab3d6e692fd8")
 	)
 	(junction
-		(at 269.24 124.46)
+		(at 274.32 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3a12fe09-eee2-466c-b5b0-348e38a4396f")
+		(uuid "204b3728-c33c-4417-96e6-617c96780b97")
+	)
+	(junction
+		(at 274.32 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f5d6800-a6b4-49a6-8e27-610084d4c40e")
 	)
 	(junction
 		(at 256.54 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5bdc00e8-c23c-40e8-b39f-19e26b0b7502")
-	)
-	(junction
-		(at 269.24 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "70ba55e7-3956-48a2-ab57-e5c29285afda")
 	)
 	(junction
 		(at 149.86 99.06)
@@ -1688,6 +1688,12 @@
 		(uuid "9082bfc3-b242-4aee-9ddc-617b903ff1da")
 	)
 	(junction
+		(at 274.32 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "925d066b-f872-4551-b5b8-9701597351d4")
+	)
+	(junction
 		(at 142.24 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1698,6 +1704,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a2ea9e08-a573-4ea4-b3f0-48e6ed1cdc03")
+	)
+	(junction
+		(at 226.06 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a8d68837-9efb-4625-bc07-239cec818fa5")
 	)
 	(junction
 		(at 201.93 85.09)
@@ -1823,16 +1835,6 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 124.46) (xy 276.86 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17309eb1-dc74-49d3-8322-d1e2f75b7c99")
-	)
-	(wire
-		(pts
 			(xy 91.44 119.38) (xy 91.44 116.84)
 		)
 		(stroke
@@ -1863,6 +1865,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 125.73) (xy 226.06 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c863ac9-0e0e-4d31-bb2d-e30b8a38ae43")
+	)
+	(wire
+		(pts
 			(xy 149.86 99.06) (xy 149.86 101.6)
 		)
 		(stroke
@@ -1883,6 +1895,16 @@
 	)
 	(wire
 		(pts
+			(xy 274.32 124.46) (xy 274.32 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f4243a6-a285-49f5-950f-f6b6262cb8f1")
+	)
+	(wire
+		(pts
 			(xy 26.67 93.98) (xy 26.67 99.06)
 		)
 		(stroke
@@ -1890,6 +1912,16 @@
 			(type default)
 		)
 		(uuid "2f67b5d1-1ca6-4e85-86b5-b0300bd5b66f")
+	)
+	(wire
+		(pts
+			(xy 266.7 124.46) (xy 274.32 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fe9132a-46d2-4245-bb53-526162316805")
 	)
 	(wire
 		(pts
@@ -1923,6 +1955,26 @@
 	)
 	(wire
 		(pts
+			(xy 266.7 114.3) (xy 266.7 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bce4b2e-4140-4439-805f-91c971a88947")
+	)
+	(wire
+		(pts
+			(xy 274.32 101.6) (xy 274.32 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bd4e252-c2c5-4726-9d93-b437d71b1e72")
+	)
+	(wire
+		(pts
 			(xy 219.71 106.68) (xy 219.71 120.65)
 		)
 		(stroke
@@ -1953,16 +2005,6 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 105.41) (xy 269.24 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44a26ebb-2370-4a94-a934-03a2a084b099")
-	)
-	(wire
-		(pts
 			(xy 91.44 101.6) (xy 91.44 116.84)
 		)
 		(stroke
@@ -1970,6 +2012,16 @@
 			(type default)
 		)
 		(uuid "44c64d23-7769-4faa-801d-a62b5ae592fe")
+	)
+	(wire
+		(pts
+			(xy 279.4 101.6) (xy 274.32 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44fa18c8-0cae-4511-9f30-67b99600a85b")
 	)
 	(wire
 		(pts
@@ -2093,6 +2145,16 @@
 	)
 	(wire
 		(pts
+			(xy 274.32 124.46) (xy 279.4 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c86d44c-b62d-418b-b161-d6d4cd8d727d")
+	)
+	(wire
+		(pts
 			(xy 226.06 107.95) (xy 227.33 107.95)
 		)
 		(stroke
@@ -2110,6 +2172,16 @@
 			(type default)
 		)
 		(uuid "6d4af885-fb46-4e94-a1fa-0f2a9c133174")
+	)
+	(wire
+		(pts
+			(xy 226.06 113.03) (xy 231.14 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70d5cb03-5d2b-404f-9cf1-452a258344d4")
 	)
 	(wire
 		(pts
@@ -2183,6 +2255,16 @@
 	)
 	(wire
 		(pts
+			(xy 274.32 110.49) (xy 270.51 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b621243-d8d6-4ae3-be51-3b9f40f90b22")
+	)
+	(wire
+		(pts
 			(xy 100.33 116.84) (xy 102.87 116.84)
 		)
 		(stroke
@@ -2223,23 +2305,33 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 120.65) (xy 269.24 124.46)
+			(xy 274.32 110.49) (xy 274.32 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98ae1f56-126e-4380-bec4-3ef3a5606777")
+		(uuid "968aa40b-45a8-4575-a2b1-71141033303b")
 	)
 	(wire
 		(pts
-			(xy 243.84 113.03) (xy 226.06 113.03)
+			(xy 279.4 124.46) (xy 279.4 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9b5c48f0-f9aa-4598-8bb3-02d4477841e0")
+		(uuid "971b8f3b-942b-4b8e-9933-eefc29556efd")
+	)
+	(wire
+		(pts
+			(xy 226.06 113.03) (xy 226.06 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9899d70c-58eb-4eac-ad67-0729793672c7")
 	)
 	(wire
 		(pts
@@ -2253,6 +2345,16 @@
 	)
 	(wire
 		(pts
+			(xy 274.32 87.63) (xy 274.32 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ecd2f2d-6622-41cb-ac1b-3948268e7deb")
+	)
+	(wire
+		(pts
 			(xy 243.84 105.41) (xy 243.84 113.03)
 		)
 		(stroke
@@ -2263,6 +2365,26 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 113.03) (xy 243.84 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8204493-d42d-4541-bf74-a76c25ff602f")
+	)
+	(wire
+		(pts
+			(xy 266.7 105.41) (xy 266.7 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b00f6290-909a-41e1-b1a3-8932dd040823")
+	)
+	(wire
+		(pts
 			(xy 177.8 109.22) (xy 160.02 109.22)
 		)
 		(stroke
@@ -2270,16 +2392,6 @@
 			(type default)
 		)
 		(uuid "b614ceeb-8ee0-4413-b6e9-ed84a0d47cdc")
-	)
-	(wire
-		(pts
-			(xy 269.24 124.46) (xy 276.86 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6374d3c-1c50-46cb-aba1-1d5c8e09f94b")
 	)
 	(wire
 		(pts
@@ -2323,6 +2435,16 @@
 	)
 	(wire
 		(pts
+			(xy 274.32 121.92) (xy 274.32 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bac773cf-0119-4352-b353-77406e601e23")
+	)
+	(wire
+		(pts
 			(xy 22.86 93.98) (xy 29.21 93.98)
 		)
 		(stroke
@@ -2340,16 +2462,6 @@
 			(type default)
 		)
 		(uuid "c29d67ee-b516-4b40-9bfa-3f5e11889437")
-	)
-	(wire
-		(pts
-			(xy 269.24 105.41) (xy 269.24 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbcd522a-d279-486d-a85e-4af466720a18")
 	)
 	(wire
 		(pts
@@ -2373,6 +2485,16 @@
 	)
 	(wire
 		(pts
+			(xy 274.32 87.63) (xy 260.35 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d84704af-8381-4959-8f17-e0d28b72d389")
+	)
+	(wire
+		(pts
 			(xy 109.22 121.92) (xy 102.87 121.92)
 		)
 		(stroke
@@ -2380,16 +2502,6 @@
 			(type default)
 		)
 		(uuid "d854249c-adbb-42c6-8c96-aeee675f1132")
-	)
-	(wire
-		(pts
-			(xy 264.16 105.41) (xy 271.78 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da438f87-5320-48c1-9c85-07048edff50f")
 	)
 	(wire
 		(pts
@@ -2483,6 +2595,16 @@
 	)
 	(wire
 		(pts
+			(xy 264.16 105.41) (xy 266.7 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb7ef1ce-f24e-43ec-8a00-69c0ce3d0e3c")
+	)
+	(wire
+		(pts
 			(xy 201.93 85.09) (xy 219.71 85.09)
 		)
 		(stroke
@@ -2491,19 +2613,18 @@
 		)
 		(uuid "fc534d62-366f-4d23-85e6-74e4d0317f76")
 	)
-	(global_label "DIST_OUT"
-		(shape output)
-		(at 271.78 105.41 0)
-		(fields_autoplaced yes)
+	(global_label "VREF"
+		(shape input)
+		(at 226.06 129.54 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "26878377-f1c8-44b1-a208-96f0e7cb52a5")
+		(uuid "0227d942-84ae-4a7d-a3db-e4b1687d6c32")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 283.4133 105.41 0)
+			(at 226.06 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2511,7 +2632,30 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+			)
+		)
+	)
+	(global_label "DIST_OUT"
+		(shape output)
+		(at 260.35 87.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "26878377-f1c8-44b1-a208-96f0e7cb52a5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.7167 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -4079,6 +4223,106 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Potentiometer")
+		(at 266.7 110.49 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "73811363-3def-423b-bb82-2b6421f9c95b")
+		(property "Reference" "RV11"
+			(at 261.62 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 261.62 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
+			(at 266.7 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.taiwanalpha.com/downloads?target=products&id=117"
+			(at 266.7 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Distortion Level potentiometer 10k Audio (Log) Taiwan Alpha RD901F-40-15F-A10K"
+			(at 266.7 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RD901F-40-15F-A10K"
+			(at 266.7 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b754aa8-a1f5-4ccb-b133-7fe7e8d65a0f")
+		)
+		(pin "2"
+			(uuid "89c93f3f-ee4d-466a-a012-e72ef3214ee0")
+		)
+		(pin "3"
+			(uuid "ef16050e-9149-4a39-bc20-4f13ed4fa35f")
+		)
+		(instances
+			(project "distorsion_circuit"
+				(path "/1730ae39-77c9-494f-8a36-2ed92a6d6c3c"
+					(reference "RV11")
+					(unit 1)
+				)
+			)
+			(project "buzz_dasp"
+				(path "/cea403fe-9df1-4883-8f41-397afd57a660"
+					(reference "RV11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 193.04 120.65 90)
 		(unit 1)
@@ -4556,7 +4800,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 269.24 124.46 0)
+		(at 274.32 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4567,7 +4811,7 @@
 		(fields_autoplaced yes)
 		(uuid "92dcfacf-de40-417d-b910-e8efff3ec1aa")
 		(property "Reference" "#PWR020"
-			(at 269.24 130.81 0)
+			(at 274.32 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4578,7 +4822,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 269.24 129.54 0)
+			(at 274.32 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4588,7 +4832,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 269.24 124.46 0)
+			(at 274.32 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4599,7 +4843,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 269.24 124.46 0)
+			(at 274.32 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4610,7 +4854,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 269.24 124.46 0)
+			(at 274.32 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5471,6 +5715,220 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 226.06 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cea16fef-01d8-4273-bd8f-04f5bc426dc9")
+		(property "Reference" "R101"
+			(at 229.87 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 229.87 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 226.06 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C23162"
+			(at 226.06 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "U2D recovery amp VREF gain resistor (Av=4.83x, JLCPCB Basic)"
+			(at 226.06 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4701T5E"
+			(at 226.06 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 226.06 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe52c344-560c-42ad-94de-f23f3cf0335e")
+		)
+		(pin "2"
+			(uuid "0880ca32-4dbe-4fb0-bcc9-cd3cac08c802")
+		)
+		(instances
+			(project "distorsion_circuit"
+				(path "/1730ae39-77c9-494f-8a36-2ed92a6d6c3c"
+					(reference "R101")
+					(unit 1)
+				)
+			)
+			(project "buzz_dasp"
+				(path "/cea403fe-9df1-4883-8f41-397afd57a660"
+					(reference "R101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 234.95 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d3bf5d48-6d85-403c-a87b-e0546853f45a")
+		(property "Reference" "R102"
+			(at 234.95 109.855 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "18k"
+			(at 234.95 116.205 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 234.95 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C25810"
+			(at 234.95 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "U2D recovery amp feedback resistor (Av=4.83x, JLCPCB Basic)"
+			(at 234.95 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1802T5E"
+			(at 234.95 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25810"
+			(at 234.95 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d85ae2f-a39a-4a5a-ac25-cb503d0dd61a")
+		)
+		(pin "2"
+			(uuid "68776e1e-5f1f-40a8-802d-703aa4a36ee7")
+		)
+		(instances
+			(project "distorsion_circuit"
+				(path "/1730ae39-77c9-494f-8a36-2ed92a6d6c3c"
+					(reference "R102")
+					(unit 1)
+				)
+			)
+			(project "buzz_dasp"
+				(path "/cea403fe-9df1-4883-8f41-397afd57a660"
+					(reference "R102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 26.67 109.22 0)
 		(unit 1)
@@ -5637,7 +6095,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 269.24 95.25 0)
+		(at 279.4 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -5647,7 +6105,7 @@
 		(dnp no)
 		(uuid "d4982014-403d-4b3f-99df-3edfd7073c9f")
 		(property "Reference" "TP11"
-			(at 269.24 90.424 0)
+			(at 279.4 94.234 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5657,7 +6115,7 @@
 			)
 		)
 		(property "Value" "DIST_OUT"
-			(at 269.24 92.202 0)
+			(at 279.4 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5667,7 +6125,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 269.24 95.25 0)
+			(at 279.4 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5678,7 +6136,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf"
-			(at 269.24 95.25 0)
+			(at 279.4 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5689,7 +6147,7 @@
 			)
 		)
 		(property "Description" "Distortion final AC-coupled output"
-			(at 269.24 95.25 0)
+			(at 279.4 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5719,7 +6177,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 269.24 116.84 0)
+		(at 274.32 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5730,7 +6188,7 @@
 		(fields_autoplaced yes)
 		(uuid "de938847-9e6f-4e9d-9fad-2b04393def6c")
 		(property "Reference" "R14"
-			(at 275.59 115.57 0)
+			(at 280.67 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5740,7 +6198,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 275.59 118.11 0)
+			(at 280.67 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5750,7 +6208,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 269.24 118.618 90)
+			(at 274.32 119.888 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5761,7 +6219,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1003T5E_C25803.pdf"
-			(at 269.24 116.84 0)
+			(at 274.32 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5772,7 +6230,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 269.24 116.84 0)
+			(at 274.32 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5783,7 +6241,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 269.24 116.84 0)
+			(at 274.32 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5794,7 +6252,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 269.24 116.84 0)
+			(at 274.32 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5837,7 +6295,7 @@
 		(dnp no)
 		(uuid "e29e08ea-a121-4e81-8e3b-7a8890e7f6a1")
 		(property "Reference" "R41"
-			(at 250.19 102.235 0)
+			(at 250.19 102.235 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5847,7 +6305,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 250.19 108.585 0)
+			(at 250.19 108.585 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6100,7 +6558,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 276.86 129.54 180)
+		(at 279.4 132.08 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -6110,7 +6568,7 @@
 		(dnp no)
 		(uuid "e5156695-b775-4104-99a3-f6a9fa1ec683")
 		(property "Reference" "TP12"
-			(at 276.86 134.366 0)
+			(at 279.4 136.906 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6120,7 +6578,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 276.86 132.588 0)
+			(at 279.4 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6130,7 +6588,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 276.86 129.54 0)
+			(at 279.4 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6141,7 +6599,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2201121200_Keystone-5015_C2906768.pdf"
-			(at 276.86 129.54 0)
+			(at 279.4 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6152,7 +6610,7 @@
 			)
 		)
 		(property "Description" "Scope ground reference (Distortion)"
-			(at 276.86 129.54 0)
+			(at 279.4 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

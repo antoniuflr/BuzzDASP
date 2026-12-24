@@ -2945,7 +2945,7 @@
 		)
 		(uuid "fb547030-171d-43f3-a9bc-6992abca25b2")
 	)
-	(label "OLED_CS"
+	(label "OLED_RES"
 		(at 214.63 124.46 0)
 		(effects
 			(font
@@ -2965,7 +2965,7 @@
 		)
 		(uuid "437a43a7-1c3d-456b-9535-cf613dd46174")
 	)
-	(label "OLED_RES"
+	(label "OLED_SCK"
 		(at 214.63 119.38 0)
 		(effects
 			(font
@@ -2975,7 +2975,7 @@
 		)
 		(uuid "8a89d6cd-be95-44f0-8595-384cc1ee8bb1")
 	)
-	(label "OLED_MOSI"
+	(label "OLED_DC"
 		(at 214.63 116.84 0)
 		(effects
 			(font
@@ -2985,7 +2985,7 @@
 		)
 		(uuid "93b89252-efaa-4ff9-83fb-ec212e297a38")
 	)
-	(label "OLED_SCK"
+	(label "OLED_MOSI"
 		(at 214.63 114.3 0)
 		(effects
 			(font
@@ -3015,7 +3015,7 @@
 		)
 		(uuid "9e335712-08aa-4c4d-847c-f8ae6987c264")
 	)
-	(label "OLED_DC"
+	(label "OLED_CS"
 		(at 214.63 121.92 0)
 		(effects
 			(font
