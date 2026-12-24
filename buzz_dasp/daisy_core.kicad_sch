@@ -2125,9 +2125,9 @@
 		)
 		(uuid "70f34252-e5c8-4cc7-9284-a7cfb8141ee4")
 	)
-	(text "I2C1 BUS PULL-UPS\n(to 1x MCP23017 (0x20))"
+	(text "I2C1 BUS PULL-UPS"
 		(exclude_from_sim no)
-		(at 34.29 152.4 0)
+		(at 33.528 155.448 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3718,9 +3718,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "0a4c40a7-25d4-43ff-9654-67eea66104db")
 		(property "Reference" "TP27"
@@ -3743,7 +3743,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 123.19 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3767,17 +3767,6 @@
 		)
 		(property "Description" ""
 			(at 123.19 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
-			(at 123.19 60.96 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4344,9 +4333,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "7e6b12bb-a1cb-4f06-a0fc-9270bf2a7622")
 		(property "Reference" "TP24"
@@ -4369,7 +4358,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 85.09 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4393,17 +4382,6 @@
 		)
 		(property "Description" ""
 			(at 85.09 25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
-			(at 85.09 25.4 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4683,7 +4661,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 222.25 91.44 0)
 		(unit 1)
 		(body_style 1)
@@ -4715,7 +4693,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.4"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 222.25 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4726,7 +4704,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_ROQANG-RVT1H100M0505_C72487.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
 			(at 222.25 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4737,8 +4715,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 222.25 91.44 0)
+		(property "Description" "10uF 50V X5R 1206 MLCC (JLCPCB Basic C13585)"
+			(at 249.682 86.868 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4747,7 +4726,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72487"
+		(property "LCSC" "C13585"
 			(at 222.25 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4855,9 +4834,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d54d1f04-d5b3-4251-af0b-16ce593f28ab")
 		(property "Reference" "TP25"
@@ -4880,7 +4859,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 86.36 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4904,17 +4883,6 @@
 		)
 		(property "Description" ""
 			(at 86.36 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
-			(at 86.36 58.42 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5201,7 +5169,7 @@
 		(exclude_from_sim yes)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fe20a195-208b-42c5-81a0-aa4881353ef8")
 		(property "Reference" "J4"
@@ -5305,9 +5273,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fe7d0733-c889-4898-b7ae-30cf8fcdc1ec")
 		(property "Reference" "TP26"
@@ -5330,7 +5298,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 138.43 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5354,17 +5322,6 @@
 		)
 		(property "Description" ""
 			(at 138.43 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
-			(at 138.43 78.74 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

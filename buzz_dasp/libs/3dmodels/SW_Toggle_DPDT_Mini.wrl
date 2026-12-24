@@ -1,0 +1,49 @@
+#VRML V2.0 utf8
+# Miniature DPDT ON-OFF-ON Toggle Switch (4.7x4.7mm, 12.8x11.5mm)
+Transform {
+  translation 0.00000 0.00000 1.73228
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.080 0.220 0.550 specularColor 0.4 0.4 0.4 shininess 0.35 } } geometry Box { size 4.52756 5.03937 3.46457 } } ]
+}
+Transform {
+  translation 0.00000 0.00000 3.66142
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.760 0.780 0.800 specularColor 0.4 0.4 0.4 shininess 0.70 } } geometry Box { size 4.60630 5.11811 0.39370 } } ]
+}
+Transform {
+  translation 0.00000 0.00000 5.53150
+  rotation 1 0 0 1.5707963
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.780 0.800 0.820 specularColor 0.7 0.7 0.7 shininess 0.75 } } geometry Cylinder { radius 1.18110 height 3.34646 } } ]
+}
+Transform {
+  translation 0.00000 0.00000 5.70866
+  rotation 1 0 0 1.5707963
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.800 0.820 0.840 specularColor 0.7 0.7 0.7 shininess 0.75 } } geometry Cylinder { radius 1.69291 height 0.78740 } } ]
+}
+Transform {
+  translation 0.00000 0.00000 9.27165
+  rotation 1 0 0 1.5707963
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.840 0.860 0.880 specularColor 0.7 0.7 0.7 shininess 0.85 } } geometry Cylinder { radius 0.53150 height 4.13386 } } ]
+}
+Transform {
+  translation -0.92520 1.85039 -0.74803
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.820 0.820 0.840 specularColor 0.4 0.4 0.4 shininess 0.60 } } geometry Box { size 0.43307 0.19685 1.49606 } } ]
+}
+Transform {
+  translation -0.92520 -0.00000 -0.74803
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.820 0.820 0.840 specularColor 0.4 0.4 0.4 shininess 0.60 } } geometry Box { size 0.43307 0.19685 1.49606 } } ]
+}
+Transform {
+  translation -0.92520 -1.85039 -0.74803
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.820 0.820 0.840 specularColor 0.4 0.4 0.4 shininess 0.60 } } geometry Box { size 0.43307 0.19685 1.49606 } } ]
+}
+Transform {
+  translation 0.92520 1.85039 -0.74803
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.820 0.820 0.840 specularColor 0.4 0.4 0.4 shininess 0.60 } } geometry Box { size 0.43307 0.19685 1.49606 } } ]
+}
+Transform {
+  translation 0.92520 -0.00000 -0.74803
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.820 0.820 0.840 specularColor 0.4 0.4 0.4 shininess 0.60 } } geometry Box { size 0.43307 0.19685 1.49606 } } ]
+}
+Transform {
+  translation 0.92520 -1.85039 -0.74803
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.820 0.820 0.840 specularColor 0.4 0.4 0.4 shininess 0.60 } } geometry Box { size 0.43307 0.19685 1.49606 } } ]
+}

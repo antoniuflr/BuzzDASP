@@ -1832,6 +1832,12 @@
 		(color 0 0 0 0)
 		(uuid "ea0345b4-404e-4c41-8ca5-c1d31cc15a1d")
 	)
+	(junction
+		(at 29.21 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec5ce5be-e2a1-4563-8925-87886a7e1223")
+	)
 	(wire
 		(pts
 			(xy 207.01 114.3) (xy 224.79 114.3)
@@ -1994,6 +2000,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 104.14) (xy 29.21 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "676f790a-1189-402c-a4a4-c3dd47432e12")
+	)
+	(wire
+		(pts
 			(xy 215.9 36.83) (xy 215.9 45.72)
 		)
 		(stroke
@@ -2131,6 +2147,16 @@
 			(type default)
 		)
 		(uuid "9b150f67-e470-468a-a9a1-1d28529f25ed")
+	)
+	(wire
+		(pts
+			(xy 29.21 116.84) (xy 29.21 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d7fadad-aa45-4a7f-8a5f-5d5391f86625")
 	)
 	(wire
 		(pts
@@ -3144,6 +3170,113 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 29.21 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3be75b38-82a9-48e9-8347-e0cb57e27388")
+		(property "Reference" "R96"
+			(at 32.258 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Value" "2.2M"
+			(at 32.258 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 29.21 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C137747"
+			(at 29.21 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2.2M 1% 0603 Anti-pop input pull-down (preserves higher guitar input Z)"
+			(at 29.21 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22938"
+			(at 29.21 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2204T5E"
+			(at 29.21 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b15e4cb-b69e-4c56-bf50-821b8968cf1c")
+		)
+		(pin "2"
+			(uuid "0dbd3108-c878-4875-8070-807776309147")
+		)
+		(instances
+			(project "fuzz_circuit"
+				(path "/63da5b30-8c7b-4c38-a439-d2f40f3e5e47"
+					(reference "R96")
+					(unit 1)
+				)
+			)
+			(project "buzz_dasp"
+				(path "/fbb9af17-da2b-4c2f-8792-21af741eea91"
+					(reference "R96")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 171.45 99.06 90)
 		(unit 1)
 		(body_style 1)
@@ -3253,12 +3386,13 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 138.43 118.11 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "44feed0d-cb75-499a-ac39-56a522dbc3f7")
 		(property "Reference" "RV5"
@@ -3271,7 +3405,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "2k"
 			(at 132.588 119.634 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3336,7 +3470,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=r1 2=wiper 3=r0"
+		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
 			(at 138.43 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3347,7 +3481,7 @@
 				)
 			)
 		)
-		(property "Sim.Params" "r=2.2k pos=0.5"
+		(property "Sim.Params" "r=2k pos=0.5"
 			(at 138.43 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3369,16 +3503,22 @@
 				)
 			)
 		)
+		(property "MPN" "RD901F-40-15F-B2K"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "bb53728d-cebb-4af5-9271-dd9fe9c546c7")
 		)
 		(pin "2"
 			(uuid "8520aa58-4cf9-46ad-abd7-989b5cc2930d")
-		)
-		(property "MPN" "RD901F-40-15F-B2K"
-			(at 0 0 0)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "ad317fe0-56fd-41de-b79f-3df9a0a52261")
@@ -3404,9 +3544,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "49ea8844-2ffc-4fa3-9b62-22291129c0f4")
 		(property "Reference" "TP15"
@@ -3429,7 +3569,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 270.51 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3452,28 +3592,6 @@
 			)
 		)
 		(property "Description" "Scope ground reference (Fuzz)"
-			(at 270.51 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5015"
-			(at 270.51 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
 			(at 270.51 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3508,9 +3626,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "572e3f91-71e4-4e55-ac67-825de043cb24")
 		(property "Reference" "TP13"
@@ -3533,7 +3651,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 144.78 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3556,28 +3674,6 @@
 			)
 		)
 		(property "Description" "Fuzz Q1 collector output (DC bias ~5.6V + raw fuzz)"
-			(at 144.78 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5015"
-			(at 144.78 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
 			(at 144.78 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3906,9 +4002,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "7fac2f57-6786-4462-886c-50a1023bab56")
 		(property "Reference" "TP14"
@@ -3931,7 +4027,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 262.89 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3954,28 +4050,6 @@
 			)
 		)
 		(property "Description" "Fuzz final AC-coupled output"
-			(at 262.89 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5015"
-			(at 262.89 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
 			(at 262.89 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4610,6 +4684,89 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 29.21 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dda61011-6e72-45a7-ad45-71bc8ba93741")
+		(property "Reference" "#PWR142"
+			(at 29.21 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 29.21 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 29.21 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5877317e-b39a-4afd-90bf-8e972d718f5f")
+		)
+		(instances
+			(project "fuzz_circuit"
+				(path "/63da5b30-8c7b-4c38-a439-d2f40f3e5e47"
+					(reference "#PWR142")
+					(unit 1)
+				)
+			)
+			(project "buzz_dasp"
+				(path "/fbb9af17-da2b-4c2f-8792-21af741eea91"
+					(reference "#PWR142")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Amplifier_Operational:OPA1678")
 		(at 217.17 106.68 0)
 		(unit 2)
@@ -5039,7 +5196,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 248.92 106.68 90)
 		(unit 1)
 		(body_style 1)
@@ -5069,7 +5226,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.4"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 249.8852 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5080,7 +5237,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_ROQANG-RVT1H100M0505_C72487.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C13585"
 			(at 248.92 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5091,7 +5248,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "10uF 50V X5R 1206 MLCC (JLCPCB Basic C13585)"
 			(at 248.92 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5102,7 +5259,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1H100M0505"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 248.92 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5113,7 +5270,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72487"
+		(property "LCSC" "C13585"
 			(at 248.92 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5256,12 +5413,13 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 189.23 110.49 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "f3fc63cc-0a9f-4559-90af-f052f5abf815")
 		(property "Reference" "RV6"
@@ -5339,7 +5497,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=r1 2=wiper 3=r0"
+		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
 			(at 189.23 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5372,16 +5530,22 @@
 				)
 			)
 		)
+		(property "MPN" "RD901F-40-15F-A100K"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "dab1f335-1639-4f7f-b4f5-89a119820d5a")
 		)
 		(pin "2"
 			(uuid "e94ea4dd-f69c-4e70-9ed5-dab8f16e6c02")
-		)
-		(property "MPN" "RD901F-40-15F-A100K"
-			(at 0 0 0)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "64096201-da26-4c6d-a81a-97582fc5acd8")
@@ -5510,7 +5674,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 148.59 125.73 0)
 		(unit 1)
 		(body_style 1)
@@ -5542,7 +5706,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.4"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 149.5552 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5553,7 +5717,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V220M0505_C72504.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C12891"
 			(at 148.59 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5564,7 +5728,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "22uF 25V 10% X5R 1206 MLCC (Samsung CL31A226KAHNNNE, JLCPCB Basic)"
 			(at 148.59 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5575,7 +5739,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1V220M0505"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 148.59 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5586,7 +5750,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72504"
+		(property "LCSC" "C12891"
 			(at 148.59 125.73 0)
 			(hide yes)
 			(show_name no)

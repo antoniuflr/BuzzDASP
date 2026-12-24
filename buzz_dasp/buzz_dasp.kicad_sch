@@ -2287,6 +2287,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 92.71) (xy 38.1 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "945928b8-a89a-4664-9386-a2b0297feb5c")
+	)
+	(wire
+		(pts
 			(xy 254 87.63) (xy 267.97 87.63)
 		)
 		(stroke
@@ -2344,6 +2354,16 @@
 			(type default)
 		)
 		(uuid "ac8e8951-8292-4a4a-9fec-1145bd63e993")
+	)
+	(wire
+		(pts
+			(xy 38.1 80.01) (xy 38.1 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae986048-4729-400f-af54-bf1d93d48537")
 	)
 	(wire
 		(pts
@@ -2575,16 +2595,6 @@
 		)
 		(uuid "ff88c4e0-13d1-4bf4-9a63-e00a64a7547f")
 	)
-	(label "GTR_IN"
-		(at 30.48 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "564d8a0e-eb83-471f-bd45-082a031ecc65")
-	)
 	(global_label "VREF"
 		(shape input)
 		(at 35.56 167.64 180)
@@ -2770,7 +2780,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 115.57 118.11 0)
+			(at 115.57 117.348 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3001,9 +3011,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "21719988-0c5b-4a3c-a8ac-c0184712f476")
 		(property "Reference" "TP8"
@@ -3026,7 +3036,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 260.35 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3059,28 +3069,6 @@
 				)
 			)
 		)
-		(property "MPN" "5015"
-			(at 260.35 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
-			(at 260.35 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "8f5b2e5b-6e59-4812-8240-356a440c1a2c")
 		)
@@ -3099,9 +3087,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "379ea9c9-d8ef-4449-8d7a-e974e8fa9636")
 		(property "Reference" "TP7"
@@ -3124,7 +3112,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 260.35 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3157,28 +3145,6 @@
 				)
 			)
 		)
-		(property "MPN" "5015"
-			(at 260.35 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
-			(at 260.35 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "6ce56dbc-7209-487d-9da2-3e9d307a9717")
 		)
@@ -3197,9 +3163,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "37cb3dff-64a2-4f57-8ad4-427995c20dfb")
 		(property "Reference" "TP5"
@@ -3222,7 +3188,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 38.1 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3245,28 +3211,6 @@
 			)
 		)
 		(property "Description" "Guitar/generator input reference"
-			(at 38.1 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5015"
-			(at 38.1 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
 			(at 38.1 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3373,9 +3317,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "3af6ee68-158c-4f5c-b68c-16b96fb33645")
 		(property "Reference" "TP6"
@@ -3398,7 +3342,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 134.62 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3421,28 +3365,6 @@
 			)
 		)
 		(property "Description" "Overdrive U1B output (asymmetric soft-clipping)"
-			(at 134.62 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5015"
-			(at 134.62 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
 			(at 134.62 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3575,7 +3497,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "49ce7baa-76fd-4f50-90cc-96aefd3fdf2f")
@@ -3676,16 +3598,22 @@
 				)
 			)
 		)
+		(property "MPN" "RD901F-40-15F-A250K"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "b9c893d5-bad9-4d8f-8bdf-2cf43378203c")
 		)
 		(pin "2"
 			(uuid "c69c8f19-9ac4-44cf-abc0-589cd6cf541e")
-		)
-		(property "MPN" "RD901F-40-15F-A250K"
-			(at 0 0 0)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "06f0a9cc-9ddf-4f70-a778-21879628f787")
@@ -3995,7 +3923,7 @@
 		(dnp no)
 		(uuid "6615ee40-5f81-4a09-8860-562df33ec44d")
 		(property "Reference" "D2"
-			(at 121.92 111.506 0)
+			(at 121.92 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4005,7 +3933,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 121.92 110.49 0)
+			(at 121.92 109.982 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4782,7 +4710,6 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a3ba9620-31cb-4688-af2e-6ba798a8ec21")
 		(property "Reference" "V2"
 			(at 33.02 82.4201 0)
@@ -4851,7 +4778,7 @@
 			)
 		)
 		(property "Sim.Params" "dc=0 ampl=100m f=1k ac=1"
-			(at 33.02 87.5001 0)
+			(at 13.208 101.346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4921,7 +4848,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 110.49 110.49 0)
+			(at 110.49 109.982 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6004,7 +5931,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 240.03 87.63 90)
 		(unit 1)
 		(body_style 1)
@@ -6025,7 +5952,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "4.7uF"
 			(at 239.141 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6035,7 +5962,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_4x5.4"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 239.0648 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6046,7 +5973,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1C2R2M0405_C72492.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C126591"
 			(at 240.03 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -6057,7 +5984,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "4.7uF 50V 10% X7R 1206 MLCC (JLCPCB Basic)"
 			(at 240.03 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -6068,7 +5995,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1C2R2M0405"
+		(property "MPN" "1206B475K500NT"
 			(at 240.03 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -6079,7 +6006,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72492"
+		(property "LCSC" "C29823"
 			(at 240.03 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -6262,6 +6189,184 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 38.1 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e2dba8c4-0728-4bc9-be83-2bbb7c3a469c")
+		(property "Reference" "#PWR140"
+			(at 38.1 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 98.806 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 38.1 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca1882e7-e4e3-4e1b-8333-023140124110")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/b43d30c6-6b59-4901-be46-ce3112f0bf3b"
+					(reference "#PWR140")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 38.1 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f4c7297c-6720-4ce8-b769-fd9124a5356e")
+		(property "Reference" "R94"
+			(at 41.656 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Value" "2.2M"
+			(at 41.656 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 38.1 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C137747"
+			(at 38.1 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2.2M 1% 0603 Anti-pop input pull-down (preserves higher guitar input Z)"
+			(at 38.1 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22938"
+			(at 38.1 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF2204T5E"
+			(at 38.1 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "669d180a-4986-4f9a-acb3-ab83b45b8bdb")
+		)
+		(pin "2"
+			(uuid "e0d8b8ac-9c2d-426c-89e9-f33e46292dfd")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/b43d30c6-6b59-4901-be46-ce3112f0bf3b"
+					(reference "R94")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 254 99.06 0)
 		(unit 1)
@@ -6366,12 +6471,13 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 175.26 90.17 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc36528e-0431-4806-be97-79d114d0fd0c")
@@ -6450,7 +6556,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=r1 2=wiper 3=r0"
+		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
 			(at 175.26 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6483,16 +6589,22 @@
 				)
 			)
 		)
+		(property "MPN" "RD901F-40-15F-A100K"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "de55e6a3-3148-478e-ba31-f5519e0d9501")
 		)
 		(pin "2"
 			(uuid "e6d44e32-7b97-4f28-8234-3c3662e74861")
-		)
-		(property "MPN" "RD901F-40-15F-A100K"
-			(at 0 0 0)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
 		)
 		(pin "1"
 			(uuid "f8a219c0-0757-402e-8327-25c54e38aa11")

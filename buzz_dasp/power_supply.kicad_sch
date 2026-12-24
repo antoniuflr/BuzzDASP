@@ -3425,9 +3425,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "01146d5b-aff8-4f93-800a-7fc601c57f00")
 		(property "Reference" "TP2"
@@ -3450,7 +3450,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 172.72 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -3473,28 +3473,6 @@
 			)
 		)
 		(property "Description" "Filtered pure analog +9V rail (~8.48V)"
-			(at 172.72 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5015"
-			(at 172.72 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
 			(at 172.72 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -3538,7 +3516,7 @@
 				)
 			)
 		)
-		(property "Value" "3.3"
+		(property "Value" "4.7"
 			(at 135.89 46.355 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3548,7 +3526,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 135.89 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -3570,7 +3548,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3R 1/4W 1206 Branch 1 RC stage 1 (+9V analog)"
+		(property "Description" "4.7R 1% 125mW 0805 analog RC filter resistor (JLCPCB Basic)"
 			(at 135.89 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -3581,7 +3559,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206W4F330KT5E"
+		(property "MPN" "0805W8F470KT5E"
 			(at 135.89 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -3592,7 +3570,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17945"
+		(property "LCSC" "C17675"
 			(at 135.89 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -3700,9 +3678,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "07f74a75-9acb-4244-9f0c-cae6df4b8e29")
 		(property "Reference" "TP4"
@@ -3725,7 +3703,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 106.68 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3748,28 +3726,6 @@
 			)
 		)
 		(property "Description" "Scope ground reference (Power Supply)"
-			(at 106.68 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5015"
-			(at 106.68 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
 			(at 106.68 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3825,7 +3781,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 166.37 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3836,7 +3792,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V101M0607_C72478.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C4747964"
 			(at 166.37 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3847,7 +3803,7 @@
 				)
 			)
 		)
-		(property "Description" "100uF 35V Branch 1 RC stage 2 (+9V analog)"
+		(property "Description" "100uF 25V Branch 1 RC stage 2 (+9V analog)"
 			(at 166.37 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3858,7 +3814,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1V101M0607"
+		(property "MPN" "RST100UF25V004"
 			(at 166.37 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3869,7 +3825,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72478"
+		(property "LCSC" "C4747964"
 			(at 166.37 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3916,7 +3872,7 @@
 				)
 			)
 		)
-		(property "Value" "3.3"
+		(property "Value" "1"
 			(at 135.89 104.775 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3937,7 +3893,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010145_UNI-ROYAL-Uniroyal-Elec-1206W4F330KT5E_C17945.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010145_UNI-ROYAL-Uniroyal-Elec-25121WF100KT4E_C11254.pdf"
 			(at 135.89 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3948,7 +3904,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3R 1/4W 1206 Branch 2 RC stage 1 (VIN_DAISY)"
+		(property "Description" "1R 1% 250mW 1206 VIN_DAISY RC filter resistor (JLCPCB Basic)"
 			(at 135.89 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3959,7 +3915,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206W4F330KT5E"
+		(property "MPN" "1206W4F100KT5E"
 			(at 135.89 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3970,7 +3926,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17945"
+		(property "LCSC" "C17928"
 			(at 135.89 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4284,9 +4240,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "1ab8f2fd-d1d8-4f62-998c-2c48126e6c9a")
 		(property "Reference" "TP3"
@@ -4309,7 +4265,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 236.22 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4332,28 +4288,6 @@
 			)
 		)
 		(property "Description" "Buffered virtual ground VREF (~4.24V)"
-			(at 236.22 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5015"
-			(at 236.22 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
 			(at 236.22 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4893,9 +4827,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "467d619c-7a7b-4859-bfc8-1b71da6841fd")
 		(property "Reference" "TP1"
@@ -4918,7 +4852,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 73.66 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4941,28 +4875,6 @@
 			)
 		)
 		(property "Description" "Switched 9V DC input before FB1/D8"
-			(at 73.66 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5015"
-			(at 73.66 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
 			(at 73.66 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5018,7 +4930,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 146.05 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5029,7 +4941,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V101M0607_C72478.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C4747964"
 			(at 146.05 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5040,7 +4952,7 @@
 				)
 			)
 		)
-		(property "Description" "100uF 35V Branch 2 RC stage 1 (VIN_DAISY)"
+		(property "Description" "100uF 25V Branch 2 RC stage 1 (VIN_DAISY)"
 			(at 146.05 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5051,7 +4963,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1V101M0607"
+		(property "MPN" "RST100UF25V004"
 			(at 146.05 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5062,7 +4974,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72478"
+		(property "LCSC" "C4747964"
 			(at 146.05 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -5121,7 +5033,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 106.68 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5132,7 +5044,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V101M0607_C72478.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C4747964"
 			(at 106.68 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5143,7 +5055,7 @@
 				)
 			)
 		)
-		(property "Description" "100uF 35V central star bus bulk reservoir (+9V_BUS)"
+		(property "Description" "100uF 25V central star bus bulk reservoir (+9V_BUS)"
 			(at 106.68 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5154,7 +5066,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1V101M0607"
+		(property "MPN" "RST100UF25V004"
 			(at 106.68 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5165,7 +5077,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72478"
+		(property "LCSC" "C4747964"
 			(at 106.68 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5197,9 +5109,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "6d861bb5-664a-410c-ab7f-50f840c7478b")
 		(property "Reference" "TP23"
@@ -5222,7 +5134,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 95.25 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -5245,28 +5157,6 @@
 			)
 		)
 		(property "Description" "Regulated 5.0V rail for relays & panel LEDs"
-			(at 95.25 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5015"
-			(at 95.25 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
 			(at 95.25 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -5322,7 +5212,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 200.66 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5333,7 +5223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V101M0607_C72478.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C4747964"
 			(at 200.66 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5344,7 +5234,7 @@
 				)
 			)
 		)
-		(property "Description" "100uF 35V VREF divider low-pass filter"
+		(property "Description" "100uF 25V VREF divider low-pass filter"
 			(at 200.66 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5355,7 +5245,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1V101M0607"
+		(property "MPN" "RST100UF25V004"
 			(at 200.66 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5366,7 +5256,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72478"
+		(property "LCSC" "C4747964"
 			(at 200.66 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5425,7 +5315,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 146.05 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5436,7 +5326,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V101M0607_C72478.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C4747964"
 			(at 146.05 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5447,7 +5337,7 @@
 				)
 			)
 		)
-		(property "Description" "100uF 35V Branch 1 RC stage 1 (+9V analog)"
+		(property "Description" "100uF 25V Branch 1 RC stage 1 (+9V analog)"
 			(at 146.05 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5458,7 +5348,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1V101M0607"
+		(property "MPN" "RST100UF25V004"
 			(at 146.05 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5469,7 +5359,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72478"
+		(property "LCSC" "C4747964"
 			(at 146.05 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5630,7 +5520,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Device:FerriteBead")
 		(at 156.21 101.6 90)
 		(unit 1)
 		(body_style 1)
@@ -5640,7 +5530,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "829cf15a-e26f-41c8-a846-959107b99a6a")
-		(property "Reference" "R45"
+		(property "Reference" "FB2"
 			(at 156.21 98.425 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5650,7 +5540,7 @@
 				)
 			)
 		)
-		(property "Value" "3.3"
+		(property "Value" "BLM18PG121"
 			(at 156.21 104.775 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5660,7 +5550,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 156.21 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5671,7 +5561,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010145_UNI-ROYAL-Uniroyal-Elec-1206W4F330KT5E_C17945.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Murata-Electronics-BLM18PG121SN1D_C14709.pdf"
 			(at 156.21 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5682,7 +5572,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3R 1/4W 1206 Branch 2 RC stage 2 (VIN_DAISY)"
+		(property "Description" "Ferrite Bead 120 Ohm @ 100MHz 2A 0.05R DCR 0603 Branch 2 HF isolation (JLCPCB Basic C14709)"
 			(at 156.21 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5693,7 +5583,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206W4F330KT5E"
+		(property "MPN" "BLM18PG121SN1D"
 			(at 156.21 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5704,7 +5594,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17945"
+		(property "LCSC" "C14709"
 			(at 156.21 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5724,7 +5614,7 @@
 		(instances
 			(project "buzz_dasp"
 				(path "/f9589638-fd0f-418d-a9c6-cdb18ab87fab"
-					(reference "R45")
+					(reference "FB2")
 					(unit 1)
 				)
 			)
@@ -5930,7 +5820,7 @@
 				)
 			)
 		)
-		(property "Value" "3.3"
+		(property "Value" "4.7"
 			(at 156.21 46.355 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5940,7 +5830,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 156.21 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5962,7 +5852,7 @@
 				)
 			)
 		)
-		(property "Description" "3.3R 1/4W 1206 Branch 1 RC stage 2 (+9V analog)"
+		(property "Description" "4.7R 1% 125mW 0805 analog RC filter resistor (JLCPCB Basic)"
 			(at 156.21 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5973,7 +5863,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206W4F330KT5E"
+		(property "MPN" "0805W8F470KT5E"
 			(at 156.21 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5984,7 +5874,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17945"
+		(property "LCSC" "C17675"
 			(at 156.21 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6032,7 +5922,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "10uF"
 			(at 77.47 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6043,7 +5933,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.4"
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
 			(at 74.93 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -6054,7 +5944,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V220M0505_C72504.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C7171"
 			(at 74.93 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -6065,7 +5955,7 @@
 				)
 			)
 		)
-		(property "Description" "22uF 35V SMD electrolytic (+5V_CTRL ESR stability)"
+		(property "Description" "10uF 16V 10% Solid Tantalum Case-A (2x parallel C56||C91 = 20uF for AMS1117-5.0, JLCPCB Basic)"
 			(at 74.93 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -6076,7 +5966,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1V220M0505"
+		(property "MPN" "TAJA106K016RNJ"
 			(at 74.93 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -6087,7 +5977,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72504"
+		(property "LCSC" "C7171"
 			(at 74.93 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -6195,9 +6085,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b05e8cd2-0d2a-4785-9f9b-29cb774d5902")
 		(property "Reference" "TP22"
@@ -6220,7 +6110,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6243,28 +6133,6 @@
 			)
 		)
 		(property "Description" "Filtered Daisy Seed 3 VIN (~7.4V)"
-			(at 182.88 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "5015"
-			(at 182.88 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2906768"
 			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6850,7 +6718,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
 			(at 166.37 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -6861,7 +6729,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_ROQANG-RVT1V101M0607_C72478.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C4747964"
 			(at 166.37 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -6872,7 +6740,7 @@
 				)
 			)
 		)
-		(property "Description" "100uF 35V Branch 2 RC stage 2 (VIN_DAISY)"
+		(property "Description" "100uF 25V Branch 2 RC stage 2 (VIN_DAISY)"
 			(at 166.37 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -6883,7 +6751,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1V101M0607"
+		(property "MPN" "RST100UF25V004"
 			(at 166.37 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -6894,7 +6762,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72478"
+		(property "LCSC" "C4747964"
 			(at 166.37 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7091,7 +6959,7 @@
 		(exclude_from_sim yes)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "dbde285b-941d-4f33-9f91-eff4c4934818")
 		(property "Reference" "J2"
@@ -7272,7 +7140,7 @@
 		(dnp no)
 		(uuid "fba83503-587f-4432-8bb8-2d184c2c1d76")
 		(property "Reference" "U6"
-			(at 53.34 148.59 0)
+			(at 53.34 147.066 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7282,7 +7150,7 @@
 			)
 		)
 		(property "Value" "AMS1117-5.0"
-			(at 53.34 150.622 0)
+			(at 53.34 149.098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7372,7 +7240,7 @@
 		(exclude_from_sim yes)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fd34ab33-d935-413d-8bf1-8fc68b164783")
 		(property "Reference" "J1"
@@ -7395,7 +7263,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal"
+		(property "Footprint" "buzz_dasp:BarrelJack_SameSky_PJ-102A_Horizontal"
 			(at 33.02 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -7467,6 +7335,141 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 104.14 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e14bec4b-06b1-4a21-8c35-a097087cfae6")
+		(property "Reference" "C91"
+			(at 106.68 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 106.68 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C7171"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10uF 16V 10% Solid Tantalum Case-A (2x parallel C56||C91 = 20uF for AMS1117-5.0, JLCPCB Basic)"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TAJA106K016RNJ"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7171"
+			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "beccc61b-8f66-489c-9725-f2d13c7ebf1b")
+		)
+		(pin "2"
+			(uuid "c2ba2387-933b-480d-81ea-dff7c0ddd076")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/f9589638-fd0f-418d-a9c6-cdb18ab87fab"
+					(reference "C91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 104.14 154.94) (xy 104.14 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "466ef922-a1de-40d8-b04a-d0a4ea9e5e57")
+	)
+	(wire
+		(pts
+			(xy 104.14 168.91) (xy 104.14 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f167400f-d35c-42d5-875d-b980fcfb2d27")
+	)
+	(junction
+		(at 104.14 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a49c5097-7801-462d-a426-a7f7b385aba8")
+	)
+	(junction
+		(at 104.14 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0670d270-eccf-428c-b230-d31aaa133d2c")
 	)
 	(sheet_instances
 		(path "/"
