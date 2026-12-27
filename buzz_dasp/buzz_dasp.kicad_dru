@@ -1,0 +1,13 @@
+(version 1)
+
+(rule "Intermediari alimentare si relee"
+  (condition "A.NetName == 'Net-(J1-SLV)' || A.NetName == 'Net-(J2-Pin_1)' || A.NetName == 'Net-(D8-A)' || A.NetName == 'Net-(C52-Pad1)' || A.NetName == 'Net-(C53-Pad1)' || A.NetName == '/relay_bypass/K1_COIL' || A.NetName == '/relay_bypass/K2_COIL' || A.NetName == '/relay_bypass/K3_COIL' || A.NetName == '/relay_bypass/K4_COIL'")
+  (constraint track_width (min 0.50mm) (opt 0.50mm))
+  (constraint clearance (min 0.25mm))
+)
+
+(rule "Legaturi audio intre etaje si mufe"
+  (condition "A.NetName == 'Net-(J5-PadT)' || A.NetName == 'Net-(K1-Pad21)' || A.NetName == 'Net-(K2-Pad21)' || A.NetName == 'Net-(K3-Pad21)' || A.NetName == 'Net-(C90-Pad1)' || A.NetName == 'Net-(C85-Pad1)' || A.NetName == 'Net-(C62-Pad2)' || A.NetName == 'Net-(J6-PadT)'")
+  (constraint track_width (min 0.30mm) (opt 0.30mm))
+  (constraint clearance (min 0.25mm))
+)

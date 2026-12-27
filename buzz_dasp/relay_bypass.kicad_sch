@@ -6234,7 +6234,7 @@
 		(dnp no)
 		(uuid "3b4ca93e-991b-479b-9f0d-010c1b34f3da")
 		(property "Reference" "R92"
-			(at 297.18 85.725 0)
+			(at 297.18 85.725 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6244,7 +6244,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 297.18 92.075 0)
+			(at 297.18 92.075 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6929,7 +6929,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 302.26 200.66 0)
+			(at 302.26 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7743,7 +7743,7 @@
 		(dnp no)
 		(uuid "97fd5cbb-54b1-40c5-887c-f4fd7a737a62")
 		(property "Reference" "R100"
-			(at 267.97 83.185 0)
+			(at 267.97 83.185 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7753,7 +7753,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 267.97 89.535 0)
+			(at 267.97 89.535 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7844,7 +7844,7 @@
 		(dnp no)
 		(uuid "98d87b90-e7ee-4109-b0dd-e3939c67498f")
 		(property "Reference" "R39"
-			(at 246.38 83.185 0)
+			(at 246.38 83.185 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7854,7 +7854,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 246.38 89.535 0)
+			(at 246.38 89.535 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -2057,7 +2057,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 114.3) (xy 118.11 114.3)
+			(xy 115.57 114.3) (xy 118.11 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2127,7 +2127,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 114.3) (xy 104.14 114.3)
+			(xy 107.95 114.3) (xy 104.14 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3521,7 +3521,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
+		(property "Footprint" "buzz_dasp:Potentiometer_Alpha_RD901F_Single_Vertical_PlatedAnchors"
 			(at 120.65 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4828,7 +4828,8 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 110.49 114.3 180)
+		(at 111.76 114.3 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4838,7 +4839,7 @@
 		(dnp no)
 		(uuid "a4fb460a-1baf-4b28-98f0-76aed4c30515")
 		(property "Reference" "D1"
-			(at 110.49 111.76 0)
+			(at 111.506 109.982 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4848,7 +4849,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 110.49 109.982 0)
+			(at 111.506 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4858,7 +4859,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 110.49 114.3 0)
+			(at 111.76 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4869,7 +4870,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1811061725_ST-Semtech-1N4148W_C81598.pdf"
-			(at 110.49 114.3 0)
+			(at 111.76 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4880,7 +4881,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 110.49 114.3 0)
+			(at 111.76 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4891,7 +4892,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 110.49 114.3 0)
+			(at 111.76 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4902,7 +4903,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 110.49 114.3 0)
+			(at 111.76 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4913,7 +4914,7 @@
 			)
 		)
 		(property "MPN" "1N4148W"
-			(at 110.49 114.3 180)
+			(at 111.76 114.3 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4924,7 +4925,7 @@
 			)
 		)
 		(property "LCSC" "C81598"
-			(at 110.49 114.3 180)
+			(at 111.76 114.3 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4935,7 +4936,7 @@
 			)
 		)
 		(property "Sim.Library" "${KIPRJMOD}/models/1n4148w.lib"
-			(at 110.49 114.3 180)
+			(at 111.76 114.3 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4946,7 +4947,7 @@
 			)
 		)
 		(property "Sim.Name" "1N4148W"
-			(at 110.49 114.3 180)
+			(at 111.76 114.3 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6501,7 +6502,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
+		(property "Footprint" "buzz_dasp:Potentiometer_Alpha_RD901F_Single_Vertical_PlatedAnchors"
 			(at 175.26 90.17 0)
 			(hide yes)
 			(show_name no)

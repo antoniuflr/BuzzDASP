@@ -3529,7 +3529,8 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 135.89 43.18 90)
+		(at 135.89 43.18 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)

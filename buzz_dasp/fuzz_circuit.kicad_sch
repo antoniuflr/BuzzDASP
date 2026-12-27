@@ -3415,7 +3415,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
+		(property "Footprint" "buzz_dasp:Potentiometer_Alpha_RD901F_Single_Vertical_PlatedAnchors"
 			(at 138.43 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -5442,7 +5442,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
+		(property "Footprint" "buzz_dasp:Potentiometer_Alpha_RD901F_Single_Vertical_PlatedAnchors"
 			(at 189.23 110.49 0)
 			(hide yes)
 			(show_name no)

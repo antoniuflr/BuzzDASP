@@ -88,3 +88,9 @@
 | 1 set | Feronerie carcasă 3D | `6×` standoffs `M3` (`18–20 mm`) + șuruburi & inserții alamă `M3`, `4–6×` magneți neodim (`Ø6×2` / `Ø8×2 mm`, la `≥ 2.5–3 cm` de `K1–K4`), `4×` piciorușe cauciuc, cablu `24–26 AWG` + tub termocontractibil | Montaj PCB & trapă magnetică acces USB-C |
 | 1 | Opțional: Conector ventilator (`DNP`) | `JST B2B-XH-A` (`C158012`) + ventilator `5 V` | `J3` (marcat `DNP`, `in_bom=no`) |
 | 31 | Puncte de test PCB (`TP1–TP31`) | Pad-uri SMD de cupru `Ø1.5 mm` (`TestPoint_Pad_D1.5mm`) | Integrate gratuit pe PCB (`in_bom=no`, `in_pos_files=no`) |
+
+### Note de montaj — revizia de amplasare
+
+- **Mufa OLED J4.** Ordinea electrică pe PCB este `1=GND, 2=+3V3_DIG, 3=MOSI, 4=DC, 5=SCK, 6=CS, 7=RES`. După rotirea amprentei la 180°, pinul 1 este la capătul estic. Cablul se leagă după semnal și după pinout-ul modulului OLED ales.
+- **Ancorele metalizate ale comenzilor.** Cele 22 de sloturi ale potențiometrelor Taiwan Alpha sunt `2.30 × 1.10 mm`, iar cele 8 sloturi ale encoderelor Bourns sunt `4.00 × 1.90 mm`. Poziția fiecărei ancore și padurile electrice ale comenzilor sunt păstrate. Dimensiunile sloturilor mufei de alimentare rămân `2.00 × 1.00 mm`. La export, controlează fișierul de găurire metalizată și previzualizarea DFM.
+- **Accesul USB-C al modulului Daisy Seed 3.** Portul privește spre Nord și este la aproximativ 3 mm de marginea PCB. La proiectarea trapei de jos, verifică în 3D traseul de introducere cu fișa și cablul folosite la programare.
