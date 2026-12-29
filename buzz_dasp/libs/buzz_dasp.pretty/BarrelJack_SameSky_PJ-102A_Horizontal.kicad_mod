@@ -343,7 +343,7 @@
 		(uuid "0e44316c-8911-42cb-bc20-ea130827a431")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_BarrelJack.3dshapes/BarrelJack_SameSky_PJ-102A_Horizontal.step"
+	(model "${KIPRJMOD}/libs/3dmodels/SameSky_PJ-102A.step"
 		(offset
 			(xyz 0 0 0)
 		)

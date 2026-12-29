@@ -639,7 +639,18 @@
 		(uuid "6c2134cf-676b-40c6-bc5e-ddb602e5a37c")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/libs/3dmodels/Daisy_Seed3.wrl"
+	(model "${KIPRJMOD}/libs/3dmodels/ES_Daisy_Seed3_Rev5.step"
+		(offset
+			(xyz 16.64875 1.42875 10.55545)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 180)
+		)
+	)
+	(model "${KIPRJMOD}/libs/3dmodels/Kinghelm_KH-2.54FH-1X20P-H8.5_pair.step"
 		(offset
 			(xyz 0 0 0)
 		)

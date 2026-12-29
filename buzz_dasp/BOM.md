@@ -2,13 +2,13 @@
 
 > Generat din schematicile auditate (`REVIZIE01–04` + optimizare costuri Basic/Preferred + `RV11` Level pe Distortion): **`0` erori ERC**, **`0` duplicate**, **`0` piese `Standard Only`**, **`0` piese THT în PCBA** (asamblare 100% SMD pe o singură față `F.Cu`!), **`27` Basic (`$0`) + `1` Preferred (`$0`) + `15` Extended (`$3`/linie = `$45`)**, `31` puncte de test pe pad-uri PCB (`TP1–TP31`), `in_pos_files=no` pe toate cele `24` piese THT manuale pe PCB + `SW2` pe panou.
 
-## 1. Componente JLCPCB PCBA — Asamblare automată Economic SMD (208 buc. / 43 coduri unice LCSC)
+## 1. Componente JLCPCB PCBA — Asamblare automată Economic SMD (209 buc. / 43 coduri unice LCSC)
 
 | Cant. | Cod LCSC | Categorie JLCPCB | Valoare / Tip | MPN | Footprint | Referințe |
 | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
 | 6 | `C4747964` | Extended (`$3`) | 100uF | `RST100UF25V004` | `CP_Elec_6.3x5.4` | C1, C2, C50, C52, C53, C54 |
 | 9 | `C170182` | Extended (`$3`) | 100nF (C0G) | `1206N104J500CT` | `C_1206_3216Metric` | C3, C10, C12, C20, C24, C32, C33, C38, C90 |
-| 26 | `C14663` | **Basic (`$0`)** | 100nF | `CC0603KRX7R9BB104` | `C_0603_1608Metric` | C4, C5, C25, C31, C46, C49, C51, C55, C57, C58, C59, C60, C63, C64, C65, C66, C67, C68, C69, C70, C71, C72, C73, C74, C75, C89 |
+| 27 | `C14663` | **Basic (`$0`)** | 100nF | `CC0603KRX7R9BB104` | `C_0603_1608Metric` | C4, C5, C25, C31, C46, C49, C51, C55, C57, C58, C59, C60, C63, C64, C65, C66, C67, C68, C69, C70, C71, C72, C73, C74, C75, C89, C92 |
 | 1 | `C20617849` | Extended (`$3`) | 47nF (C0G) | `C1206N473J101T` | `C_1206_3216Metric` | C6 |
 | 1 | `C2443230` | Extended (`$3`) | 33nF (C0G) | `1206N333J500CT` | `C_1206_3216Metric` | C7 |
 | 3 | `C29823` | **Basic (`$0`)** | 4.7uF | `1206B475K500NT` | `C_1206_3216Metric` | C9, C18, C47 |
@@ -59,12 +59,12 @@
 | 1 | `C144398` (LCSC) | Conector OLED 7P | `B7B-XH-A(LF)(SN)` | Da (THT) | J4 |
 | 1 | `C144400` (LCSC) | Conector Footswitch-uri 10P | `B10B-XH-A(LF)(SN)` | Da (THT) | J7 |
 | 1 | `C158031` (LCSC) | Conector LED-uri 11P | `B11B-XH-A(LF)(SN)` | Da (THT) | J8 |
-| 1 | Musikding / TME | Jack audio `6.35 mm` Mono TS | `Neutrik NMJ4HCD2` | Da (THT) | J5 |
-| 1 | Musikding / TME | Jack audio `6.35 mm` Mono TS | `Neutrik NMJ4HCD2` | Da (THT) | J6 |
+| 1 | Musikding / TME | Jack audio `6.35 mm` Mono TS | `Neutrik NMJ4HFD2` *(drop-in pt. `NMJ4HCD2`; + piuliță `NRJ-NUT-B`)* | Da (THT) | J5 |
+| 1 | Musikding / TME | Jack audio `6.35 mm` Mono TS | `Neutrik NMJ4HFD2` *(drop-in pt. `NMJ4HCD2`; + piuliță `NRJ-NUT-B`)* | Da (THT) | J6 |
 | 1 | Musikding / TME | Potențiometru `250k A` | `RD901F-40-15F-A250K` | Da (THT) | RV1 |
 | 2 | Musikding / TME | Potențiometre `100k A` | `RD901F-40-15F-A100K` | Da (THT) | RV2, RV6 |
 | 1 | Musikding / TME | Potențiometru `500k A` | `RD901F-40-15F-A500K` | Da (THT) | RV3 |
-| 1 | Musikding / TME | Potențiometru `20k B` | `RD901F-40-15F-B20K` | Da (THT) | RV4 |
+| 1 | Musikding / TME | Potențiometru `20k B` *(sau `50k B` drop-in)* | `RD901F-40-15F-B20K` / `-B50K` | Da (THT) | RV4 |
 | 1 | Musikding / TME | Potențiometru `2k B` | `RD901F-40-15F-B2K` | Da (THT) | RV5 |
 | 2 | Musikding / TME | Potențiometre `10k A` | `RD901F-40-15F-A10K` | Da (THT) | RV7, RV11 |
 | 3 | Musikding / TME | Potențiometre `10k B` | `RD901F-40-15F-B10K` | Da (THT) | RV8, RV9, RV10 |
@@ -80,7 +80,7 @@
 | 2 | Socluri feminine `1×20 H=8.5 mm` pt. Daisy Seed 3 | `KH-2.54FH-1X20P-H8.5` (LCSC `C2905423`) | Lipite pe `B.Cu` în footprint-ul `U7` |
 | 2+2+2+2 | Carcase mamă pereche `JST-XH` (`2P / 7P / 10P / 11P`) | LCSC: `XHP-2` (`C144401`), `XHP-7` (`C144406`), `XHP-10` (`C144408`), `XHP-11` (`C157889`) | Cablare internă pe `J2`, `J4`, `J7`, `J8` |
 | 50–100 | Pini crimpare `JST-XH` (`22–28 AWG`) | `JST SXH-001T-P0.6` (LCSC `C140573`) | Intră în carcasele `XHP-*` de mai sus |
-| 1 | Ecran OLED `2.42"` `128×64` 4-wire SPI (`SSD1309`) | DIYmore/generic 7P SPI (`1=GND, 2=VCC, 3=SCL, 4=SDA, 5=RES, 6=DC, 7=CS`) sau Waveshare `2.42inch OLED` (atenție la ordinea firelor pe Waveshare!) | Cablu JST-XH 7P → `J4` |
+| 1 | Ecran TFT Color `2.4"` `240×320` 65K RGB SPI (`ILI9341`) | **Waveshare `2.4inch LCD Module`** (`70.5 × 43.3 mm`, zonă activă `48.96 × 36.72 mm`, `PH2.0` 8P: `GND, VCC+BL, DIN, DC, CLK, CS, RST`) — încape exact în locul OLED-ului `2.42"` fără modificări PCB | Cablu `PH2.0 → JST-XH 7P` pe `J4` (`BL` unit cu `VCC` pe `Pin 2 = +3V3_DIG` DC, fără PWM) |
 | 9 | Footswitch-uri chitară (`FS1–FS9`) | SPST Momentary NO `OFF-(ON)` soft-touch, gaură `Ø12 mm` (Musikding *1PST momentary soft short* / Tayda `Daier PBS-24B-4S`) | Cablu JST-XH 10P → `J7` (`Pin 1=GND`, `Pin 2–10=FS1–FS9`) |
 | 9 | LED-uri indicator panou + 9× suporturi (*bezels*) | LED `5 mm` (sau `3 mm`) difuz (`~2.0–2.2 V` → `~2.8 mA` prin `R53–R61 = 1 kΩ`) + 9× bezel | Cablu JST-XH 11P → `J8` (`Pin 1=+5V`, `Pin 2–10=LED1–LED9`, `Pin 11=NC`) |
 | 15 | Capace (*knobs*) ax plat **D-shaft `6 mm`** | `11×` pt. potențiometre + `4×` pt. encodere (fără indicator pe encodere): dedicate `6 mm D-shaft` sau cu șurub lateral (*set-screw*) `6 mm / 6.35 mm` | NU `T18` push-on canelat! |
@@ -91,6 +91,6 @@
 
 ### Note de montaj — revizia de amplasare
 
-- **Mufa OLED J4.** Ordinea electrică pe PCB este `1=GND, 2=+3V3_DIG, 3=MOSI, 4=DC, 5=SCK, 6=CS, 7=RES`. După rotirea amprentei la 180°, pinul 1 este la capătul estic. Cablul se leagă după semnal și după pinout-ul modulului OLED ales.
-- **Ancorele metalizate ale comenzilor.** Cele 22 de sloturi ale potențiometrelor Taiwan Alpha sunt `2.30 × 1.10 mm`, iar cele 8 sloturi ale encoderelor Bourns sunt `4.00 × 1.90 mm`. Poziția fiecărei ancore și padurile electrice ale comenzilor sunt păstrate. Dimensiunile sloturilor mufei de alimentare rămân `2.00 × 1.00 mm`. La export, controlează fișierul de găurire metalizată și previzualizarea DFM.
+- **Mufa Ecran `J4` (`TFT 2.4"` `ILI9341`).** Ordinea electrică pe PCB este `1=GND, 2=+3V3_DIG (+BL), 3=MOSI (DIN), 4=DC, 5=SCK (CLK), 6=CS, 7=RES (RST)`. După rotirea amprentei la 180°, pinul 1 este la capătul estic. Firul `BL` (Backlight) al modulului Waveshare se leagă împreună cu `VCC` în `Pin 2 (+3V3_DIG)` (iluminare DC continuă, fără PWM).
+- **Ancorele metalizate ale comenzilor.** Cele 22 de sloturi ale potențiometrelor Taiwan Alpha sunt `2.60 × 1.30 mm`, cu axa lungă paralelă cu rândul celor trei pini. Cele 8 sloturi ale encoderelor Bourns sunt `4.00 × 1.90 mm`. Pasul dintre ancorele fiecărui potențiometru este de `9.60 mm`. Dimensiunile sloturilor mufei de alimentare rămân `2.00 × 1.00 mm`. La export, controlează fișierul de găurire metalizată și previzualizarea DFM.
 - **Accesul USB-C al modulului Daisy Seed 3.** Portul privește spre Nord și este la aproximativ 3 mm de marginea PCB. La proiectarea trapei de jos, verifică în 3D traseul de introducere cu fișa și cablul folosite la programare.

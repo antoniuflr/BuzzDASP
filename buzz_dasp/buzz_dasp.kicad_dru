@@ -7,7 +7,7 @@
 )
 
 (rule "Legaturi audio intre etaje si mufe"
-  (condition "A.NetName == 'Net-(J5-PadT)' || A.NetName == 'Net-(K1-Pad21)' || A.NetName == 'Net-(K2-Pad21)' || A.NetName == 'Net-(K3-Pad21)' || A.NetName == 'Net-(C90-Pad1)' || A.NetName == 'Net-(C85-Pad1)' || A.NetName == 'Net-(C62-Pad2)' || A.NetName == 'Net-(J6-PadT)'")
+  (condition "A.NetName == 'Net-(J5-PadT)' || A.NetName == 'Net-(K1-Pad21)' || A.NetName == 'Net-(K2-Pad21)' || A.NetName == 'Net-(K3-Pad21)' || A.NetName == 'Net-(C18-Pad1)' || A.NetName == 'Net-(C18-Pad2)' || A.NetName == 'Net-(C90-Pad1)' || A.NetName == 'Net-(C85-Pad1)' || A.NetName == 'Net-(C62-Pad2)' || A.NetName == 'Net-(J6-PadT)'")
   (constraint track_width (min 0.30mm) (opt 0.30mm))
   (constraint clearance (min 0.25mm))
 )

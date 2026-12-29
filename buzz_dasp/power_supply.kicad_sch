@@ -2462,6 +2462,12 @@
 		(uuid "7f8516d9-70cb-4f4d-87e3-0020f4e1771f")
 	)
 	(junction
+		(at 35.56 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81136697-a191-4481-bcf9-03cc55d857ec")
+	)
+	(junction
 		(at 74.93 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2835,6 +2841,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 154.94) (xy 30.48 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "536d5ba5-8596-49c7-a28b-9aa7ea92731e")
+	)
+	(wire
+		(pts
 			(xy 74.93 175.26) (xy 74.93 177.8)
 		)
 		(stroke
@@ -3005,7 +3021,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 154.94) (xy 30.48 154.94)
+			(xy 43.18 154.94) (xy 35.56 154.94)
 		)
 		(stroke
 			(width 0)
@@ -5316,6 +5332,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 35.56 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "761a8be0-29f6-40ac-afd6-a328ae3aa31e")
+		(property "Reference" "C92"
+			(at 38.1 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 38.1 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 35.56 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
+			(at 35.56 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100nF 50V +5V_CTRL HF decoupling"
+			(at 35.56 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 35.56 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 35.56 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a978bb1f-c0ad-4cd1-9a99-86ece5341a0a")
+		)
+		(pin "2"
+			(uuid "d4e46083-3183-4a77-a647-f0ad469cd439")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/f9589638-fd0f-418d-a9c6-cdb18ab87fab"
+					(reference "C92")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 146.05 53.34 0)
 		(unit 1)
@@ -5827,6 +5946,84 @@
 			(project "buzz_dasp"
 				(path "/f9589638-fd0f-418d-a9c6-cdb18ab87fab"
 					(reference "#PWR121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 35.56 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "93d9cc6b-a550-4c3b-b9e6-8dba9af37c8c")
+		(property "Reference" "#PWR09"
+			(at 35.56 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 35.56 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 35.56 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8f3cd25-e89a-4193-8925-57a841637c7d")
+		)
+		(instances
+			(project "buzz_dasp"
+				(path "/f9589638-fd0f-418d-a9c6-cdb18ab87fab"
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
